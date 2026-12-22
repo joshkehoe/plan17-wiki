@@ -56,6 +56,16 @@ Other archived pages: `index2.htm` news (Feb 2004: recording 3 new tracks, Norwe
 - **Earlier scene description:** "fast ska with mixes of punk, jazz, reggae, and rock & roll" ([BostonSka.com](http://bostonska.com/links/bands.html)). The jazz/rock & roll framing predates the bio's hip-hop framing; whether the sound actually shifted or just the pitch did is unknown.
 - **Contemporary live description:** "ska-ish jams and stage antics" ([Emergenza, 13 May 2005](https://www.emergenza.net/GB/en-gb/news/1674/10354/avalon-on-the-mind.aspx)).
 - **Press quoted on the band's site:** CTSka praised the horn section and songwriting with Big D/Catch 22/Less Than Jake/Reel Big Fish comparisons; the Hartford Informer covered the band's DIY "second album" (Wayback Machine capture of `badlarryrec.tripod.com/music.htm`, 2004-08-24, read 2026-12-21; paraphrased — see [Discography](discography.md), [Scene](scene.md)).
+
+## Press kit clippings (provided by Josh, 2026-12-22)
+
+Josh's press-kit folder (clippings saved in `files/press/`, paraphrased here) documents the band's 2003–2004 press push around *Laying Awake*:
+
+- **Press bio one-sheet** (c.2004 — "fourth year," "almost five years"; `files/press/press-bio-onesheet.jpg`): eight-piece lineup Moose (vocals), Josh (guitar), Chris (bass), Dan (drums), Kim (tenor sax), Gully (tenor sax), Matt (trumpet), Jay (trombone). Influences named: The Clash, Operation Ivy, Rancid, Buju Banton, Link 80, The Specials, Bob Marley; local roots in the Mighty Mighty Bosstones, Big D and the Kids Table, and Bim Skala Bim. Shared stages claimed: The Toasters, Catch 22, Big D, Jaya The Cat, The Stray Bullets, Kicked in the Head. (The sheet's street address and phone number are deliberately not republished.)
+- **CTSka.com show review** (undated clipping, `files/press/ctska-soundcheck-reviews.jpg`): Plan 17 followed the Flamingos and played two Operation Ivy covers, "Hedgecore" and "Bombshell," inviting the audience up to sing on the latter — see [Shows](shows.md).
+- **Soundcheck magazine** reviewed *Laying Awake* (Ari Weinkle; same clipping sheet): praised the ensemble and horns, noted the instrumental intro and the track "My2Cents." The issue cover shown also features the Descendents, The Marvels, Phantom Limb, and Thinner.
+- **The Comment** (Bridgewater State College student paper), 18 Sep 2003: a "Campus Convos" vox pop includes Moose (photo and a quote about the destruction of BRISTACO) — confirming Moose at BSC (`files/press/bsc-comment-2003-09-18-campus-convos.jpg`); and p.16, "BSC Band Night Showcases Local Talent" by Paul Guay, reviews the 5 Sep 2003 BSC Band Night, where Plan 17 closed the bill (`files/press/bsc-comment-2003-09-18-band-night.jpg`) — see [Shows](shows.md).
+- **The Informer** (University of Hartford student paper), 4 Mar 2004: "Plan 17 Does Boston Ska Right" by Jason Meiser, a *Laying Awake* review framing the band as DIY/independent-retailer distributed, with a Bosstones-meets-Catch-22 sound (`files/press/uha-informer-2004-03-04.jpg`) — see [Discography](discography.md).
 - No interviews or lyrics were found online (the site's lyrics page was never archived). See [Songs](songs.md) for title-level evidence only.
 
 ## History timeline

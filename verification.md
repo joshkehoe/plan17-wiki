@@ -104,6 +104,11 @@ Josh's personal YouTube channel [@joshmk](https://www.youtube.com/@joshmk) holds
 
 59. **Raunstock 2012 exact date (location answered):** two KindPowder videos (uploaded 10 Jul 2012) document a joint Plan 17 / Rhyging reunion set at Raunstock 2012 in **Pembroke, MA (verified by Josh Kehoe, 2026-12-22)** — "Gangsters" (Specials cover) and "Convenience Store" (Jaya the Cat cover). Exact date and full bill still unknown; was Raunstock a recurring event, and did Plan 17 play other years? *Why:* completes the reunion record between Bannerfest 2010 and 2013. See [Shows](shows.md).
 
+## From press-kit clippings (added 2026-12-22)
+
+60. **Laying Awake: 8 tracks or 10?** The band discography page and Josh's library list 8 tracks (plus a 9th library file, "Bob Marley Jam"), but the c.2004 press bio one-sheet calls it a 10-song CD, and *The Informer*'s 4 Mar 2004 review describes a closing seven-minute Bob Marley cover that is not on the 8-track listing (clippings provided by Josh Kehoe, 2026-12-22). Was there a 10-track pressing, or was the press sheet padded? Is "Bob Marley Jam" the closing cover? *Why:* definitive discography; liner-note photos may settle it. See [Discography](discography.md), [Songs](songs.md).
+61. **Was *We Rock, We Roll, We're Out of Control* released in 2002?** The press bio one-sheet lists it under "Releases" as a 2002 LP, but the news archive says it was finished Jan 2002 and put to rest that April, recorded/mastered but unreleased, and the band discography page marks it unreleased. Was any version actually sold/distributed in 2002, or was the press sheet aspirational? *Why:* release history accuracy. See [Discography](discography.md).
+
 ## Answered by Josh Kehoe, 2026-12-21
 
 ### Wayback transcription (2026-12-21)

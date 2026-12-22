@@ -53,12 +53,14 @@ Roughly 30 shows on the past-shows page, with the Gallery Cafe in East Bridgewat
 | 1 Aug 2003 | The Living Room | Providence, RI | ***Laying Awake* CD-release show** with The Toasters and M-80 | Played (past-shows page; site news, capture 2004-08-24). See [Discography](discography.md) |
 | 15 Aug 2003 (source date — see note) | Hawks Nest | Hartford, CT | With **ASOB** (Arrogant Sons of Bitches), Big D and the Kids Table, Infamous Jake, and Sixteenth Floor | Played (past-shows page). **Date flagged:** the page dates three different shows 15 Aug 2003, so at least two of those dates are source errors; the bill/venue are as listed |
 | Summer 2003 | Ocean Mist | Matunuck, RI | | Played (past-shows page) |
-| 5 Sep 2003 | BSC (likely Bridgewater State College) | Bridgewater, MA (inferred) | | Played (past-shows page) |
+| 5 Sep 2003 | Bridgewater State College — **BSC Band Night** (annual Bridgewater band showcase, Program Committee) | Bridgewater, MA | Bill: Greenwell, Making It Right, Lemmon Stone (farewell set for Shoot 4 Noon), **Plan 17 (closed)**. Plan 17 covered Darkbuster's "Or"; reviewer Paul Guay rated them 10 on his scale and compared them favorably to the Bosstones; photo captioned "Plan 17 Whales Out at BSC Band Night" | Played (past-shows page; *The Comment*, BSC student paper, 18 Sep 2003, p.16, "BSC Band Night Showcases Local Talent" by Paul Guay — clipping provided by Josh Kehoe, 2026-12-22, `files/press/bsc-comment-2003-09-18-band-night.jpg`) |
 | 13 Sep 2003 | Pearl Street | Northampton, MA | With The Toasters | Played (past-shows page) |
 | 30 Sep 2003 | Gallery Cafe, Rt. 18 | East Bridgewater, MA | 12 Cent vs. Plan 17, with the Comicbook Heros [sic]; $5, 7 p.m. | Billed (flyer `ebflyer6_copy.jpg`); played (past-shows page) |
 | 2003 | Hawks Nest (second show) | Hartford, CT | Two Hawks Nest shows in 2003 in total | Played (past-shows page) |
 | 2003 | All Asia (×2) | Cambridge, MA | Two shows | Played (past-shows page) |
 | 2003 | Gallery Cafe (further dates) | East Bridgewater, MA | Regular room through 2003 | Played (past-shows page) |
+
+**Undated CTSka show review:** a press-kit clipping (provided by Josh Kehoe, 2026-12-22, `files/press/ctska-soundcheck-reviews.jpg`) quotes CTSka.com reviewing a show where Plan 17 followed **the Flamingos** and played two Operation Ivy covers, "Hedgecore" and "Bombshell" (audience invited up to sing on the latter). Date and venue not stated in the clipping.
 
 **Touring 2003:** a summer tour was planned for **5–17 Jul 2003** but was **cancelled** (site news attributes the cancellation to Scotty — Wayback Machine capture of `badlarryrec.tripod.com/newsarchives.htm`, 2004-08-24, read 2026-12-21). The 27 Mar 2003 flyer's "we need money to go on tour!" was fundraising for it.
 
