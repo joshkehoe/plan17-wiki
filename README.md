@@ -8,6 +8,7 @@ Plan 17 was a ska/punk band from Hanson, Massachusetts (South Shore), later desc
 
 ## Changelog (compact)
 
+- **22 Dec 2026 (show documents):** Four show-confirmation documents folded in — Middle East Upstairs live-recording CD confirms 26 Aug 2006 set and library recording provenance (12 tracks, 47:25, Bucky/John McWilliams); **new shows** Gang Green / Moral Decline / The Mores at Bill's Bar, Boston, 9 Jul 2007 (fifth Bill's Bar; dates the Moral Decline connection) and Kingston K of C, 5 Jan 2007 (Feels Like July / Reserve / Alto-Sound Fiasco / The Shure Shot / Interrobang?!); 12 Cent 10-year birthday, 2 Sep 2005, venue/bill filled in (Middle East Downstairs; Confront / Plan B / JHC).
 - **22 Dec 2026 (founding members):** Josh Kehoe, Scott Cappellini, Chris Johnson, and Dan Marotta marked as founding members in [Members](members.md) (roster + founding note; Scott in his original "Skankin' Scott" role) and [Band](band.md) formation section (verified by Josh Kehoe).
 - **22 Dec 2026 (roster correction):** Mike Grant removed from the [Members](members.md) roster table — not a band member (verified by Josh Kehoe); noted in the era-facts section only.
 - **22 Dec 2026 (restructure):** [Songs](songs.md) reorganized into *Laying Awake* EP table (9 rows), *Don't Walk Away* album table (12 rows), and one Additional songs table (39 rows); [Shows](shows.md) 2004 converted to table format (31 rows) and 2005/2006 tour dates integrated into the year tables as marked tour rows (9 + 16 rows) instead of separate sections.

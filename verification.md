@@ -123,7 +123,7 @@ Josh's personal YouTube channel [@joshmk](https://www.youtube.com/@joshmk) holds
 
 69. ~~**Geoff's guest-vocal tracks conflict**~~ — **answered 22 Dec 2026: Geoff sings on "System" and "Another Day"** (verified by Josh Kehoe, as site news reported 15 May 2003). The *Laying Awake* booklet's "Beer Drinking and Vocals" credit on tracks 3, 6, and 9 evidently covers additional contributions (track 9, the bonus Marley jam, presumably beer/vocals too). See [Discography](discography.md).
 70. **Bannerfest details:** 19 Aug 2013 was a Monday — is that the show date or a photo date? Who hosted Bannerfest (2010/2013), where in Hanson, and who else played? *Why:* reunion record; no online trace exists. See [Shows](shows.md).
-71. **Club 58, Quincy** (video uploaded 15 Oct 2006): exact show date and bill? Also bills/lineups for the photo-verified shows with unknown bills (Bill's Bar ×4, Middle East 2006–2007, Baseball Tavern 2007, Harpers Ferry FHA reunion) if flyers/photos surface. *Why:* completes late-period show record.
+71. **Club 58, Quincy** (video uploaded 15 Oct 2006): exact show date and bill? Also bills/lineups for the photo-verified shows with unknown bills (Bill's Bar 13 Sep 2006 / 3 Jan 2007 / 13 Jan 2007 — the 29 Jul 2006 chalkboard bill and the 9 Jul 2007 Gang Green bill are documented; Middle East 2006–2007, Baseball Tavern 2007, Harpers Ferry FHA reunion) if flyers/photos surface. *Why:* completes late-period show record.
 
 ## Answered by Josh Kehoe, 21 Dec 2026 (log)
 

@@ -132,7 +132,7 @@ Beyond the releases and the shelved album, Josh's Music library holds live recor
 | New Demos | 8 Mar 2006 | 11 tracks: 18 Wheels of Justice, 5446, Chester Copperpot, Chorus Song, Dylan, Just the Way, Junky, Kims Song, One Shot, Times, 10 Beers |
 | RM (rough mixes) | 25 Apr 2006 | 10 Beers RM2, 18 beers FM1, 5446 RM 1, Copperpot FM1, Core-Us FM1 |
 | Don't Walk Away Demo | 3 Aug 2006 | Single track titled "Demo" |
-| Live @ The Middle East | 27 Aug 2006/28 | 13 tracks with duplicate track numbers (possibly two sets/sources): Dylan, Borrowed Time, One Shot, Don't Walk Away, Badfish, Just The Way, Date Rape, Times, Sink Florida Sink, Junky, 18 Wheels Of Justice, Another Day, Chester Copperpot |
+| Live @ The Middle East | 27 Aug 2006/28 | 13 tracks with duplicate track numbers (possibly two sets/sources): Dylan, Borrowed Time, One Shot, Don't Walk Away, Badfish, Just The Way, Date Rape, Times, Sink Florida Sink, Junky, 18 Wheels Of Justice, Another Day, Chester Copperpot. **Provenance confirmed 22 Dec 2026:** Josh holds the Middle East Upstairs venue live-recording CD of the **26 Aug 2006** set (12 tracks, 47:25, live sound engineer Bucky, recorded by John McWilliams; `files/flyers2/IMG_0452.jpg`) — the library set's 13th track / duplicate numbering remains unexplained |
 
 **Confirmed guest appearance:** Rhyging — *Rhyging EP* — "05 The Pit (Featuring Plan 17)" is **Josh and Moose guesting** (verified by Josh Kehoe, 21 Dec 2026). Rhyging is a different act, but the feature is genuinely them — a real collaboration credit, not a namesake. A copy is in Josh's Music library. See [Ruled out](ruled-out.md) for the namesake-act distinction.
 
