@@ -2,7 +2,7 @@
 
 See also: [Band](band.md) · [Scene](scene.md) · [Verification](verification.md)
 
-The core show history below comes from the band's own **past-shows page** (`pastshows.html`, Wayback Machine capture 2005-11-26, read 2026-12-21), which lists shows from 23 Dec 2001 through 23 Nov 2005 — roughly 100 shows — supplemented by the band's news archive (plan17.net posts, provided by Josh Kehoe 2026-12-21), 12 show flyers Josh provided the same day (saved in `files/flyers/`, cited by filename), site news pages (Wayback Machine captures of `badlarryrec.tripod.com/newsarchives.htm`, `index2.htm`, and `shows.htm`, read 2026-12-21), and online listings. Anecdotes from the past-shows page are paraphrased. **Source date errors exist and are flagged, not silently corrected** — notably three different shows dated 15 Aug 2003, and Priority battle finals dated before the heats in April 2002.
+The core show history below comes from the band's own **past-shows page** (`pastshows.html`, Wayback Machine capture 2005-11-26, read 2026-12-21), which lists shows from 23 Dec 2001 through 23 Nov 2005 — roughly 100 shows — supplemented by the band's news archive (plan17.net posts, provided by Josh Kehoe 2026-12-21), 14 show flyers Josh provided the same day (saved in `files/flyers/`, cited by filename), site news pages (Wayback Machine captures of `badlarryrec.tripod.com/newsarchives.htm`, `index2.htm`, and `shows.htm`, read 2026-12-21), and online listings. Anecdotes from the past-shows page are paraphrased. **Source date errors exist and are flagged, not silently corrected** — notably three different shows dated 15 Aug 2003, and Priority battle finals dated before the heats in April 2002.
 
 Conventions: posts announcing future shows are labeled **planned/booked**; posts and the past-shows page reporting past shows are labeled **played** (band-reported); flyers prove a show was **billed**, not that it took place as billed. Phone numbers printed on flyers are not republished here. Fan-database entries ([Concert Archives](https://www.concertarchives.org/bands/plan-17)) are leads; that page merges this band with a current Mexican banda of the same name — its 2026 Mexico dates are not Plan 17 (Boston); see [Ruled out](ruled-out.md).
 
@@ -93,13 +93,27 @@ Roughly 35 shows on the past-shows page (capture 2005-11-26), ranging across New
 | 20 Apr 2005 | BSC (likely Bridgewater State College) | Bridgewater, MA (inferred) | | Played (past-shows page) |
 | 1 May 2005 | Paradise Rock Club — Emergenza semi-final | Boston, MA | Plan 17 "took the night" despite "a little bass trouble" | Played (past-shows page; [Emergenza](https://www.emergenza.net/GB/en-gb/news/1674/10354/avalon-on-the-mind.aspx), reported 13 May 2005) |
 | 25 Jun 2005 | Avalon — Emergenza National Final | Boston, MA | 14 National Finalists; Sister Domatilla opened, The Mark and Plan 17 followed; **Plan 17 placed 9th** (official) | Played (past-shows page; [Emergenza](https://www.emergenza.net/GB/en-gb/news/1674/10430/taking-avalon.aspx), reported 1 Jul 2005; 9th place verified by Josh Kehoe, 2026-12-21) |
-| 22–31 Jul 2005 | Summer tour | Kingston, MA → Madison, CT (Arts Barn, 23 Jul) → Philadelphia, PA → Wilmington, DE → Newark, DE → Circleville, NY → Nashua, NH → Harpers Ferry, Boston | East Coast tour leg | Played (past-shows page) |
+| 22–31 Jul 2005 | Summer tour — "What the F@#! Are We Doing???" 2005 East Coast Tour, with Reserve | See routing note below the table — billed (flyer) and after-the-fact (past-shows page) routings differ | East Coast tour with tour-mates Reserve; finale 31 Jul at Harpers Ferry, Allston, headlined by Riki Rocksteady | Billed (flyers `tourflyer.jpg`, `harpersflyer.jpg`, provided by Josh Kehoe, 2026-12-21); played routing per past-shows page (capture 2005-11-26) |
 | 13 Aug 2005 | Wingdom Fest | Philadelphia, PA | Festival set | Played (past-shows page) |
 | 26 Aug 2005 | Artspace | Gloucester, MA | | Played (past-shows page) |
 | 2 Sep 2005 | Not stated | Not stated | 12 Cent 10-year anniversary show | Played (past-shows page) |
 | 27 Oct 2005 | Dee Dee's | Quincy, MA | | Played (past-shows page) |
 | 13 Nov 2005 | O'Brien's | Allston, MA | | Played (past-shows page) |
 | 23 Nov 2005 | Middle East Downstairs | Cambridge, MA | Sweetfist / Alchemilla / Gavin Castleton / Plan 17 — "ska punk to indie electronica," 8 p.m., 18+, $9. Last show on the past-shows page | Played (past-shows page; listing preserved via secondary scrape — [Wordola](https://www.wordola.com/wusage/castleton/all.html)) |
+
+**2005 East Coast tour routing — billed vs. played.** The tour was billed as **"What the F@#! Are We Doing??? 2005 East Coast Tour"** with **Reserve** as tour-mates (flyer `tourflyer.jpg`, provided by Josh Kehoe, 2026-12-21; sites printed: plan17.net, reserverocks.com). The flyer's billed routing:
+
+- 22 Jul — Kingston KofC, Kingston, MA, 6 p.m.
+- 23 Jul — Madison Arts Barn, Madison, CT
+- 24 Jul — Painters, Long Island, NY
+- 26 Jul — The Taphouse, Ghent, Norfolk, VA, 9 p.m.
+- 27 Jul — The Blueplate, Downtown Norfolk, VA, 9 p.m.
+- 28 Jul — Townley Hall, Circleville, NY, 6 p.m.
+- 29 Jul — Club Drifters, Nashua, NH
+- 30 Jul — "Somewhere in Burlington VT"
+- 31 Jul — Harpers Ferry, Boston (Allston), MA, 10 p.m.
+
+The band's own after-the-fact past-shows page (capture 2005-11-26) lists a **different middle leg**: 22 Jul Kingston, MA → 23 Jul Madison, CT → **25 Jul World Live Cafe, Philadelphia, PA → 26 Jul Kahunaville, Wilmington, DE → 27 Jul East End Cafe, Newark, DE** → 28 Jul Circleville, NY → 29 Jul Nashua, NH → 31 Jul Harpers Ferry, Boston — with no 24 Jul Long Island or 30 Jul Burlington stop. The routing evidently changed between the flyer printing and the tour (or the past-shows page is incomplete); **which stops actually happened as billed is an open question for Josh** (see [Verification](verification.md), Q52). A second flyer bills the finale: **"LAST NIGHT — Sunday July 31, 2005," Harpers Ferry, 156 Brighton Ave, Allston, MA, featuring headlining guest Riki Rocksteady**, "An Onslaught Production" (flyer `harpersflyer.jpg`, provided by Josh Kehoe, 2026-12-21).
 
 ## 2006–2008 and after
 
@@ -147,6 +161,6 @@ From the [Bandmine bio](https://www.bandmine.com/plan17), now largely corroborat
 
 - **Summer 2003 tour (planned 5–17 Jul 2003) — cancelled** (site news; see 2003 above).
 - **Canada tour with Reserve (planned late Jul 2004)** — outcome undocumented (site news).
-- **Summer 2005 tour (22–31 Jul 2005):** Kingston, MA → Madison, CT → Philadelphia, PA → Wilmington, DE → Newark, DE → Circleville, NY → Nashua, NH → Harpers Ferry, Boston (past-shows page). The bio's "first summer tour" stops — Live World Cafe, Philadelphia, and Kahunnaville, Wilmington, DE ([Bandmine](https://www.bandmine.com/plan17)) — plausibly belong to this leg (inference; venue names not on the past-shows page).
+- **Summer 2005 tour (22–31 Jul 2005):** the **"What the F@#! Are We Doing???" 2005 East Coast Tour** with **Reserve** (flyer `tourflyer.jpg`, provided by Josh Kehoe, 2026-12-21). Billed routing ran Kingston, MA → Madison, CT → Long Island, NY → Norfolk, VA (×2) → Circleville, NY → Nashua, NH → Burlington, VT → Harpers Ferry, Allston (finale headlined by Riki Rocksteady, flyer `harpersflyer.jpg`); the band's after-the-fact past-shows page instead lists Philadelphia, PA → Wilmington, DE → Newark, DE for the middle leg and omits Long Island/Burlington. Routing evidently changed; actual stops are an open question (Q52) — see the 2005 routing note above. The bio's "first summer tour" stops — Live World Cafe, Philadelphia, and Kahunnaville, Wilmington, DE ([Bandmine](https://www.bandmine.com/plan17)) — match the past-shows routing's Philadelphia/Wilmington stops (venue-name spellings differ between sources).
 - **Second East Coast tour:** summer 2006 (band-supplied, [Bandmine](https://www.bandmine.com/plan17)); routing undocumented. A shared-stage claim from Orlando, FL punk band Moral Decline is consistent with Florida touring but undated — see [Scene](scene.md) ([Moral Decline](https://to.punkrockdemo.com/bands/moraldecline/index.php)).
 - The bio's overall claim is East Coast touring "from Maine to Florida" ([Bandmine](https://www.bandmine.com/plan17)).
