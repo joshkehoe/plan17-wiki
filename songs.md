@@ -2,94 +2,90 @@
 
 See also: [Discography](discography.md) · [Members](members.md) · [Verification](verification.md)
 
-Song titles are documented online (table below), in the band's own news archive (plan17.net posts, provided by Josh Kehoe 21 Dec 2026) and archived website discography page (Wayback Machine capture of `badlarryrec.tripod.com/music.htm`, 24 Aug 2004, read 21 Dec 2026), and — definitively for the releases and the shelved album — in **Josh's Music library inventory, read 21 Dec 2026 with his permission** (file/folder names and file dates from `~/Music/Music/Media.localized/Music/Plan 17/` on his Mac; file dates are rip/import dates, not necessarily recording/release dates). No lyrics or chord/tab pages were found online (the band site's `lyrics.htm` was never archived). Release track order below is from Josh's library and the band's discography page; [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932)'s song list is an alphabetical-ish aggregate.
+Songs are organized by release: the *Laying Awake* EP table and the *Don't Walk Away* album table first (in track order), then one **Additional songs** table for everything else — demos, the shelved album, live-only songs, covers, and working titles. Release credits, recording details, and full track listings live in [Discography](discography.md); this page carries per-song notes, durations, and cover/rights status.
 
-## Album and EP titles documented online
+Sources: titles documented online ([AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932), [OnlineRadioBox](https://Onlineradiobox.com/album/200893079-don't-walk-away), the band's MySpace page via Wayback Machine capture, Apr 2016), the band's own news archive (plan17.net posts, provided by Josh Kehoe 21 Dec 2026), the archived website discography page (Wayback Machine capture of `badlarryrec.tripod.com/music.htm`, 24 Aug 2004, read 21 Dec 2026), press clippings and flyers/notes Josh provided 22 Dec 2026, and — definitively for the releases and the shelved album — **Josh's Music library inventory, read 21 Dec 2026 with his permission** (file/folder names and file dates from `~/Music/Music/Media.localized/Music/Plan 17/` on his Mac; file dates are rip/import dates, not necessarily recording/release dates). No lyrics or chord/tab pages were found online (the band site's `lyrics.htm` was never archived); *Laying Awake* lyrics transcribed from the CD booklet are below.
 
-| Title | Where documented | Duration | Notes |
+## *Laying Awake* (EP, 2003)
+
+Eight listed tracks plus a bonus track 9. Track order from the CD back cover and Josh's Music library; credits in [Discography](discography.md). Durations are not documented online for the EP.
+
+| # | Title | Duration | Notes |
 |---|---|---|---|
-| 10 Beers | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932); [OnlineRadioBox](https://Onlineradiobox.com/album/200893079-don't-walk-away) | 03:28 | |
-| 18 Wheels of Justice | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | 02:36 | **Original** (verified by Josh Kehoe, 22 Dec 2026) |
-| 5446 | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | 03:50 | **Toots & the Maytals cover — confirmed** (verified by Josh Kehoe, 21 Dec 2026). Rights were purchased to print it on the CD only; that does **not** cover streaming/video/social posting (see below) |
-| Chester Copperpot | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | 03:26 | **Original** (verified by Josh Kehoe, 22 Dec 2026) |
-| Don't Walk Away | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932); [OnlineRadioBox](https://Onlineradiobox.com/album/200893079-don't-walk-away) | 04:37 | Album title track |
-| Dylan | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932); [OnlineRadioBox](https://Onlineradiobox.com/album/200893079-don't-walk-away) | 04:35 | **Original** (verified by Josh Kehoe, 22 Dec 2026); early working names "Chorus Song" and "Core-Us" (see below) |
-| Junky | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932); [OnlineRadioBox](https://Onlineradiobox.com/album/200893079-don't-walk-away) | 02:47 | Spelling as listed |
-| Just the Way | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | — | |
-| Kim's Song | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | — | Possibly about/for Kim McCabe — unproven; see [Members](members.md) |
-| No Cause for Concern | *Laying Awake* EP track 3 (Josh's Music library inventory, read 21 Dec 2026); also [Art of the Mix](https://www.artofthemix.org/mix/91214/) | — | Confirmed EP track (see below) |
-| One Shot | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | — | |
-| Times | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | 03:00 | |
-| Revolution Rock | *Don't Walk Away* **hidden track 12**, unlisted on the CD back cover (verified by Josh Kehoe, 22 Dec 2026; also Josh's Music library inventory, read 21 Dec 2026) | 04:07 | **Clash cover — confirmed** by Josh's filename "Revolution Rock (the clash)" on a live recording and verified by Josh, 22 Dec 2026; posting-rights caution applies |
-| . | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932); [OnlineRadioBox](https://Onlineradiobox.com/album/200893079-don't-walk-away) | 04:07 | Title literally rendered as a period — **likely AllMusic's rendering of "Revolution Rock"**, the one album track it does not name (inference, not confirmed) |
+| 1 | Intro | — | Instrumental; noted in both Soundcheck's and *The Informer*'s *Laying Awake* reviews (press clippings provided by Josh Kehoe, 22 Dec 2026) |
+| 2 | My2Cents | — | Spelling as in filename/booklet; singled out in Soundcheck magazine's *Laying Awake* review (Ari Weinkle, press clipping provided by Josh Kehoe, 22 Dec 2026). Lyrics below |
+| 3 | No Cause for Concern | — | Also appears in a user-made Art of the Mix mix, "Skank for Life," described by its maker as containing "a lot of local-ish New England ska," sequenced near Bim Skala Bim and Catch 22's "Dear Sergio" ([Art of the Mix](https://www.artofthemix.org/mix/91214/)) — consistent with EP circulation in New England. It does not appear in AllMusic's album list. Not to be confused with Vice Squad's album of the same name ([Ruled out](ruled-out.md)). Lyrics below |
+| 4 | System | — | **Geoff of Jaya the Cat guest vocals** (site news, 15 May 2003; verified by Josh Kehoe, 22 Dec 2026). Lyrics below |
+| 5 | Lessons | — | Also in live sets by Jan 2005 file dates. Lyrics below |
+| 6 | Laying Awake | — | EP title track. Lyrics below |
+| 7 | Another Day | — | **Geoff of Jaya the Cat guest vocals** (site news, 15 May 2003; verified by Josh Kehoe, 22 Dec 2026); also in live sets. Lyrics below |
+| 8 | Mopo Mafia | — | Also on *Live @ Priority* (2002). A live clip from The Living Room was linked on the band's site (links dead when captured); described as a hometown-friends shout-out in *The Informer* (Univ. of Hartford), 4 Mar 2004 (press clipping provided by Josh Kehoe, 22 Dec 2026). Lyrics below |
+| 9 (bonus) | Bob Marley Jam | — | **Bonus track after the 8 listed tracks** (verified by Josh Kehoe, 22 Dec 2026; Josh's library EP folder) — the closing seven-minute Bob Marley cover described in *The Informer*'s 4 Mar 2004 review. Marley-derived jam/cover; posting-rights caution applies. The c.2004 press sheet's "10 song" count is off by one even with the bonus track — see [Verification](verification.md) Q60 (answered) |
 
-Durations are from [OnlineRadioBox](https://Onlineradiobox.com/album/200893079-don't-walk-away)'s partial listing and the band's MySpace page (Wayback Machine capture, Apr 2016, read 21 Dec 2026); the two agree where they overlap. Still unknown: Dylan is 04:35 (OnlineRadioBox only); Just the Way, Kim's Song, One Shot, and No Cause for Concern durations undocumented. Definitive release track order is from Josh's Music library — see [Discography](discography.md): *Don't Walk Away* runs Dylan, Just The Way, Kims Song, One Shot, 5446, Times, Don't Walk Away, Junky, 18 Wheels of Justice, 10 Beers, Chester Copperpot, Revolution Rock. Note the library filename spelling "Kims Song" (no apostrophe) vs. AllMusic's "Kim's Song."
+## *Don't Walk Away* (album, 2006)
 
-## "No Cause for Concern"
+Eleven listed tracks plus hidden track 12. Track order from Josh's Music library and the CD back cover; credits in [Discography](discography.md). Durations are from [OnlineRadioBox](https://Onlineradiobox.com/album/200893079-don't-walk-away)'s partial listing and the band's MySpace page (Wayback Machine capture, Apr 2016, read 21 Dec 2026); the two agree where they overlap. Still undocumented: Just the Way, Kim's Song, and One Shot durations. Note the library filename spelling "Kims Song" (no apostrophe) vs. AllMusic's "Kim's Song."
 
-**Confirmed:** track 3 of the *Laying Awake* EP (Josh's Music library inventory, read 21 Dec 2026 with his permission). It also appears in a user-made Art of the Mix mix, "Skank for Life," described by its maker as containing "a lot of local-ish New England ska," sequenced near Bim Skala Bim and Catch 22's "Dear Sergio" ([Art of the Mix](https://www.artofthemix.org/mix/91214/)) — consistent with EP circulation in New England. It does not appear in AllMusic's album list. Not to be confused with Vice Squad's album of the same name ([Ruled out](ruled-out.md)).
+| # | Title | Duration | Where documented | Notes |
+|---|---|---|---|---|
+| 1 | Dylan | 04:35 | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932); [OnlineRadioBox](https://Onlineradiobox.com/album/200893079-don't-walk-away) (duration OnlineRadioBox only) | **Original** (verified by Josh Kehoe, 22 Dec 2026); early working names "Chorus Song" and "Core-Us" (see Additional songs) |
+| 2 | Just the Way | — | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | |
+| 3 | Kim's Song | — | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | Possibly about/for Kim McCabe — unproven; see [Members](members.md) |
+| 4 | One Shot | — | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | |
+| 5 | 5446 | 03:50 | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | **Toots & the Maytals cover — confirmed** (verified by Josh Kehoe, 21 Dec 2026). Rights were purchased to print it on the CD only; that does **not** cover streaming/video/social posting (see Cover songs) |
+| 6 | Times | 03:00 | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | |
+| 7 | Don't Walk Away | 04:37 | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932); [OnlineRadioBox](https://Onlineradiobox.com/album/200893079-don't-walk-away) | Album title track |
+| 8 | Junky | 02:47 | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932); [OnlineRadioBox](https://Onlineradiobox.com/album/200893079-don't-walk-away) | Spelling as listed |
+| 9 | 18 Wheels of Justice | 02:36 | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | **Original** (verified by Josh Kehoe, 22 Dec 2026) |
+| 10 | 10 Beers | 03:28 | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932); [OnlineRadioBox](https://Onlineradiobox.com/album/200893079-don't-walk-away) | |
+| 11 | Chester Copperpot | 03:26 | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | **Original** (verified by Josh Kehoe, 22 Dec 2026) |
+| 12 (hidden) | Revolution Rock | 04:07 | **Hidden track 12**, unlisted on the CD back cover (verified by Josh Kehoe, 22 Dec 2026; also Josh's Music library inventory, read 21 Dec 2026) | **Clash cover — confirmed** by Josh's filename "Revolution Rock (the clash)" on a live recording and verified by Josh, 22 Dec 2026; posting-rights caution applies. AllMusic/OnlineRadioBox list a track titled literally "." (04:07) — **likely their rendering of "Revolution Rock"**, the one album track they do not name (inference, not confirmed) |
 
-## Additional titles (Josh's Music library)
+## Additional songs
 
-Documented in Josh's Music library inventory, read 21 Dec 2026 with his permission (file dates are rip/import dates). Full folder contents in [Discography](discography.md) (Archive holdings).
+Everything not on the EP or album: early repertoire (band news archive, 2000–2002), the shelved album *We Rock, We Roll, We're Out of Control*, the *When Ska Meets Rap Vol. 1* split, *Live @ Priority* (2002), live-only songs and covers, demos/rough mixes, and working titles. Documented in Josh's Music library inventory (read 21 Dec 2026 with his permission; file dates are rip/import dates), the news archive, live video, and the setlist/rehearsal notes Josh provided 22 Dec 2026. Full folder contents in [Discography](discography.md) (Archive holdings).
 
-| Title | Where documented | Notes |
-|---|---|---|
-| Intro | *Laying Awake* track 1 | Instrumental; noted in both Soundcheck's and *The Informer*'s *Laying Awake* reviews (press clippings provided by Josh Kehoe, 22 Dec 2026) |
-| My2Cents | *Laying Awake* track 2 | Spelling as in filename; singled out in Soundcheck magazine's *Laying Awake* review (Ari Weinkle, press clipping provided by Josh Kehoe, 22 Dec 2026) |
-| System | *Laying Awake* track 4 | **Geoff of Jaya the Cat guest vocals** (site news, 15 May 2003; verified by Josh Kehoe, 22 Dec 2026) |
-| Lessons | *Laying Awake* track 5; also live sets | In live sets by Jan 2005 file dates |
-| Laying Awake | *Laying Awake* track 6 | EP title track |
-| Another Day | *Laying Awake* track 7; also live sets | **Geoff of Jaya the Cat guest vocals** (site news, 15 May 2003; verified by Josh Kehoe, 22 Dec 2026) |
-| Mopo Mafia | *Laying Awake* track 8; also *Live @ Priority* (2002) | Live clip from The Living Room was linked on the band's site (links dead when captured); described as a hometown-friends shout-out in *The Informer* (Univ. of Hartford), 4 Mar 2004 (press clipping provided by Josh Kehoe, 22 Dec 2026) |
-| Bob Marley Jam | *Laying Awake* bonus track 9 (verified by Josh Kehoe, 22 Dec 2026); Josh's library EP folder | **Bonus track after the 8 listed tracks** — the closing seven-minute Bob Marley cover described in *The Informer*'s 4 Mar 2004 review. Marley-derived jam/cover; posting-rights caution applies. The c.2004 press sheet's "10 song" count is off by one even with the bonus track — see [Verification](verification.md) Q60 (answered) |
-| Skippin' School | Shelved album track 5; also *Live @ Priority* (2002) | Also a shelved-album working title (news archive) |
-| Help | Shelved album track 6; *When Ska Meets Rap Vol. 1* split; also Live @ Priority (rejects) | **Beatles cover — confirmed** by the band's discography page listing "Help (Beatles)"; posting-rights caution |
-| Fridaze | Shelved album track 7; split; *Live @ Priority* (2002) | Spelling as in filename |
-| Mailman | Shelved album track 8; split | |
-| Joyride | Shelved album track 12; also Live @ Priority (rejects) | |
-| Moose Ballad | *Live @ Priority* (2002) track 1 | |
-| Bombshell | *Live @ Priority* (2002) | **Operation Ivy cover — confirmed** by the band's discography page listing; crowd-on-stage moment at the Priority battle (news archive, 4/8/2002); posting-rights caution |
-| Shaws | Live @ Priority (rejects) | |
-| Junky Rap | Other Studio Stuff | Companion/variant of "Junky" presumed — unconfirmed |
-| Chorus Song | New Demos (2006); handwritten practice plan, 30 Nov 2005 ("lyrics + horns + structure on 'Chorus song'") | **Early working name for "Dylan"** (verified by Josh Kehoe, 22 Dec 2026); still being finished in late 2005 |
-| Borrowed Time | Live @ The Middle East (2006) | |
-| Core-Us | RM rough mixes ("Core-Us FM1") | **Early working name for "Dylan"** (verified by Josh Kehoe, 22 Dec 2026) |
-| 18 Beers | RM rough mixes ("18 beers FM1") | Possibly a mashup/working title — unconfirmed |
-| Hedgecore | Live at Madison Arts Barn | **Operation Ivy cover — confirmed** by Josh's filename "Hedgecore (op ivy)"; posting-rights caution |
-| Badfish | Live @ The Middle East (2006) | **Sublime cover — confirmed** (verified by Josh Kehoe, 21 Dec 2026); posting-rights caution |
-| Date Rape | Live at Madison Arts Barn 2; Live @ The Middle East (2006) | **Sublime cover — confirmed** (verified by Josh Kehoe, 21 Dec 2026); posting-rights caution |
-| Sink Florida Sink | Live @ The Middle East (2006) | **Against Me! cover — confirmed** (verified by Josh Kehoe, 21 Dec 2026); posting-rights caution |
-| The Fear | Live video: ["Plan 17: The Fear Live"](https://youtube.com/watch?v=-2i8o5MTBSI) (jonchowe channel), Paradise Lounge, Boston, Jan 2008 | Played live Jan 2008; no release or library trace found yet |
-| White Man In Hammersmith Palais | Live video: ["Plan 17 playing White Man In Hammersmith live at Banner Fest 2010"](https://youtube.com/watch?v=dMD-30-U5bE) (rhyginglive channel) | **Clash cover**; played at the Bannerfest reunion, Hanson, 14 Aug 2010; posting-rights caution |
-| Gangsters | Live video: ["Raunstock 2012 - Plan 17 / Rhyging - (The Specials - Gangsters)"](https://youtube.com/watch?v=P-6XVa4-nVE) (KindPowder channel) | **Specials cover**; joint Plan 17 / Rhyging reunion set, Raunstock, Jul 2012; posting-rights caution |
-| Convenience Store | Live video: ["Raunstock 2012 - Plan 17 / Rhyging - (Jaya the Cat - Convenience Store)"](https://youtube.com/watch?v=HEHkZsYRZWw) (KindPowder channel) | **Jaya the Cat cover**; joint Plan 17 / Rhyging reunion set, Raunstock, Jul 2012; posting-rights caution |
-| Mr. Bobby | Printed two-set setlist (undated; provided by Josh Kehoe, 22 Dec 2026, `files/flyers2/IMG_0445.jpg`), Set 1 | **Manu Chao cover, live only** (**verified by Josh Kehoe, 22 Dec 2026**); no release/library trace. See [Verification](verification.md) Q66 |
-| Pub | Printed two-set setlist (undated, 22 Dec 2026), Set 1; also listed under "Covers" in handwritten rehearsal notes (`files/flyers2/IMG_0441.jpg`) | **Darkbuster cover, live only** (**verified by Josh Kehoe, 22 Dec 2026**). See [Verification](verification.md) Q66 |
-| Journey | Handwritten rehearsal notes (22 Dec 2026), "Newer Shit" list, noted "(sloppy) ending" | Presumably a Journey cover — unconfirmed; posting-rights caution if so — Q66 |
-| Manu Chao | Handwritten rehearsal notes (22 Dec 2026), "Covers" list, crossed out | The band's Manu Chao cover was **"Mr. Bobby"** (verified by Josh Kehoe, 22 Dec 2026), played live only; the crossed-out entry suggests it was dropped at that rehearsal stage, though it appears on the printed setlist — Q66 |
-| Bens Song / Josh Song / Chris Song | Handwritten rehearsal notes (22 Dec 2026), "New Songs" column | Working titles named for Ben Howe / Josh / Chris Johnson; what they became is open — Q66 |
-| Reggae Song | Handwritten practice plan, 30 Nov 2005 (`files/flyers2/IMG_0440.jpg`) | Working title; what it became is open — Q66 |
-| Or | Live: BSC Band Night, 5 Sep 2003 (*The Comment*, 18 Sep 2003) | **Darkbuster cover**, played closing the set; live only as documented; posting-rights caution |
-| Devil in Boston | Live video title only: "Plan 17 @ Kingston KofC - Devil in Boston 7/22/05" on Josh's YouTube channel [@joshmk](https://www.youtube.com/@joshmk) (uploaded ~2015, read 21 Dec 2026) | **Unreleased original** (verified by Josh Kehoe, 21 Dec 2026); no release, library, or news-archive trace. Played live 22 Jul 2005, Kingston KofC tour kickoff; still in the rehearsal rotation in the undated handwritten notes ("vocals, speed" — provided 22 Dec 2026) |
-
-## Early repertoire (band news archive, 2000–2002)
-
-Originals named in the band's plan17.net news posts (provided by Josh Kehoe 21 Dec 2026):
-
-| Title | Documented | Notes |
-|---|---|---|
-| Skankin' Scott | Written at the first practice, Dec 2000 (news archive, 12/17/2000) | The band's first song; 4-track demo Jan 2001; slated for the 1 Jul 2001 demo session |
-| Mr. Belvedere | Jan 2001 repertoire (news archive, 1/19/2001) | |
-| Johnny Danger | Jan 2001 repertoire (news archive, 1/19/2001) | |
-| I Wish I Had a Friend Named Sal | Jan 2001 repertoire (news archive, 1/19/2001) | |
-| Astro Pizza | Written Feb 2001 (news archive, 2/6/2001) | Music by Josh, lyrics by Dan; described as "a little irish"; slated for the 1 Jul 2001 demo session |
-| Lazy | Written Feb 2001 (news archive, 2/6/2001) | Music by Josh, lyrics by Moose; slated for the 1 Jul 2001 demo session |
-| Bus Driver Cal | Mar 2001 (news archive, 3/7/2001) | About a bus driver named Cal; recording attempted Jul 2001 and given up on during the session |
-| Almo Is White Trash | Slated for 1 Jul 2001 demo session (news archive, 6/24/2001) | Title as posted |
-| Bombshell | Played live Apr 2002 (news archive, 4/8/2002) | Operation Ivy cover (confirmed by band discography page); crowd on stage for it at the Priority Music battle of the bands; on *Live @ Priority* (2002) |
-
-Early covers are listed under Cover songs below.
+| Title | Category | Where documented | Notes |
+|---|---|---|---|
+| Skankin' Scott | Early original | Written at the first practice, Dec 2000 (news archive, 12/17/2000); shelved album; *Demo* (2001) | The band's first song; 4-track demo Jan 2001; slated for the 1 Jul 2001 demo session |
+| Mr. Belvedere | Early original | Jan 2001 repertoire (news archive, 1/19/2001); shelved album | |
+| Johnny Danger | Early original | Jan 2001 repertoire (news archive, 1/19/2001) | Has not surfaced in the library inventory |
+| I Wish I Had a Friend Named Sal | Early original | Jan 2001 repertoire (news archive, 1/19/2001) | Has not surfaced in the library inventory |
+| Astro Pizza | Early original | Written Feb 2001 (news archive, 2/6/2001); shelved album; *Demo* (2001) | Music by Josh, lyrics by Dan; described as "a little irish"; slated for the 1 Jul 2001 demo session |
+| Lazy | Early original | Written Feb 2001 (news archive, 2/6/2001); shelved album; *Demo* (2001) | Music by Josh, lyrics by Moose; slated for the 1 Jul 2001 demo session |
+| Bus Driver Cal | Early original | Mar 2001 (news archive, 3/7/2001); shelved album | About a bus driver named Cal; recording attempted Jul 2001 and given up on during the session |
+| Almo Is White Trash | Early original | Slated for 1 Jul 2001 demo session (news archive, 6/24/2001); shelved album; *Demo* (2001) | Title as posted |
+| Skippin' School | Shelved album | Shelved album track 5; also *Live @ Priority* (2002) | Also a shelved-album working title (news archive) |
+| Help | Cover | Shelved album track 6; *When Ska Meets Rap Vol. 1* split; also Live @ Priority (rejects) | **Beatles cover — confirmed** by the band's discography page listing "Help (Beatles)"; posting-rights caution |
+| Fridaze | Shelved album / split | Shelved album track 7; split; *Live @ Priority* (2002) | Spelling as in filename |
+| Mailman | Shelved album / split | Shelved album track 8; split | |
+| Joyride | Shelved album | Shelved album track 12; also Live @ Priority (rejects) | |
+| Should I Stay Or Should I Go | Cover | Shelved album | **Clash cover — confirmed** (verified by Josh Kehoe, 21 Dec 2026); posting-rights caution |
+| Moose Ballad | Live recording | *Live @ Priority* (2002) track 1 | |
+| Bombshell | Cover | *Live @ Priority* (2002); played live Apr 2002 (news archive, 4/8/2002) | **Operation Ivy cover — confirmed** by the band's discography page listing; crowd-on-stage moment at the Priority battle (news archive, 4/8/2002); posting-rights caution |
+| Shaws | Live recording | Live @ Priority (rejects) | |
+| Yellin in My Ear / Knowledge | Early covers | News archive, 2000–2001 | **Operation Ivy covers**; plus a further Op Ivy cover worked up Nov 2001, title unstated; posting-rights caution |
+| Or | Cover, live only | Live: BSC Band Night, 5 Sep 2003 (*The Comment*, 18 Sep 2003) | **Darkbuster cover**, played closing the set; live only as documented; posting-rights caution |
+| Devil in Boston | Unreleased original | Live video title only: "Plan 17 @ Kingston KofC - Devil in Boston 7/22/05" on Josh's YouTube channel [@joshmk](https://www.youtube.com/@joshmk) (uploaded ~2015, read 21 Dec 2026) | **Unreleased original** (verified by Josh Kehoe, 21 Dec 2026); no release, library, or news-archive trace. Played live 22 Jul 2005, Kingston KofC tour kickoff; still in the rehearsal rotation in the undated handwritten notes ("vocals, speed" — provided 22 Dec 2026) |
+| Hedgecore | Cover | Live at Madison Arts Barn | **Operation Ivy cover — confirmed** by Josh's filename "Hedgecore (op ivy)"; posting-rights caution |
+| Badfish | Cover | Live @ The Middle East (2006) | **Sublime cover — confirmed** (verified by Josh Kehoe, 21 Dec 2026); posting-rights caution |
+| Date Rape | Cover | Live at Madison Arts Barn 2; Live @ The Middle East (2006) | **Sublime cover — confirmed** (verified by Josh Kehoe, 21 Dec 2026); posting-rights caution |
+| Sink Florida Sink | Cover | Live @ The Middle East (2006) | **Against Me! cover — confirmed** (verified by Josh Kehoe, 21 Dec 2026); posting-rights caution |
+| Borrowed Time | Live recording | Live @ The Middle East (2006) | |
+| Junky Rap | Studio outtake | Other Studio Stuff | Companion/variant of "Junky" presumed — unconfirmed |
+| Chorus Song | Working title | New Demos (2006); handwritten practice plan, 30 Nov 2005 ("lyrics + horns + structure on 'Chorus song'") | **Early working name for "Dylan"** (verified by Josh Kehoe, 22 Dec 2026); still being finished in late 2005 |
+| Core-Us | Working title | RM rough mixes ("Core-Us FM1") | **Early working name for "Dylan"** (verified by Josh Kehoe, 22 Dec 2026) |
+| 18 Beers | Rough mix | RM rough mixes ("18 beers FM1") | Possibly a mashup/working title — unconfirmed |
+| Mr. Bobby | Cover, live only | Printed two-set setlist (undated; provided by Josh Kehoe, 22 Dec 2026, `files/flyers2/IMG_0445.jpg`), Set 1 | **Manu Chao cover, live only** (**verified by Josh Kehoe, 22 Dec 2026**); no release/library trace. See [Verification](verification.md) Q66 |
+| Pub | Cover, live only | Printed two-set setlist (undated, 22 Dec 2026), Set 1; also listed under "Covers" in handwritten rehearsal notes (`files/flyers2/IMG_0441.jpg`) | **Darkbuster cover, live only** (**verified by Josh Kehoe, 22 Dec 2026**). See [Verification](verification.md) Q66 |
+| Journey | Working title / cover? | Handwritten rehearsal notes (22 Dec 2026), "Newer Shit" list, noted "(sloppy) ending" | Presumably a Journey cover — unconfirmed; posting-rights caution if so — Q66 |
+| Manu Chao | Rehearsal entry | Handwritten rehearsal notes (22 Dec 2026), "Covers" list, crossed out | The band's Manu Chao cover was **"Mr. Bobby"** (verified by Josh Kehoe, 22 Dec 2026), played live only; the crossed-out entry suggests it was dropped at that rehearsal stage, though it appears on the printed setlist — Q66 |
+| Bens Song / Josh Song / Chris Song | Working titles | Handwritten rehearsal notes (22 Dec 2026), "New Songs" column | Working titles named for Ben Howe / Josh / Chris Johnson; what they became is open — Q66 |
+| Reggae Song | Working title | Handwritten practice plan, 30 Nov 2005 (`files/flyers2/IMG_0440.jpg`) | Working title; what it became is open — Q66 |
+| The Fear | Live only | Live video: ["Plan 17: The Fear Live"](https://youtube.com/watch?v=-2i8o5MTBSI) (jonchowe channel), Paradise Lounge, Boston, Jan 2008 | Played live Jan 2008; no release or library trace found yet |
+| White Man In Hammersmith Palais | Cover, live only | Live video: ["Plan 17 playing White Man In Hammersmith live at Banner Fest 2010"](https://youtube.com/watch?v=dMD-30-U5bE) (rhyginglive channel) | **Clash cover**; played at the Bannerfest reunion, Hanson, 14 Aug 2010; posting-rights caution |
+| Gangsters | Cover, live only | Live video: ["Raunstock 2012 - Plan 17 / Rhyging - (The Specials - Gangsters)"](https://youtube.com/watch?v=P-6XVa4-nVE) (KindPowder channel) | **Specials cover**; joint Plan 17 / Rhyging reunion set, Raunstock, Jul 2012; posting-rights caution |
+| Convenience Store | Cover, live only | Live video: ["Raunstock 2012 - Plan 17 / Rhyging - (Jaya the Cat - Convenience Store)"](https://youtube.com/watch?v=HEHkZsYRZWw) (KindPowder channel) | **Jaya the Cat cover**; joint Plan 17 / Rhyging reunion set, Raunstock, Jul 2012; posting-rights caution |
 
 Early originals that survive on the shelved album (Josh's Music library): Skankin' Scott, Astro Pizza, Almo Is White Trash, Mr. Belvedere, Lazy, Bus Driver Cal. Four of them — Skankin Scott, Almo is White Trash, Astro Pizza, Lazy — also make up the *Demo* (2001) track listing on the band's discography page (Wayback Machine capture of `badlarryrec.tripod.com/music.htm`, 24 Aug 2004, read 21 Dec 2026). Bombshell survives in the *Live @ Priority* (2002) recording. Johnny Danger and I Wish I Had a Friend Named Sal have not surfaced in the library inventory. No early-original titles appear on the *Laying Awake* EP or *Don't Walk Away* track listings. Titles on the Handsome B Wonderful side of the *When Ska Meets Rap Vol. 1* split (Francis, Horny on the Run, Erection, Oh Lordy (Dirty Shemale Mix), The Captain & the B) are presumably that act's songs, not Plan 17's (inference) — see [Discography](discography.md).
 
@@ -104,6 +100,7 @@ Confirmed covers (detail in the tables above; **posting-rights caution applies t
 - **Darkbuster:** "Or" (live, 2003), "Pub" (live only). **Manu Chao:** "Mr. Bobby" (live only). **The Specials:** "Gangsters" (Raunstock 2012). **Jaya the Cat:** "Convenience Store" (Raunstock 2012).
 - **Unconfirmed:** "Journey" (rehearsal notes — presumably a Journey cover, which song open, Q66).
 - **Originals, not covers:** "Dylan" (early working names "Chorus Song" / "Core-Us"), "Chester Copperpot," and "18 Wheels of Justice" are Plan 17 originals (verified by Josh Kehoe, 22 Dec 2026; Q11/Q39 answered).
+
 
 ## Lyrics — *Laying Awake* booklet (provided by Josh Kehoe, 22 Dec 2026)
 

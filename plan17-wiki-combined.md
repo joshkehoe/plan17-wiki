@@ -11,6 +11,7 @@ Plan 17 was a ska/punk band from Hanson, Massachusetts (South Shore), later desc
 
 ## Changelog (compact)
 
+- **22 Dec 2026 (restructure):** [Songs](songs.md) reorganized into *Laying Awake* EP table (9 rows), *Don't Walk Away* album table (12 rows), and one Additional songs table (39 rows); [Shows](shows.md) 2004 converted to table format (31 rows) and 2005/2006 tour dates integrated into the year tables as marked tour rows (9 + 16 rows) instead of separate sections.
 - **22 Dec 2026 (answers):** Ben Howe joined "maybe 03/04" per Josh's recollection (conflicts with site news June 2004 — flagged, Q42); Mike Grant is not Matthew "Thew" Champney (Q45/Q48); "Dylan," "Chester Copperpot," "18 Wheels of Justice" are originals (Q11); "Chorus Song"/"Core-Us" early working names for "Dylan" (Q39); Geoff sings on "System" and "Another Day" (Q69); *Don't Walk Away* recorded at Priority Studios, Hanson, MA, engineered by Steve Foote, mastered at Peerless Mastering, produced by Plan 17, band Josh/Chris/Moose/Scott/Rick Stache/Ben/Thew (Q10); 2005 tour dates were the flyer routing (Q52); Glenburn venue is Glenburn Fire House (Q64); Midnight Shakedown date 8 Sep 2006 (Q68).
 - **22 Dec 2026:** YouTube playlist (10 videos, five channels) documenting 119 Gallery Lowell (29 Dec 2007), Paradise Lounge Boston played (Jan 2008), Banner Fest 2010, and Raunstock 2012 reunion (Pembroke, MA); Club 58 Quincy video (most-viewed clip found); press-kit clippings (CTSka, Soundcheck, *The Comment* BSC Band Night 5 Sep 2003, c.2004 bio one-sheet, *The Informer* 4 Mar 2004); 2006 merch-table photos; *Laying Awake* booklet (full credits; lyrics for tracks 2–8 in [Songs](songs.md)); discography settled (*We Rock* not officially released; *Laying Awake* 8 listed tracks + bonus "Bob Marley Jam"); 19-photo flyers/programs/notes batch (Glenburn bill, two-set setlist, Midnight Shakedown program and six-piece lineup, practice notes and 7 Dec 2005 O'Brien's date, "Last Show EVER" flyer, *Demo 7/01* art, *Don't Walk Away* back cover/tray); Josh's answers (hidden track 12 "Revolution Rock"; "Last Show EVER" cancelled, not played; 29 May 2004 likely Dan's last show; "Mr. Bobby"/"Pub" covers); Rick "Stache" Moore spelling corrected throughout.
 - **21 Dec 2026:** Wiki created from online research; Josh-verified facts (rounds 1–2: roster, hometown, name origin, Skankin' Scott = Scott Cappellini, Evil Plan imprint, "5446" rights scope, Spotify ownership, active years, covers, Emergenza 9th place official); band news archive integrated; Music library inventory integrated (definitive track listings, archive holdings); Wayback transcription integrated (past-shows list 2001–2005, EP year corrected to 2003, early discography, lineup changes); 14 flyers + Bill's Bar chalkboard integrated; 2005 tour flyers (routing conflict, Q52); photo-verified shows 2004–2013 (BU Halloween, Wingdom Fest, Bill's Bar ×4, Middle East ×3, Baseball Tavern, Harpers Ferry FHA reunion, Midnight Shakedown, Bannerfest ×2); Dan→Scott drummer handover dated at both ends; Big Orange Bonanza schedule and full "Our Dicks Are Huge Tour 2006" routing.
@@ -385,94 +386,90 @@ Note: Discogs results for "Plan 17" refer to an unrelated 1990s emo/hardcore lab
 
 See also: [Discography](discography.md) · [Members](members.md) · [Verification](verification.md)
 
-Song titles are documented online (table below), in the band's own news archive (plan17.net posts, provided by Josh Kehoe 21 Dec 2026) and archived website discography page (Wayback Machine capture of `badlarryrec.tripod.com/music.htm`, 24 Aug 2004, read 21 Dec 2026), and — definitively for the releases and the shelved album — in **Josh's Music library inventory, read 21 Dec 2026 with his permission** (file/folder names and file dates from `~/Music/Music/Media.localized/Music/Plan 17/` on his Mac; file dates are rip/import dates, not necessarily recording/release dates). No lyrics or chord/tab pages were found online (the band site's `lyrics.htm` was never archived). Release track order below is from Josh's library and the band's discography page; [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932)'s song list is an alphabetical-ish aggregate.
+Songs are organized by release: the *Laying Awake* EP table and the *Don't Walk Away* album table first (in track order), then one **Additional songs** table for everything else — demos, the shelved album, live-only songs, covers, and working titles. Release credits, recording details, and full track listings live in [Discography](discography.md); this page carries per-song notes, durations, and cover/rights status.
 
-## Album and EP titles documented online
+Sources: titles documented online ([AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932), [OnlineRadioBox](https://Onlineradiobox.com/album/200893079-don't-walk-away), the band's MySpace page via Wayback Machine capture, Apr 2016), the band's own news archive (plan17.net posts, provided by Josh Kehoe 21 Dec 2026), the archived website discography page (Wayback Machine capture of `badlarryrec.tripod.com/music.htm`, 24 Aug 2004, read 21 Dec 2026), press clippings and flyers/notes Josh provided 22 Dec 2026, and — definitively for the releases and the shelved album — **Josh's Music library inventory, read 21 Dec 2026 with his permission** (file/folder names and file dates from `~/Music/Music/Media.localized/Music/Plan 17/` on his Mac; file dates are rip/import dates, not necessarily recording/release dates). No lyrics or chord/tab pages were found online (the band site's `lyrics.htm` was never archived); *Laying Awake* lyrics transcribed from the CD booklet are below.
 
-| Title | Where documented | Duration | Notes |
+## *Laying Awake* (EP, 2003)
+
+Eight listed tracks plus a bonus track 9. Track order from the CD back cover and Josh's Music library; credits in [Discography](discography.md). Durations are not documented online for the EP.
+
+| # | Title | Duration | Notes |
 |---|---|---|---|
-| 10 Beers | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932); [OnlineRadioBox](https://Onlineradiobox.com/album/200893079-don't-walk-away) | 03:28 | |
-| 18 Wheels of Justice | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | 02:36 | **Original** (verified by Josh Kehoe, 22 Dec 2026) |
-| 5446 | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | 03:50 | **Toots & the Maytals cover — confirmed** (verified by Josh Kehoe, 21 Dec 2026). Rights were purchased to print it on the CD only; that does **not** cover streaming/video/social posting (see below) |
-| Chester Copperpot | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | 03:26 | **Original** (verified by Josh Kehoe, 22 Dec 2026) |
-| Don't Walk Away | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932); [OnlineRadioBox](https://Onlineradiobox.com/album/200893079-don't-walk-away) | 04:37 | Album title track |
-| Dylan | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932); [OnlineRadioBox](https://Onlineradiobox.com/album/200893079-don't-walk-away) | 04:35 | **Original** (verified by Josh Kehoe, 22 Dec 2026); early working names "Chorus Song" and "Core-Us" (see below) |
-| Junky | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932); [OnlineRadioBox](https://Onlineradiobox.com/album/200893079-don't-walk-away) | 02:47 | Spelling as listed |
-| Just the Way | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | — | |
-| Kim's Song | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | — | Possibly about/for Kim McCabe — unproven; see [Members](members.md) |
-| No Cause for Concern | *Laying Awake* EP track 3 (Josh's Music library inventory, read 21 Dec 2026); also [Art of the Mix](https://www.artofthemix.org/mix/91214/) | — | Confirmed EP track (see below) |
-| One Shot | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | — | |
-| Times | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | 03:00 | |
-| Revolution Rock | *Don't Walk Away* **hidden track 12**, unlisted on the CD back cover (verified by Josh Kehoe, 22 Dec 2026; also Josh's Music library inventory, read 21 Dec 2026) | 04:07 | **Clash cover — confirmed** by Josh's filename "Revolution Rock (the clash)" on a live recording and verified by Josh, 22 Dec 2026; posting-rights caution applies |
-| . | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932); [OnlineRadioBox](https://Onlineradiobox.com/album/200893079-don't-walk-away) | 04:07 | Title literally rendered as a period — **likely AllMusic's rendering of "Revolution Rock"**, the one album track it does not name (inference, not confirmed) |
+| 1 | Intro | — | Instrumental; noted in both Soundcheck's and *The Informer*'s *Laying Awake* reviews (press clippings provided by Josh Kehoe, 22 Dec 2026) |
+| 2 | My2Cents | — | Spelling as in filename/booklet; singled out in Soundcheck magazine's *Laying Awake* review (Ari Weinkle, press clipping provided by Josh Kehoe, 22 Dec 2026). Lyrics below |
+| 3 | No Cause for Concern | — | Also appears in a user-made Art of the Mix mix, "Skank for Life," described by its maker as containing "a lot of local-ish New England ska," sequenced near Bim Skala Bim and Catch 22's "Dear Sergio" ([Art of the Mix](https://www.artofthemix.org/mix/91214/)) — consistent with EP circulation in New England. It does not appear in AllMusic's album list. Not to be confused with Vice Squad's album of the same name ([Ruled out](ruled-out.md)). Lyrics below |
+| 4 | System | — | **Geoff of Jaya the Cat guest vocals** (site news, 15 May 2003; verified by Josh Kehoe, 22 Dec 2026). Lyrics below |
+| 5 | Lessons | — | Also in live sets by Jan 2005 file dates. Lyrics below |
+| 6 | Laying Awake | — | EP title track. Lyrics below |
+| 7 | Another Day | — | **Geoff of Jaya the Cat guest vocals** (site news, 15 May 2003; verified by Josh Kehoe, 22 Dec 2026); also in live sets. Lyrics below |
+| 8 | Mopo Mafia | — | Also on *Live @ Priority* (2002). A live clip from The Living Room was linked on the band's site (links dead when captured); described as a hometown-friends shout-out in *The Informer* (Univ. of Hartford), 4 Mar 2004 (press clipping provided by Josh Kehoe, 22 Dec 2026). Lyrics below |
+| 9 (bonus) | Bob Marley Jam | — | **Bonus track after the 8 listed tracks** (verified by Josh Kehoe, 22 Dec 2026; Josh's library EP folder) — the closing seven-minute Bob Marley cover described in *The Informer*'s 4 Mar 2004 review. Marley-derived jam/cover; posting-rights caution applies. The c.2004 press sheet's "10 song" count is off by one even with the bonus track — see [Verification](verification.md) Q60 (answered) |
 
-Durations are from [OnlineRadioBox](https://Onlineradiobox.com/album/200893079-don't-walk-away)'s partial listing and the band's MySpace page (Wayback Machine capture, Apr 2016, read 21 Dec 2026); the two agree where they overlap. Still unknown: Dylan is 04:35 (OnlineRadioBox only); Just the Way, Kim's Song, One Shot, and No Cause for Concern durations undocumented. Definitive release track order is from Josh's Music library — see [Discography](discography.md): *Don't Walk Away* runs Dylan, Just The Way, Kims Song, One Shot, 5446, Times, Don't Walk Away, Junky, 18 Wheels of Justice, 10 Beers, Chester Copperpot, Revolution Rock. Note the library filename spelling "Kims Song" (no apostrophe) vs. AllMusic's "Kim's Song."
+## *Don't Walk Away* (album, 2006)
 
-## "No Cause for Concern"
+Eleven listed tracks plus hidden track 12. Track order from Josh's Music library and the CD back cover; credits in [Discography](discography.md). Durations are from [OnlineRadioBox](https://Onlineradiobox.com/album/200893079-don't-walk-away)'s partial listing and the band's MySpace page (Wayback Machine capture, Apr 2016, read 21 Dec 2026); the two agree where they overlap. Still undocumented: Just the Way, Kim's Song, and One Shot durations. Note the library filename spelling "Kims Song" (no apostrophe) vs. AllMusic's "Kim's Song."
 
-**Confirmed:** track 3 of the *Laying Awake* EP (Josh's Music library inventory, read 21 Dec 2026 with his permission). It also appears in a user-made Art of the Mix mix, "Skank for Life," described by its maker as containing "a lot of local-ish New England ska," sequenced near Bim Skala Bim and Catch 22's "Dear Sergio" ([Art of the Mix](https://www.artofthemix.org/mix/91214/)) — consistent with EP circulation in New England. It does not appear in AllMusic's album list. Not to be confused with Vice Squad's album of the same name ([Ruled out](ruled-out.md)).
+| # | Title | Duration | Where documented | Notes |
+|---|---|---|---|---|
+| 1 | Dylan | 04:35 | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932); [OnlineRadioBox](https://Onlineradiobox.com/album/200893079-don't-walk-away) (duration OnlineRadioBox only) | **Original** (verified by Josh Kehoe, 22 Dec 2026); early working names "Chorus Song" and "Core-Us" (see Additional songs) |
+| 2 | Just the Way | — | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | |
+| 3 | Kim's Song | — | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | Possibly about/for Kim McCabe — unproven; see [Members](members.md) |
+| 4 | One Shot | — | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | |
+| 5 | 5446 | 03:50 | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | **Toots & the Maytals cover — confirmed** (verified by Josh Kehoe, 21 Dec 2026). Rights were purchased to print it on the CD only; that does **not** cover streaming/video/social posting (see Cover songs) |
+| 6 | Times | 03:00 | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | |
+| 7 | Don't Walk Away | 04:37 | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932); [OnlineRadioBox](https://Onlineradiobox.com/album/200893079-don't-walk-away) | Album title track |
+| 8 | Junky | 02:47 | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932); [OnlineRadioBox](https://Onlineradiobox.com/album/200893079-don't-walk-away) | Spelling as listed |
+| 9 | 18 Wheels of Justice | 02:36 | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | **Original** (verified by Josh Kehoe, 22 Dec 2026) |
+| 10 | 10 Beers | 03:28 | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932); [OnlineRadioBox](https://Onlineradiobox.com/album/200893079-don't-walk-away) | |
+| 11 | Chester Copperpot | 03:26 | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | **Original** (verified by Josh Kehoe, 22 Dec 2026) |
+| 12 (hidden) | Revolution Rock | 04:07 | **Hidden track 12**, unlisted on the CD back cover (verified by Josh Kehoe, 22 Dec 2026; also Josh's Music library inventory, read 21 Dec 2026) | **Clash cover — confirmed** by Josh's filename "Revolution Rock (the clash)" on a live recording and verified by Josh, 22 Dec 2026; posting-rights caution applies. AllMusic/OnlineRadioBox list a track titled literally "." (04:07) — **likely their rendering of "Revolution Rock"**, the one album track they do not name (inference, not confirmed) |
 
-## Additional titles (Josh's Music library)
+## Additional songs
 
-Documented in Josh's Music library inventory, read 21 Dec 2026 with his permission (file dates are rip/import dates). Full folder contents in [Discography](discography.md) (Archive holdings).
+Everything not on the EP or album: early repertoire (band news archive, 2000–2002), the shelved album *We Rock, We Roll, We're Out of Control*, the *When Ska Meets Rap Vol. 1* split, *Live @ Priority* (2002), live-only songs and covers, demos/rough mixes, and working titles. Documented in Josh's Music library inventory (read 21 Dec 2026 with his permission; file dates are rip/import dates), the news archive, live video, and the setlist/rehearsal notes Josh provided 22 Dec 2026. Full folder contents in [Discography](discography.md) (Archive holdings).
 
-| Title | Where documented | Notes |
-|---|---|---|
-| Intro | *Laying Awake* track 1 | Instrumental; noted in both Soundcheck's and *The Informer*'s *Laying Awake* reviews (press clippings provided by Josh Kehoe, 22 Dec 2026) |
-| My2Cents | *Laying Awake* track 2 | Spelling as in filename; singled out in Soundcheck magazine's *Laying Awake* review (Ari Weinkle, press clipping provided by Josh Kehoe, 22 Dec 2026) |
-| System | *Laying Awake* track 4 | **Geoff of Jaya the Cat guest vocals** (site news, 15 May 2003; verified by Josh Kehoe, 22 Dec 2026) |
-| Lessons | *Laying Awake* track 5; also live sets | In live sets by Jan 2005 file dates |
-| Laying Awake | *Laying Awake* track 6 | EP title track |
-| Another Day | *Laying Awake* track 7; also live sets | **Geoff of Jaya the Cat guest vocals** (site news, 15 May 2003; verified by Josh Kehoe, 22 Dec 2026) |
-| Mopo Mafia | *Laying Awake* track 8; also *Live @ Priority* (2002) | Live clip from The Living Room was linked on the band's site (links dead when captured); described as a hometown-friends shout-out in *The Informer* (Univ. of Hartford), 4 Mar 2004 (press clipping provided by Josh Kehoe, 22 Dec 2026) |
-| Bob Marley Jam | *Laying Awake* bonus track 9 (verified by Josh Kehoe, 22 Dec 2026); Josh's library EP folder | **Bonus track after the 8 listed tracks** — the closing seven-minute Bob Marley cover described in *The Informer*'s 4 Mar 2004 review. Marley-derived jam/cover; posting-rights caution applies. The c.2004 press sheet's "10 song" count is off by one even with the bonus track — see [Verification](verification.md) Q60 (answered) |
-| Skippin' School | Shelved album track 5; also *Live @ Priority* (2002) | Also a shelved-album working title (news archive) |
-| Help | Shelved album track 6; *When Ska Meets Rap Vol. 1* split; also Live @ Priority (rejects) | **Beatles cover — confirmed** by the band's discography page listing "Help (Beatles)"; posting-rights caution |
-| Fridaze | Shelved album track 7; split; *Live @ Priority* (2002) | Spelling as in filename |
-| Mailman | Shelved album track 8; split | |
-| Joyride | Shelved album track 12; also Live @ Priority (rejects) | |
-| Moose Ballad | *Live @ Priority* (2002) track 1 | |
-| Bombshell | *Live @ Priority* (2002) | **Operation Ivy cover — confirmed** by the band's discography page listing; crowd-on-stage moment at the Priority battle (news archive, 4/8/2002); posting-rights caution |
-| Shaws | Live @ Priority (rejects) | |
-| Junky Rap | Other Studio Stuff | Companion/variant of "Junky" presumed — unconfirmed |
-| Chorus Song | New Demos (2006); handwritten practice plan, 30 Nov 2005 ("lyrics + horns + structure on 'Chorus song'") | **Early working name for "Dylan"** (verified by Josh Kehoe, 22 Dec 2026); still being finished in late 2005 |
-| Borrowed Time | Live @ The Middle East (2006) | |
-| Core-Us | RM rough mixes ("Core-Us FM1") | **Early working name for "Dylan"** (verified by Josh Kehoe, 22 Dec 2026) |
-| 18 Beers | RM rough mixes ("18 beers FM1") | Possibly a mashup/working title — unconfirmed |
-| Hedgecore | Live at Madison Arts Barn | **Operation Ivy cover — confirmed** by Josh's filename "Hedgecore (op ivy)"; posting-rights caution |
-| Badfish | Live @ The Middle East (2006) | **Sublime cover — confirmed** (verified by Josh Kehoe, 21 Dec 2026); posting-rights caution |
-| Date Rape | Live at Madison Arts Barn 2; Live @ The Middle East (2006) | **Sublime cover — confirmed** (verified by Josh Kehoe, 21 Dec 2026); posting-rights caution |
-| Sink Florida Sink | Live @ The Middle East (2006) | **Against Me! cover — confirmed** (verified by Josh Kehoe, 21 Dec 2026); posting-rights caution |
-| The Fear | Live video: ["Plan 17: The Fear Live"](https://youtube.com/watch?v=-2i8o5MTBSI) (jonchowe channel), Paradise Lounge, Boston, Jan 2008 | Played live Jan 2008; no release or library trace found yet |
-| White Man In Hammersmith Palais | Live video: ["Plan 17 playing White Man In Hammersmith live at Banner Fest 2010"](https://youtube.com/watch?v=dMD-30-U5bE) (rhyginglive channel) | **Clash cover**; played at the Bannerfest reunion, Hanson, 14 Aug 2010; posting-rights caution |
-| Gangsters | Live video: ["Raunstock 2012 - Plan 17 / Rhyging - (The Specials - Gangsters)"](https://youtube.com/watch?v=P-6XVa4-nVE) (KindPowder channel) | **Specials cover**; joint Plan 17 / Rhyging reunion set, Raunstock, Jul 2012; posting-rights caution |
-| Convenience Store | Live video: ["Raunstock 2012 - Plan 17 / Rhyging - (Jaya the Cat - Convenience Store)"](https://youtube.com/watch?v=HEHkZsYRZWw) (KindPowder channel) | **Jaya the Cat cover**; joint Plan 17 / Rhyging reunion set, Raunstock, Jul 2012; posting-rights caution |
-| Mr. Bobby | Printed two-set setlist (undated; provided by Josh Kehoe, 22 Dec 2026, `files/flyers2/IMG_0445.jpg`), Set 1 | **Manu Chao cover, live only** (**verified by Josh Kehoe, 22 Dec 2026**); no release/library trace. See [Verification](verification.md) Q66 |
-| Pub | Printed two-set setlist (undated, 22 Dec 2026), Set 1; also listed under "Covers" in handwritten rehearsal notes (`files/flyers2/IMG_0441.jpg`) | **Darkbuster cover, live only** (**verified by Josh Kehoe, 22 Dec 2026**). See [Verification](verification.md) Q66 |
-| Journey | Handwritten rehearsal notes (22 Dec 2026), "Newer Shit" list, noted "(sloppy) ending" | Presumably a Journey cover — unconfirmed; posting-rights caution if so — Q66 |
-| Manu Chao | Handwritten rehearsal notes (22 Dec 2026), "Covers" list, crossed out | The band's Manu Chao cover was **"Mr. Bobby"** (verified by Josh Kehoe, 22 Dec 2026), played live only; the crossed-out entry suggests it was dropped at that rehearsal stage, though it appears on the printed setlist — Q66 |
-| Bens Song / Josh Song / Chris Song | Handwritten rehearsal notes (22 Dec 2026), "New Songs" column | Working titles named for Ben Howe / Josh / Chris Johnson; what they became is open — Q66 |
-| Reggae Song | Handwritten practice plan, 30 Nov 2005 (`files/flyers2/IMG_0440.jpg`) | Working title; what it became is open — Q66 |
-| Or | Live: BSC Band Night, 5 Sep 2003 (*The Comment*, 18 Sep 2003) | **Darkbuster cover**, played closing the set; live only as documented; posting-rights caution |
-| Devil in Boston | Live video title only: "Plan 17 @ Kingston KofC - Devil in Boston 7/22/05" on Josh's YouTube channel [@joshmk](https://www.youtube.com/@joshmk) (uploaded ~2015, read 21 Dec 2026) | **Unreleased original** (verified by Josh Kehoe, 21 Dec 2026); no release, library, or news-archive trace. Played live 22 Jul 2005, Kingston KofC tour kickoff; still in the rehearsal rotation in the undated handwritten notes ("vocals, speed" — provided 22 Dec 2026) |
-
-## Early repertoire (band news archive, 2000–2002)
-
-Originals named in the band's plan17.net news posts (provided by Josh Kehoe 21 Dec 2026):
-
-| Title | Documented | Notes |
-|---|---|---|
-| Skankin' Scott | Written at the first practice, Dec 2000 (news archive, 12/17/2000) | The band's first song; 4-track demo Jan 2001; slated for the 1 Jul 2001 demo session |
-| Mr. Belvedere | Jan 2001 repertoire (news archive, 1/19/2001) | |
-| Johnny Danger | Jan 2001 repertoire (news archive, 1/19/2001) | |
-| I Wish I Had a Friend Named Sal | Jan 2001 repertoire (news archive, 1/19/2001) | |
-| Astro Pizza | Written Feb 2001 (news archive, 2/6/2001) | Music by Josh, lyrics by Dan; described as "a little irish"; slated for the 1 Jul 2001 demo session |
-| Lazy | Written Feb 2001 (news archive, 2/6/2001) | Music by Josh, lyrics by Moose; slated for the 1 Jul 2001 demo session |
-| Bus Driver Cal | Mar 2001 (news archive, 3/7/2001) | About a bus driver named Cal; recording attempted Jul 2001 and given up on during the session |
-| Almo Is White Trash | Slated for 1 Jul 2001 demo session (news archive, 6/24/2001) | Title as posted |
-| Bombshell | Played live Apr 2002 (news archive, 4/8/2002) | Operation Ivy cover (confirmed by band discography page); crowd on stage for it at the Priority Music battle of the bands; on *Live @ Priority* (2002) |
-
-Early covers are listed under Cover songs below.
+| Title | Category | Where documented | Notes |
+|---|---|---|---|
+| Skankin' Scott | Early original | Written at the first practice, Dec 2000 (news archive, 12/17/2000); shelved album; *Demo* (2001) | The band's first song; 4-track demo Jan 2001; slated for the 1 Jul 2001 demo session |
+| Mr. Belvedere | Early original | Jan 2001 repertoire (news archive, 1/19/2001); shelved album | |
+| Johnny Danger | Early original | Jan 2001 repertoire (news archive, 1/19/2001) | Has not surfaced in the library inventory |
+| I Wish I Had a Friend Named Sal | Early original | Jan 2001 repertoire (news archive, 1/19/2001) | Has not surfaced in the library inventory |
+| Astro Pizza | Early original | Written Feb 2001 (news archive, 2/6/2001); shelved album; *Demo* (2001) | Music by Josh, lyrics by Dan; described as "a little irish"; slated for the 1 Jul 2001 demo session |
+| Lazy | Early original | Written Feb 2001 (news archive, 2/6/2001); shelved album; *Demo* (2001) | Music by Josh, lyrics by Moose; slated for the 1 Jul 2001 demo session |
+| Bus Driver Cal | Early original | Mar 2001 (news archive, 3/7/2001); shelved album | About a bus driver named Cal; recording attempted Jul 2001 and given up on during the session |
+| Almo Is White Trash | Early original | Slated for 1 Jul 2001 demo session (news archive, 6/24/2001); shelved album; *Demo* (2001) | Title as posted |
+| Skippin' School | Shelved album | Shelved album track 5; also *Live @ Priority* (2002) | Also a shelved-album working title (news archive) |
+| Help | Cover | Shelved album track 6; *When Ska Meets Rap Vol. 1* split; also Live @ Priority (rejects) | **Beatles cover — confirmed** by the band's discography page listing "Help (Beatles)"; posting-rights caution |
+| Fridaze | Shelved album / split | Shelved album track 7; split; *Live @ Priority* (2002) | Spelling as in filename |
+| Mailman | Shelved album / split | Shelved album track 8; split | |
+| Joyride | Shelved album | Shelved album track 12; also Live @ Priority (rejects) | |
+| Should I Stay Or Should I Go | Cover | Shelved album | **Clash cover — confirmed** (verified by Josh Kehoe, 21 Dec 2026); posting-rights caution |
+| Moose Ballad | Live recording | *Live @ Priority* (2002) track 1 | |
+| Bombshell | Cover | *Live @ Priority* (2002); played live Apr 2002 (news archive, 4/8/2002) | **Operation Ivy cover — confirmed** by the band's discography page listing; crowd-on-stage moment at the Priority battle (news archive, 4/8/2002); posting-rights caution |
+| Shaws | Live recording | Live @ Priority (rejects) | |
+| Yellin in My Ear / Knowledge | Early covers | News archive, 2000–2001 | **Operation Ivy covers**; plus a further Op Ivy cover worked up Nov 2001, title unstated; posting-rights caution |
+| Or | Cover, live only | Live: BSC Band Night, 5 Sep 2003 (*The Comment*, 18 Sep 2003) | **Darkbuster cover**, played closing the set; live only as documented; posting-rights caution |
+| Devil in Boston | Unreleased original | Live video title only: "Plan 17 @ Kingston KofC - Devil in Boston 7/22/05" on Josh's YouTube channel [@joshmk](https://www.youtube.com/@joshmk) (uploaded ~2015, read 21 Dec 2026) | **Unreleased original** (verified by Josh Kehoe, 21 Dec 2026); no release, library, or news-archive trace. Played live 22 Jul 2005, Kingston KofC tour kickoff; still in the rehearsal rotation in the undated handwritten notes ("vocals, speed" — provided 22 Dec 2026) |
+| Hedgecore | Cover | Live at Madison Arts Barn | **Operation Ivy cover — confirmed** by Josh's filename "Hedgecore (op ivy)"; posting-rights caution |
+| Badfish | Cover | Live @ The Middle East (2006) | **Sublime cover — confirmed** (verified by Josh Kehoe, 21 Dec 2026); posting-rights caution |
+| Date Rape | Cover | Live at Madison Arts Barn 2; Live @ The Middle East (2006) | **Sublime cover — confirmed** (verified by Josh Kehoe, 21 Dec 2026); posting-rights caution |
+| Sink Florida Sink | Cover | Live @ The Middle East (2006) | **Against Me! cover — confirmed** (verified by Josh Kehoe, 21 Dec 2026); posting-rights caution |
+| Borrowed Time | Live recording | Live @ The Middle East (2006) | |
+| Junky Rap | Studio outtake | Other Studio Stuff | Companion/variant of "Junky" presumed — unconfirmed |
+| Chorus Song | Working title | New Demos (2006); handwritten practice plan, 30 Nov 2005 ("lyrics + horns + structure on 'Chorus song'") | **Early working name for "Dylan"** (verified by Josh Kehoe, 22 Dec 2026); still being finished in late 2005 |
+| Core-Us | Working title | RM rough mixes ("Core-Us FM1") | **Early working name for "Dylan"** (verified by Josh Kehoe, 22 Dec 2026) |
+| 18 Beers | Rough mix | RM rough mixes ("18 beers FM1") | Possibly a mashup/working title — unconfirmed |
+| Mr. Bobby | Cover, live only | Printed two-set setlist (undated; provided by Josh Kehoe, 22 Dec 2026, `files/flyers2/IMG_0445.jpg`), Set 1 | **Manu Chao cover, live only** (**verified by Josh Kehoe, 22 Dec 2026**); no release/library trace. See [Verification](verification.md) Q66 |
+| Pub | Cover, live only | Printed two-set setlist (undated, 22 Dec 2026), Set 1; also listed under "Covers" in handwritten rehearsal notes (`files/flyers2/IMG_0441.jpg`) | **Darkbuster cover, live only** (**verified by Josh Kehoe, 22 Dec 2026**). See [Verification](verification.md) Q66 |
+| Journey | Working title / cover? | Handwritten rehearsal notes (22 Dec 2026), "Newer Shit" list, noted "(sloppy) ending" | Presumably a Journey cover — unconfirmed; posting-rights caution if so — Q66 |
+| Manu Chao | Rehearsal entry | Handwritten rehearsal notes (22 Dec 2026), "Covers" list, crossed out | The band's Manu Chao cover was **"Mr. Bobby"** (verified by Josh Kehoe, 22 Dec 2026), played live only; the crossed-out entry suggests it was dropped at that rehearsal stage, though it appears on the printed setlist — Q66 |
+| Bens Song / Josh Song / Chris Song | Working titles | Handwritten rehearsal notes (22 Dec 2026), "New Songs" column | Working titles named for Ben Howe / Josh / Chris Johnson; what they became is open — Q66 |
+| Reggae Song | Working title | Handwritten practice plan, 30 Nov 2005 (`files/flyers2/IMG_0440.jpg`) | Working title; what it became is open — Q66 |
+| The Fear | Live only | Live video: ["Plan 17: The Fear Live"](https://youtube.com/watch?v=-2i8o5MTBSI) (jonchowe channel), Paradise Lounge, Boston, Jan 2008 | Played live Jan 2008; no release or library trace found yet |
+| White Man In Hammersmith Palais | Cover, live only | Live video: ["Plan 17 playing White Man In Hammersmith live at Banner Fest 2010"](https://youtube.com/watch?v=dMD-30-U5bE) (rhyginglive channel) | **Clash cover**; played at the Bannerfest reunion, Hanson, 14 Aug 2010; posting-rights caution |
+| Gangsters | Cover, live only | Live video: ["Raunstock 2012 - Plan 17 / Rhyging - (The Specials - Gangsters)"](https://youtube.com/watch?v=P-6XVa4-nVE) (KindPowder channel) | **Specials cover**; joint Plan 17 / Rhyging reunion set, Raunstock, Jul 2012; posting-rights caution |
+| Convenience Store | Cover, live only | Live video: ["Raunstock 2012 - Plan 17 / Rhyging - (Jaya the Cat - Convenience Store)"](https://youtube.com/watch?v=HEHkZsYRZWw) (KindPowder channel) | **Jaya the Cat cover**; joint Plan 17 / Rhyging reunion set, Raunstock, Jul 2012; posting-rights caution |
 
 Early originals that survive on the shelved album (Josh's Music library): Skankin' Scott, Astro Pizza, Almo Is White Trash, Mr. Belvedere, Lazy, Bus Driver Cal. Four of them — Skankin Scott, Almo is White Trash, Astro Pizza, Lazy — also make up the *Demo* (2001) track listing on the band's discography page (Wayback Machine capture of `badlarryrec.tripod.com/music.htm`, 24 Aug 2004, read 21 Dec 2026). Bombshell survives in the *Live @ Priority* (2002) recording. Johnny Danger and I Wish I Had a Friend Named Sal have not surfaced in the library inventory. No early-original titles appear on the *Laying Awake* EP or *Don't Walk Away* track listings. Titles on the Handsome B Wonderful side of the *When Ska Meets Rap Vol. 1* split (Francis, Horny on the Run, Erection, Oh Lordy (Dirty Shemale Mix), The Captain & the B) are presumably that act's songs, not Plan 17's (inference) — see [Discography](discography.md).
 
@@ -487,6 +484,7 @@ Confirmed covers (detail in the tables above; **posting-rights caution applies t
 - **Darkbuster:** "Or" (live, 2003), "Pub" (live only). **Manu Chao:** "Mr. Bobby" (live only). **The Specials:** "Gangsters" (Raunstock 2012). **Jaya the Cat:** "Convenience Store" (Raunstock 2012).
 - **Unconfirmed:** "Journey" (rehearsal notes — presumably a Journey cover, which song open, Q66).
 - **Originals, not covers:** "Dylan" (early working names "Chorus Song" / "Core-Us"), "Chester Copperpot," and "18 Wheels of Justice" are Plan 17 originals (verified by Josh Kehoe, 22 Dec 2026; Q11/Q39 answered).
+
 
 ## Lyrics — *Laying Awake* booklet (provided by Josh Kehoe, 22 Dec 2026)
 
@@ -722,25 +720,41 @@ Roughly 30 shows on the past-shows page, with the Gallery Cafe in East Bridgewat
 
 ## 2004
 
-Roughly 35 shows on the past-shows page (capture 26 Nov 2005), ranging across New England. Highlights and dated entries:
+Roughly 35 shows on the past-shows page (capture 26 Nov 2005), ranging across New England. Dated entries and highlights:
 
-- **17 Jan 2004 — Dee Dee's, Wollaston (Quincy), with the Blue Bloods, 21+** (past-shows page; site news, Feb 2004 capture). A January 2004 New Hampshire trip with a van breakdown en route is also reported in site news.
-- **26 Feb 2004 — Hawks Nest, Hartford, CT, with Badfish** (past-shows page).
-- **17 Mar 2004 — The Drop Zone, Cumberland, RI, St. Patrick's Day:** "The Return of Steelshed," with **Steelshed**, Priority One, Suggestion Box, Nuffinheads, and Plan 17; starts 5:30, $5 (flyer provided by Josh Kehoe, 22 Dec 2026, `files/flyers2/IMG_0433.jpg`; past-shows page lists a March 2004 Dropzone St. Patrick's show).
-- **3 Apr 2004 — Madison Arts Barn, Madison, CT** (first of four documented Madison dates; see below).
-- **Spring 2004 — Whitman-Hanson High School talent show; Norwell High School "Jamnesty," 1 May 2004** (Josh's birthday, per the past-shows page); **Hamden, CT** (the 10 Apr 2004 Hamden Elk's Lodge bill with Tip the Van, The Flaming Tsunamis, et al. in fan listings is likely this show — [Concert Archives](https://www.concertarchives.org/bands/plan-17)); **Curly's, Amherst, NH (×2)**; **Shrewsbury** (Milan venue; Ben Howe had already played Shrewsbury before formally joining in June 2004 — site news, 11 Jun 2004); **Lowell, MA**; graduation parties.
-- **29 May 2004 — "Plan 17 Concert," likely Bridgewater State College, outside the DiNardo dorms, Bridgewater, MA — likely Dan Marotta's last show:** Sat 7:00–10:00 p.m., tickets $8 (ticket/flyer stub provided by Josh Kehoe, 22 Dec 2026, `files/flyers2/IMG_0434.jpg`; no venue or bill printed on the surviving piece). The DiNardo dorms show/venue is **verified by Josh Kehoe, 21 Dec 2026**; that it was this 29 May 2004 date is Josh's recollection ("I think," 22 Dec 2026) — **likely**, not confirmed. Scott Cappellini's first show drumming was 12 Mar 2005; who drummed the late-2004 shows in between is unknown — see [Members](members.md), [Verification](verification.md) Q57/Q67.
-- **Jay Wolan's last shows** (May 2004): The Living Room and the Arts Barn, before he left over creative differences (site news, 26 May 2004). See [Members](members.md).
-- **Summer 2004:** **two shows on 23 Jul 2004**; **All Asia, Cambridge (×2)**; **Star Creations, Plymouth (×3)**; **Kingston, MA Knights of Columbus (×2)**; **Club Drifters, Nashua, NH (×3)**; **WAG, Worcester**; a **Holyoke benefit**; **Burlington, VT**; **Boston University**; **17 Jul 2004 Madison Arts Barn**.
-- **Planned/fallen-through, summer 2004:** a **Canada tour with Reserve** planned for late July 2004, and a **Big D and the Kids Table / Streetlight Manifesto show at The Living Room** in July 2004 that fell through (the "Streetlight show letdown" in site news) (Wayback Machine capture of `badlarryrec.tripod.com/newsarchives.htm`, 24 Aug 2004, read 21 Dec 2026). Whether the Canada tour happened is undocumented.
-- **12 Sep 2004 — The Living Room, Providence, RI** with The Avenjers, Skarmy Of Darkness, Axis of Evil (fan listing — [Concert Archives](https://www.concertarchives.org/bands/plan-17)).
-- **2 Oct 2004 — Madison Arts Barn, Madison, CT.**
-- **30 Oct 2004 — Boston University, Central GSU basement, Halloween show** (past-shows page; Halloween-show detail **verified by Josh Kehoe from his photos, 21 Dec 2026**).
-- **13 Nov 2004 — CT Ska Fest, Marlborough American Legion, Marlborough, CT** with Hub City Stompers, Tip the Van, The Nudist Beach Rejects, Skaliosis, Fortunado, Sickboy, Stealing from Peter, Too Short Notice, Bob and the Sagets, The Delegates, The Nice Ups, The Skatamatics (past-shows page; fan listing agrees, lineup varies slightly between pages — [Concert Archives](https://www.concertarchives.org/bands/plan-17)).
-- **Late 2004 — Clark University "Hungerpalooza," Worcester** (past-shows page).
-- Early-2004 shows in **Norwell and Kingston, MA** were also noted in site news (Feb 2004 capture; `shows.htm`, capture 16 Feb 2004, lists Feb–Apr 2004 dates).
-
-**Madison Arts Barn, Madison, CT** — four documented dates: **3 Apr 2004, 17 Jul 2004, 2 Oct 2004, 23 Jul 2005** (past-shows page, capture 26 Nov 2005; town verified by Josh Kehoe, 21 Dec 2026). Two live sets from the venue survive in Josh's Music library; which dates they are from is unconfirmed (see [Discography](discography.md)).
+| Date | Venue | City | Bill / notes | Status / source |
+|---|---|---|---|---|
+| Jan 2004 | Norwell / Kingston | Norwell, MA / Kingston, MA | Early-2004 shows noted in site news | Noted (site news, Feb 2004 capture; `shows.htm`, capture 16 Feb 2004, lists Feb–Apr 2004 dates) |
+| 17 Jan 2004 | Dee Dee's | Wollaston (Quincy), MA | With the Blue Bloods, 21+. A January 2004 New Hampshire trip with a van breakdown en route is also reported in site news | Played (past-shows page; site news, Feb 2004 capture) |
+| 26 Feb 2004 | Hawks Nest | Hartford, CT | With Badfish | Played (past-shows page) |
+| 17 Mar 2004 | The Drop Zone | Cumberland, RI | St. Patrick's Day: "The Return of Steelshed," with **Steelshed**, Priority One, Suggestion Box, Nuffinheads, and Plan 17; starts 5:30, $5 | Billed (flyer provided by Josh Kehoe, 22 Dec 2026, `files/flyers2/IMG_0433.jpg`); past-shows page lists a March 2004 Dropzone St. Patrick's show |
+| 3 Apr 2004 | Madison Arts Barn | Madison, CT | First of four documented Madison dates (3 Apr 2004, 17 Jul 2004, 2 Oct 2004, 23 Jul 2005; town verified by Josh Kehoe, 21 Dec 2026). Two live sets from the venue survive in Josh's Music library; which dates they are from is unconfirmed (see [Discography](discography.md)) | Played (past-shows page, capture 26 Nov 2005) |
+| 10 Apr 2004 | Elk's Lodge | Hamden, CT | Bill with Tip the Van, The Flaming Tsunamis, et al. in fan listings — likely the Hamden show on the past-shows page (inference) | Played (past-shows page); fan listing ([Concert Archives](https://www.concertarchives.org/bands/plan-17)) |
+| Spring 2004 | Whitman-Hanson High School | Whitman/Hanson, MA | Talent show | Played (past-shows page) |
+| 1 May 2004 | Norwell High School — "Jamnesty" | Norwell, MA | Josh's birthday, per the past-shows page | Played (past-shows page) |
+| Spring 2004 | Curly's (×2) | Amherst, NH | Two shows | Played (past-shows page) |
+| Spring 2004 | Milan venue | Shrewsbury, MA | Ben Howe had already played Shrewsbury before formally joining in June 2004 (site news, 11 Jun 2004) | Played (past-shows page; site news) |
+| Spring 2004 | Not stated | Lowell, MA | | Played (past-shows page) |
+| Spring 2004 | Graduation parties | South Shore, MA | | Played (past-shows page) |
+| May 2004 | The Living Room / Madison Arts Barn | Providence, RI / Madison, CT | **Jay Wolan's last shows**, before he left over creative differences (site news, 26 May 2004). See [Members](members.md) | Played (site news, 26 May 2004) |
+| 29 May 2004 | "Plan 17 Concert" — likely Bridgewater State College, outside the DiNardo dorms | Bridgewater, MA | Sat 7:00–10:00 p.m., tickets $8 (ticket/flyer stub, no venue or bill printed on the surviving piece). **Likely Dan Marotta's last show.** The DiNardo dorms show/venue is **verified by Josh Kehoe, 21 Dec 2026**; that it was this 29 May 2004 date is Josh's recollection ("I think," 22 Dec 2026) — **likely**, not confirmed. Scott Cappellini's first show drumming was 12 Mar 2005; who drummed the late-2004 shows in between is unknown — see [Members](members.md), [Verification](verification.md) Q57/Q67 | Billed (ticket/flyer stub provided by Josh Kehoe, 22 Dec 2026, `files/flyers2/IMG_0434.jpg`); DiNardo venue verified by Josh Kehoe, 21 Dec 2026; date attribution likely |
+| Summer 2004 | Not stated (×2 same day) | Not stated | **Two shows on 23 Jul 2004** | Played (past-shows page) |
+| 17 Jul 2004 | Madison Arts Barn | Madison, CT | Second documented Madison date | Played (past-shows page) |
+| Summer 2004 | All Asia (×2) | Cambridge, MA | Two shows | Played (past-shows page) |
+| Summer 2004 | Star Creations (×3) | Plymouth, MA | Three shows | Played (past-shows page) |
+| Summer 2004 | Knights of Columbus (×2) | Kingston, MA | Two shows | Played (past-shows page) |
+| Summer 2004 | Club Drifters (×3) | Nashua, NH | Three shows | Played (past-shows page) |
+| Summer 2004 | WAG | Worcester, MA | | Played (past-shows page) |
+| Summer 2004 | Benefit | Holyoke, MA | Benefit show | Played (past-shows page) |
+| Summer 2004 | Not stated | Burlington, VT | | Played (past-shows page) |
+| Summer 2004 | Boston University | Boston, MA | | Played (past-shows page) |
+| Late Jul 2004 (planned) | Canada tour with Reserve | Canada | Planned tour; whether it happened is undocumented (Q51) | Planned (Wayback Machine capture of `badlarryrec.tripod.com/newsarchives.htm`, 24 Aug 2004, read 21 Dec 2026) |
+| Jul 2004 (planned) | The Living Room | Providence, RI | Big D and the Kids Table / Streetlight Manifesto show that fell through (the "Streetlight show letdown" in site news) | Fell through (site news, capture 24 Aug 2004) |
+| 12 Sep 2004 | The Living Room | Providence, RI | With The Avenjers, Skarmy Of Darkness, Axis of Evil | Fan listing ([Concert Archives](https://www.concertarchives.org/bands/plan-17)) |
+| 2 Oct 2004 | Madison Arts Barn | Madison, CT | Third documented Madison date | Played (past-shows page) |
+| 30 Oct 2004 | Boston University, Central GSU basement | Boston, MA | Halloween show | Played (past-shows page; Halloween-show detail **verified by Josh Kehoe from his photos, 21 Dec 2026**) |
+| 13 Nov 2004 | Marlborough American Legion — CT Ska Fest | Marlborough, CT | With Hub City Stompers, Tip the Van, The Nudist Beach Rejects, Skaliosis, Fortunado, Sickboy, Stealing from Peter, Too Short Notice, Bob and the Sagets, The Delegates, The Nice Ups, The Skatamatics | Played (past-shows page; fan listing agrees, lineup varies slightly between pages — [Concert Archives](https://www.concertarchives.org/bands/plan-17)) |
+| Late 2004 | Clark University — "Hungerpalooza" | Worcester, MA | | Played (past-shows page) |
 
 ## 2005
 
@@ -752,7 +766,15 @@ Roughly 35 shows on the past-shows page (capture 26 Nov 2005), ranging across Ne
 | 20 Apr 2005 | BSC (likely Bridgewater State College) | Bridgewater, MA (inferred) | | Played (past-shows page) |
 | 1 May 2005 | Paradise Rock Club — Emergenza semi-final | Boston, MA | Won the night despite "a little bass trouble"; semi bill per Emergenza recap: Ginsko Method / Plan 17 / Inner Self Lost / Fleshpetal / Mars Hill / Suspect / Sin City Chainsaw / Skin | Played; date **verified by Josh Kehoe, 21 Dec 2026** (past-shows page also dates it 1 May; the [Emergenza](https://www.emergenza.net/GB/en-gb/news/1674/10354/avalon-on-the-mind.aspx) recap's Week 2 framing briefly raised a possible 8 May alternative, now settled — see Emergenza run below) |
 | 25 Jun 2005 | Avalon — Emergenza National Final | Boston, MA | 14 National Finalists; running order per Emergenza: Sister Domatilla, The Mark, **Plan 17 (third)**, Sweetfist, Ript, Restoring Poetry in Music, Roots Down Below, Fistagon, Natives of The New Dawn (**won**), Matt Chase Group (2nd), Tunnel Drill, Brookfield, Alter Ego; **Plan 17 placed 9th** (official) | Played (past-shows page; [Emergenza](https://www.emergenza.net/GB/en-gb/news/1674/10430/taking-avalon.aspx), reported 1 Jul 2005; 9th place verified by Josh Kehoe, 21 Dec 2026; Josh has photos from the show, confirmed 21 Dec 2026 — a 24 Feb 2003 date in his photo metadata was wrong) |
-| 22–31 Jul 2005 | Summer tour — "What the F@#! Are We Doing???" 2005 East Coast Tour, with Reserve | Flyer routing (see note below the table) — **the flyer dates were the tour dates** (verified by Josh Kehoe, 22 Dec 2026); the past-shows page's differing middle leg is a source discrepancy | East Coast tour with tour-mates Reserve; finale 31 Jul at Harpers Ferry, Allston, headlined by Riki Rocksteady. **Video corroboration:** Josh's YouTube channel [@joshmk](https://www.youtube.com/@joshmk) holds live clips from the 22 Jul Kingston KofC kickoff ("One Shot," "Devil in Boston," plus Reserve same show) and the 31 Jul Harpers Ferry finale ("Times," title year mistyped 2015; **2005 date verified by Josh Kehoe, 21 Dec 2026**) — uploaded ~2015, read 21 Dec 2026 | Played per flyer routing (**verified by Josh Kehoe, 22 Dec 2026**; flyers `tourflyer.jpg`, `harpersflyer.jpg`, provided 21 Dec 2026); past-shows page (capture 26 Nov 2005) lists a different middle leg — discrepancy noted below; Kingston kickoff and Harpers Ferry finale corroborated by video on Josh's channel |
+| 22 Jul 2005 | Kingston KofC | Kingston, MA | **Tour — "What the F@#! Are We Doing???" 2005 East Coast Tour, with Reserve.** Tour kickoff, 6 p.m. **Video:** Josh's YouTube channel [@joshmk](https://www.youtube.com/@joshmk) holds live clips from this show ("One Shot," "Devil in Boston," plus Reserve same show), uploaded ~2015, read 21 Dec 2026 | Played per flyer routing (**verified by Josh Kehoe, 22 Dec 2026**; flyer `tourflyer.jpg`, provided 21 Dec 2026) |
+| 23 Jul 2005 | Madison Arts Barn | Madison, CT | **Tour — "What the F@#! Are We Doing???" 2005 East Coast Tour, with Reserve.** Fourth documented Madison date | Played per flyer routing (**verified by Josh Kehoe, 22 Dec 2026**; flyer `tourflyer.jpg`, provided 21 Dec 2026) |
+| 24 Jul 2005 | Painters | Long Island, NY | **Tour — "What the F@#! Are We Doing???" 2005 East Coast Tour, with Reserve.**  | Played per flyer routing (**verified by Josh Kehoe, 22 Dec 2026**; flyer `tourflyer.jpg`, provided 21 Dec 2026) |
+| 26 Jul 2005 | The Taphouse, Ghent | Norfolk, VA | **Tour — "What the F@#! Are We Doing???" 2005 East Coast Tour, with Reserve.** 9 p.m. | Played per flyer routing (**verified by Josh Kehoe, 22 Dec 2026**; flyer `tourflyer.jpg`, provided 21 Dec 2026) |
+| 27 Jul 2005 | The Blueplate, Downtown | Norfolk, VA | **Tour — "What the F@#! Are We Doing???" 2005 East Coast Tour, with Reserve.** 9 p.m. | Played per flyer routing (**verified by Josh Kehoe, 22 Dec 2026**; flyer `tourflyer.jpg`, provided 21 Dec 2026) |
+| 28 Jul 2005 | Townley Hall | Circleville, NY | **Tour — "What the F@#! Are We Doing???" 2005 East Coast Tour, with Reserve.** 6 p.m. | Played per flyer routing (**verified by Josh Kehoe, 22 Dec 2026**; flyer `tourflyer.jpg`, provided 21 Dec 2026) |
+| 29 Jul 2005 | Club Drifters | Nashua, NH | **Tour — "What the F@#! Are We Doing???" 2005 East Coast Tour, with Reserve.**  | Played per flyer routing (**verified by Josh Kehoe, 22 Dec 2026**; flyer `tourflyer.jpg`, provided 21 Dec 2026) |
+| 30 Jul 2005 | "Somewhere in Burlington VT" (flyer wording) | Burlington, VT | **Tour — "What the F@#! Are We Doing???" 2005 East Coast Tour, with Reserve.** Venue unnamed on flyer | Played per flyer routing (**verified by Josh Kehoe, 22 Dec 2026**; flyer `tourflyer.jpg`, provided 21 Dec 2026) |
+| 31 Jul 2005 | Harpers Ferry, 156 Brighton Ave | Allston (Boston), MA | **Tour — "What the F@#! Are We Doing???" 2005 East Coast Tour, with Reserve.** Tour finale, 10 p.m., headlined by **Riki Rocksteady**; "LAST NIGHT" flyer, "An Onslaught Production" (flyer `harpersflyer.jpg`, provided by Josh Kehoe, 21 Dec 2026). **Video:** "Times" live clip on [@joshmk](https://www.youtube.com/@joshmk) (title year mistyped 2015; **2005 date verified by Josh Kehoe, 21 Dec 2026**) | Played per flyer routing (**verified by Josh Kehoe, 22 Dec 2026**; flyer `tourflyer.jpg`, provided 21 Dec 2026) |
 | 13 Aug 2005 | Wingdom Fest, Halcyon Gallery | Philadelphia, PA | Festival set with Reserve and many more; venue per past-shows page (not named in Josh's photos) | Played (past-shows page); **confirmed by Josh Kehoe from his photos, 21 Dec 2026** |
 | 26 Aug 2005 | Artspace | Gloucester, MA | | Played (past-shows page) |
 | 2 Sep 2005 | Not stated | Not stated | 12 Cent 10-year anniversary show | Played (past-shows page) |
@@ -761,21 +783,7 @@ Roughly 35 shows on the past-shows page (capture 26 Nov 2005), ranging across Ne
 | 23 Nov 2005 | Middle East Downstairs | Cambridge, MA | Sweetfist / Alchemilla / Gavin Castleton / Plan 17 — "ska punk to indie electronica," 8 p.m., 18+, $9. Last show on the past-shows page | Played (past-shows page; listing preserved via secondary scrape — [Wordola](https://www.wordola.com/wusage/castleton/all.html)) |
 | 7 Dec 2005 | O'Brien's | Allston, MA | Listed as "next show" in Josh's handwritten practice plan dated 30 Nov 2005 ("wed 12/7/05, O'briens in Allston, next week") — a second O'Brien's date after 13 Nov 2005; bill unknown | Planned/billed (practice notes provided by Josh Kehoe, 22 Dec 2026, `files/flyers2/IMG_0440.jpg`); whether played is unconfirmed — see [Verification](verification.md) Q67 |
 
-**2005 East Coast tour routing — flyer routing confirmed.** The tour was billed as **"What the F@#! Are We Doing??? 2005 East Coast Tour"** with **Reserve** as tour-mates (flyer `tourflyer.jpg`, provided by Josh Kehoe, 21 Dec 2026; sites printed: plan17.net, reserverocks.com). The flyer's billed routing:
-
-- 22 Jul — Kingston KofC, Kingston, MA, 6 p.m.
-- 23 Jul — Madison Arts Barn, Madison, CT
-- 24 Jul — Painters, Long Island, NY
-- 26 Jul — The Taphouse, Ghent, Norfolk, VA, 9 p.m.
-- 27 Jul — The Blueplate, Downtown Norfolk, VA, 9 p.m.
-- 28 Jul — Townley Hall, Circleville, NY, 6 p.m.
-- 29 Jul — Club Drifters, Nashua, NH
-- 30 Jul — "Somewhere in Burlington VT"
-- 31 Jul — Harpers Ferry, Boston (Allston), MA, 10 p.m.
-
-Josh confirms **the 2005 tour dates were the ones on the flyer** above (**verified by Josh Kehoe, 22 Dec 2026**; Q52 settled). The band's own after-the-fact past-shows page (capture 26 Nov 2005) lists a **different middle leg**: 22 Jul Kingston, MA → 23 Jul Madison, CT → **25 Jul World Live Cafe, Philadelphia, PA → 26 Jul Kahunaville, Wilmington, DE → 27 Jul East End Cafe, Newark, DE** → 28 Jul Circleville, NY → 29 Jul Nashua, NH → 31 Jul Harpers Ferry, Boston — with no 24 Jul Long Island or 30 Jul Burlington stop. That past-shows routing is now recorded as a **source discrepancy** against Josh's confirmation, not the played routing. A second flyer bills the finale: **"LAST NIGHT — Sunday July 31, 2005," Harpers Ferry, 156 Brighton Ave, Allston, MA, featuring headlining guest Riki Rocksteady**, "An Onslaught Production" (flyer `harpersflyer.jpg`, provided by Josh Kehoe, 21 Dec 2026).
-
-Video corroboration for both tour ends is noted in the 22–31 Jul 2005 table row above; full video inventory in [Online presence](online-presence.md).
+**2005 East Coast tour routing — flyer routing confirmed.** The nine tour dates above (22–31 Jul 2005) are the flyer routing for **"What the F@#! Are We Doing??? 2005 East Coast Tour"** with **Reserve** as tour-mates (flyer `tourflyer.jpg`, provided by Josh Kehoe, 21 Dec 2026; sites printed: plan17.net, reserverocks.com), and Josh confirms **the 2005 tour dates were the ones on the flyer** (**verified by Josh Kehoe, 22 Dec 2026**; Q52 settled). The band's own after-the-fact past-shows page (capture 26 Nov 2005) lists a **different middle leg**: 22 Jul Kingston, MA → 23 Jul Madison, CT → **25 Jul World Live Cafe, Philadelphia, PA → 26 Jul Kahunaville, Wilmington, DE → 27 Jul East End Cafe, Newark, DE** → 28 Jul Circleville, NY → 29 Jul Nashua, NH → 31 Jul Harpers Ferry, Boston — with no 24 Jul Long Island or 30 Jul Burlington stop. That past-shows routing is recorded as a **source discrepancy** against Josh's confirmation, not the played routing. Video corroboration for both tour ends is noted in the 22 Jul and 31 Jul rows above; full video inventory in [Online presence](online-presence.md).
 
 ## 2006–2008 and after
 
@@ -785,7 +793,22 @@ The past-shows page ends in Nov 2005; later shows rest on listings, MySpace, and
 |---|---|---|---|---|
 | 7 Jan 2006 | Harpers Ferry | Brighton (Allston), MA | FHA reunion show; Josh noted a Josh-and-Dan connection to FHA. FHA = Future Homeless of America (Dan Marotta vocals, Josh bass — [IUMA](https://archive.org/details/iuma-f_h_a)); full bill unknown. A same-date Harpers Ferry recording by The Knot exists online — not established as part of this bill, do not assign | Played (**verified by Josh Kehoe from his photos, 21 Dec 2026**); online bill search 21 Dec 2026 found no listing or other acts |
 | 12 Mar 2006 | The Middle East (upstairs) | Cambridge, MA | Bill unknown. Exactly one year after the 12 Mar 2005 Emergenza first round at the same venue — the Emergenza bill online is 2005, not this show | Played (**verified by Josh Kehoe from his photos, 21 Dec 2026**); online bill search 21 Dec 2026 found no listing or other acts |
-| 27 May–11 Jun 2006 | **"Our Dicks Are Huge Tour 2006"** (second East Coast tour) | Brockton, MA / Glenburn, ME → Sarasota, FL | 12 listed show dates plus off/unlisted days; full routing, venues, and bills in the tour table below | Played (**routing verified by Josh Kehoe, 21 Dec 2026**) |
+| 27 May 2006 | Max's Blues Cafe | Brockton, MA | **Tour — "Our Dicks Are Huge Tour 2006"** (second East Coast tour). First listed tour date | Played (**routing verified by Josh Kehoe, 21 Dec 2026**) |
+| 28 May 2006 | Glenburn Fire House | Glenburn, ME | **Tour — "Our Dicks Are Huge Tour 2006"** (second East Coast tour). With Seal Man Investigation, Hat Trick Avenue, Trippin Skarlo, Horrible Inc., "Bassist 4 Sale" (flyer, 22 Dec 2026). Venue name is **Glenburn Fire House** per the flyer (**verified by Josh Kehoe, 22 Dec 2026**); "West Glenburn Community Club" in Josh's earlier routing was the wrong name (Q64 answered) | Played (**routing verified by Josh Kehoe, 21 Dec 2026**) |
+| 29 May 2006 | The Trash Bar | New York, NY | **Tour — "Our Dicks Are Huge Tour 2006"** (second East Coast tour).  | Played (**routing verified by Josh Kehoe, 21 Dec 2026**) |
+| 30 May 2006 | Pussycat Lounge (strip club/cabaret) | New York, NY | **Tour — "Our Dicks Are Huge Tour 2006"** (second East Coast tour). With FUCT | Played (**routing verified by Josh Kehoe, 21 Dec 2026**) |
+| 31 May 2006 | — | — | **Tour — "Our Dicks Are Huge Tour 2006"** (second East Coast tour). Not listed (travel/off day or unlisted show — open, Q58) | Played (**routing verified by Josh Kehoe, 21 Dec 2026**) |
+| 1 Jun 2006 | Venue unknown | Near NYC, possibly another state | **Tour — "Our Dicks Are Huge Tour 2006"** (second East Coast tour). Show played; venue unknown. Josh has a tour photo dated 1 Jun 2006 in an unidentified bar near NYC (rope-wrapped post, "NO MONEY NO BEER" sign) — bar not identifiable online, may not be the performance venue; online search 21 Dec 2026 found no June 2006 NYC-area listing | Played (**routing verified by Josh Kehoe, 21 Dec 2026**) |
+| 2 Jun 2006 | — | — | **Tour — "Our Dicks Are Huge Tour 2006"** (second East Coast tour). Not listed (Q58) | Played (**routing verified by Josh Kehoe, 21 Dec 2026**) |
+| 3 Jun 2006 | Big Orange Bonanza | Circleville, NY | **Tour — "Our Dicks Are Huge Tour 2006"** (second East Coast tour). Main stage noon (12:00–12:25), Reserve after (12:30–12:55); full stage schedule in the note below the table | Played (**routing verified by Josh Kehoe, 21 Dec 2026**) |
+| 4 Jun 2006 | Off day | Philadelphia, PA | **Tour — "Our Dicks Are Huge Tour 2006"** (second East Coast tour). No show | Played (**routing verified by Josh Kehoe, 21 Dec 2026**) |
+| 5 Jun 2006 | The Smiling Moose | Pittsburgh, PA | **Tour — "Our Dicks Are Huge Tour 2006"** (second East Coast tour). With Reserve | Played (**routing verified by Josh Kehoe, 21 Dec 2026**) |
+| 6 Jun 2006 | Crazy Fish, Fishtown | Philadelphia, PA | **Tour — "Our Dicks Are Huge Tour 2006"** (second East Coast tour). With Reserve | Played (**routing verified by Josh Kehoe, 21 Dec 2026**) |
+| 7 Jun 2006 | Venue unknown | Myrtle Beach, SC | **Tour — "Our Dicks Are Huge Tour 2006"** (second East Coast tour).  | Played (**routing verified by Josh Kehoe, 21 Dec 2026**) |
+| 8 Jun 2006 | — | — | **Tour — "Our Dicks Are Huge Tour 2006"** (second East Coast tour). Not listed (Q58) | Played (**routing verified by Josh Kehoe, 21 Dec 2026**) |
+| 9 Jun 2006 | The Pit | Jacksonville, FL | **Tour — "Our Dicks Are Huge Tour 2006"** (second East Coast tour). With Saskatones | Played (**routing verified by Josh Kehoe, 21 Dec 2026**) |
+| 10 Jun 2006 | Cafe Da Vinci | DeLand, FL | **Tour — "Our Dicks Are Huge Tour 2006"** (second East Coast tour).  | Played (**routing verified by Josh Kehoe, 21 Dec 2026**) |
+| 11 Jun 2006 | Venue unknown | Sarasota, FL | **Tour — "Our Dicks Are Huge Tour 2006"** (second East Coast tour). Last listed tour date | Played (**routing verified by Josh Kehoe, 21 Dec 2026**) |
 | 29 Jul 2006 | Bill's Bar and Lounge | Boston, MA (likely — Bill's Bar was a Lansdowne St venue; inference) | Sweet Fist / Elephant House / Captain Cut Throat / Plan 17; 18+, $10 cover, per the venue chalkboard ("TONIGHT @ Bill's"). Inside the active-through-2007/8 window. Sweet Fist also shared the 23 Nov 2005 Middle East Downstairs bill (as "Sweetfist" — see 2005 above) | Billed (photo `bills-bar-29 Jul 2006.jpg`, provided and dated by Josh Kehoe, 21 Dec 2026) |
 | 26 Aug 2006 | The Middle East (upstairs) | Cambridge, MA | Bill unknown. Likely the source of the "Live @ The Middle East" recordings in Josh's Music library (13 tracks, file dates 27–28 Aug 2006). Same-night downstairs bill was Beirut / Get Him Eat Him / Shepherdess — not established as bill-mates | Played (**verified by Josh Kehoe from his photos, 21 Dec 2026**); online bill search 21 Dec 2026 found no upstairs listing or other acts |
 | 8 Sep 2006 | Venue unknown (South Shore) | Massachusetts | **The Midnight Shakedown CD release party**, with Plan 17 and **Papermoon** (David Messier, Andre Cantave, Nicky "The Greek" Margarite). The printed program lists Plan 17 as a **six-piece**: Josh Kehoe (guitar), Chris Johnson (bass), Scott Cappellini (drums), Ben Howe (trombone), **Rick Stache (tenor sax)**, Moose (vocals). The Shakedown: Billy Thompson (guitar/vocals), Mike Skillings (drums/vocals), Matt Wilkinson (bass/vocals), with guests Mike Zucco (tenor sax), Kevin Fortunado (drums), David Kennedy (guitar/vocals); a long sponsor list of seafood companies (Norris and Co., American Mussel Harvesters, Atlantic Aqua Farms, Ocean Transfer, Ocean Street Seafoods, Refrigerated Express, Scotiaview Seafoods, Seaboard Trucking, Sea Merchants, Shackleford Seafood) suggests a working-waterfront venue/town. Josh confirms it was on the South Shore but does not know where (**verified by Josh Kehoe, 22 Dec 2026**); venue/town still unidentified. **Date:** the program cover reads "SEPTMEMBER [sic] 8TH, 2006" (a Friday), and Josh confirms **the flyer/program date is correct: 8 Sep 2006** (**verified by Josh Kehoe, 22 Dec 2026**; an earlier photo-based dating of 10 Sep 2006 is superseded) | Played (**verified by Josh Kehoe from his photos, 21 Dec 2026**; date corrected to 8 Sep 2006, 22 Dec 2026); program provided by Josh Kehoe, 22 Dec 2026 (`files/flyers2/IMG_0442.jpg`, `IMG_0443.jpg`, `IMG_0444.jpg`); [AllMusic](https://www.allmusic.com/artist/the-midnight-shakedown-mn0002139218) lists a Midnight Shakedown self-titled 2006 album (no location/members) — consistent with, not proof of, this release (inference). See [Verification](verification.md) Q68 |
@@ -803,28 +826,9 @@ The past-shows page ends in Nov 2005; later shows rest on listings, MySpace, and
 | Jul 2012 (exact date unknown) | Raunstock | Pembroke, MA | Reunion set billed as **Plan 17 / Rhyging** — joint set with Rhyging (Josh and Moose's collaboration; see [Scene](scene.md)). Two live videos on the KindPowder channel, uploaded 10 Jul 2012: ["Gangsters"](https://youtube.com/watch?v=P-6XVa4-nVE) (Specials cover) and ["Convenience Store"](https://youtube.com/watch?v=HEHkZsYRZWw) (Jaya the Cat cover). Third documented reunion after c. 2007/8 | Played (**Pembroke, MA verified by Josh Kehoe, 22 Dec 2026**; video uploaded 10 Jul 2012; exact date open — see [Verification](verification.md)) |
 | 19 Aug 2013 | Bannerfest | Hanson, MA | Reunion gig; Moose crowd-surfed on a surfboard. Latest dated show in this wiki; fits the on/off reunions after regular activity ended c. 2007/8. No online trace found 21 Dec 2026. Note 19 Aug 2013 was a Monday — show date vs photo date to confirm with Josh | Played (**verified by Josh Kehoe, 21 Dec 2026**) |
 
-### "Our Dicks Are Huge Tour 2006" — second East Coast tour (27 May–11 Jun 2006)
+### "Our Dicks Are Huge Tour 2006" — notes
 
-Full routing provided by Josh Kehoe, 21 Dec 2026 (**verified by Josh Kehoe**), replacing the earlier undocumented-routing account. The tour ran **at least 27 May–11 Jun 2006**, from Brockton, MA and Glenburn, ME down to Sarasota, FL — confirming the band bio's "Maine to Florida" claim ([Bandmine](https://www.bandmine.com/plan17)) for this tour. Reserve played at least the 3 Jun Big Orange Bonanza and the 5–6 Jun Pittsburgh/Philadelphia dates. **31 May, 2 Jun, and 8 Jun are not listed** (travel/off days or unlisted shows — open, see [Verification](verification.md) Q58); 4 Jun was an off day in Philadelphia.
-
-| Date (2006) | Venue | City | Notes |
-|---|---|---|---|
-| 27 May | Max's Blues Cafe | Brockton, MA | First listed date |
-| 28 May | Glenburn Fire House | Glenburn, ME | With Seal Man Investigation, Hat Trick Avenue, Trippin Skarlo, Horrible Inc., "Bassist 4 Sale" (flyer, 22 Dec 2026). Venue name is **Glenburn Fire House** per the flyer (**verified by Josh Kehoe, 22 Dec 2026**); "West Glenburn Community Club" in Josh's earlier routing was the wrong name (Q64 answered) |
-| 29 May | The Trash Bar | New York, NY | |
-| 30 May | Pussycat Lounge (strip club/cabaret) | New York, NY | With FUCT |
-| 31 May | — | — | Not listed |
-| 1 Jun | Venue unknown | Near NYC, possibly another state | Show played; venue unknown. Josh has a tour photo dated 1 Jun 2006 in an unidentified bar near NYC (rope-wrapped post, "NO MONEY NO BEER" sign) — bar not identifiable online, may not be the performance venue; online search 21 Dec 2026 found no June 2006 NYC-area listing |
-| 2 Jun | — | — | Not listed |
-| 3 Jun | Big Orange Bonanza | Circleville, NY | Main stage noon, Reserve after; full lineup in table above |
-| 4 Jun | Off day | Philadelphia, PA | No show |
-| 5 Jun | The Smiling Moose | Pittsburgh, PA | With Reserve |
-| 6 Jun | Crazy Fish, Fishtown | Philadelphia, PA | With Reserve |
-| 7 Jun | Venue unknown | Myrtle Beach, SC | |
-| 8 Jun | — | — | Not listed |
-| 9 Jun | The Pit | Jacksonville, FL | With Saskatones |
-| 10 Jun | Cafe Da Vinci | DeLand, FL | |
-| 11 Jun | Venue unknown | Sarasota, FL | Last listed date |
+The 27 May–11 Jun 2006 tour dates are integrated into the table above (marked **Tour**). Full routing provided by Josh Kehoe, 21 Dec 2026 (**verified by Josh Kehoe**), replacing the earlier undocumented-routing account. The tour ran **at least 27 May–11 Jun 2006**, from Brockton, MA and Glenburn, ME down to Sarasota, FL — confirming the band bio's "Maine to Florida" claim ([Bandmine](https://www.bandmine.com/plan17)) for this tour. Reserve played at least the 3 Jun Big Orange Bonanza and the 5–6 Jun Pittsburgh/Philadelphia dates. **31 May, 2 Jun, and 8 Jun are not listed** (travel/off days or unlisted shows — open, see [Verification](verification.md) Q58); 4 Jun was an off day in Philadelphia.
 
 **Big Orange Bonanza, Circleville, NY, 3 Jun 2006 — full stage schedule** (handwritten schedule photo `big-orange-bonanza-3 Jun 2006-schedule.jpg`, provided by Josh Kehoe; verified by Josh Kehoe, 21 Dec 2026). Plan 17 played the **main stage at noon (12:00–12:25)**, followed by tour-mates Reserve (12:30–12:55); Circleville was also a 2005 tour stop (28 Jul 2005, Townley Hall). **Main Stage:** 11:30 100% Used (Penny University crossed out), 12:00 Plan 17, 12:30 Reserve, 1:00 Doty's Gone Wrong (crossed out), 1:30 Junket, 2:00 The Specs, 2:30 Casket Architects, 3:00 The Flaming Tsunamis, 3:30 Bonnie Situation, 4:00 Public Access, 4:30 Ideal Brain Tonic, 5:00 The Know How, 5:35 The Naked Citizens, 6:10 Bomb The Music Industry, then headliners Westbound Train and World Inferno (no times listed). **Stage 2** (no times): Southcott, Hollywood Funeral, Life Like The Movies, Makeoutmusic, Buddha Heroes, Honeycreeper, 3 Card Monte, The Step Right-Ups, Kicking Sicily, High School Football Heroes, We're All Broken, Still Reaching, Razbari Sumthing, Insult to Tradition (crossed out, Doty's Gone Wrong noted), Troublebound. **Upstairs Stage:** 11:30 Southcott/Hollywood Funeral, 12:00 High Five Revival, 12:30 Against The Wall, 1:00 Fourfit, 1:30 Nothing Ever Changes, 2:00 In The Face, 2:30 Menzingers, 3:00 Armedalite Rifles, 3:30 Captain My Captain, 4:00 Jaclyn Falk, 4:30 Soul 4 Sale, 5:00 Project: Citizen, 5:35 Bill Davis, 6:10 Another Prozac Morning, 6:45 Midnight Pass.
 
@@ -860,8 +864,8 @@ From the [Bandmine bio](https://www.bandmine.com/plan17), now largely corroborat
 
 - **Summer 2003 tour (planned 5–17 Jul 2003) — cancelled** (site news; see 2003 above).
 - **Canada tour with Reserve (planned late Jul 2004)** — outcome undocumented (Q51).
-- **2005 East Coast Tour, "What the F@#! Are We Doing???" (22–31 Jul 2005, with Reserve)** — **flyer routing confirmed as the tour dates** (verified by Josh Kehoe, 22 Dec 2026; Q52 answered); see 2005 routing note above. The bio's "first summer tour" stops (Live World Cafe, Philadelphia; Kahunnaville, Wilmington, DE — [Bandmine](https://www.bandmine.com/plan17)) match the past-shows page's discrepant Philadelphia/Wilmington stops rather than the flyer routing (venue-name spellings differ between sources) — a remaining source discrepancy.
-- **2006 second East Coast tour, "Our Dicks Are Huge Tour 2006" (27 May–11 Jun 2006)** — full routing table above (Q58 for gaps). The Maine-to-Florida span confirms the band bio's touring claim for this tour. Orlando band Moral Decline's undated shared-stage claim remains unplaced — no Moral Decline date appears in this routing, and their listed shows are July 2008, so it need not have been this tour (see [Scene](scene.md)).
+- **2005 East Coast Tour, "What the F@#! Are We Doing???" (22–31 Jul 2005, with Reserve)** — **flyer routing confirmed as the tour dates** (verified by Josh Kehoe, 22 Dec 2026; Q52 answered); tour dates integrated into the 2005 table above; see routing-discrepancy note there. The bio's "first summer tour" stops (Live World Cafe, Philadelphia; Kahunnaville, Wilmington, DE — [Bandmine](https://www.bandmine.com/plan17)) match the past-shows page's discrepant Philadelphia/Wilmington stops rather than the flyer routing (venue-name spellings differ between sources) — a remaining source discrepancy.
+- **2006 second East Coast tour, "Our Dicks Are Huge Tour 2006" (27 May–11 Jun 2006)** — dates integrated into the 2006–2008 table above (Q58 for gaps). The Maine-to-Florida span confirms the band bio's touring claim for this tour. Orlando band Moral Decline's undated shared-stage claim remains unplaced — no Moral Decline date appears in this routing, and their listed shows are July 2008, so it need not have been this tour (see [Scene](scene.md)).
 
 ---
 
