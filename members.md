@@ -1,0 +1,71 @@
+# Plan 17 — Members
+
+See also: [Band](band.md) · [Scene](scene.md) · [Verification](verification.md)
+
+The roster below was **verified by Josh Kehoe, 2026-12-21**, with Ben Howe added from the band's own history page (Wayback Machine capture of `badlarryrec.tripod.com/bios.htm`, 2004-08-24, read 2026-12-21). Online sources alone named only Josh and Kim McCabe; eras and tenures are now partly documented (see below), with gaps remaining — see [Verification](verification.md).
+
+## Roster (verified by Josh Kehoe, 2026-12-21)
+
+| Person | Role | Notes |
+|---|---|---|
+| Josh Kehoe | Guitar | Also booking contact (`booking@plan17.net`) ([Bandmine](https://www.bandmine.com/plan17)) |
+| Steve "Moose" Moore | Vocals | |
+| Chris Johnson | Bass | |
+| Dan Marotta | Drums | Played drums on the *Laying Awake* EP |
+| Scott Cappellini | Drums | Played drums on *Don't Walk Away*. He is also "Skankin' Scott" from the early years — second lead vocalist, website builder, namesake of the band's first song (verified by Josh Kehoe, 2026-12-21; see era facts below). After Plan 17 he played in The Black Cheers and Stray Bullets (verified by Josh Kehoe, 2026-12-21) |
+| Kim McCabe | Tenor saxophone | Former member; by winter 2006 at Connecticut College co-founding Great Skaught! ([Bandmine — Great Skaught!](https://www.bandmine.com/greatskaught)). Tenor sax per band history page (Wayback Machine capture of `badlarryrec.tripod.com/bios.htm`, 2004-05-01, read 2026-12-21) |
+| Michael "Gully" Gully-Santiago | Tenor saxophone | Joined winter 2003 (Wayback Machine capture of `badlarryrec.tripod.com/bios.htm`, 2004-05-01, read 2026-12-21) |
+| Jay Wolan | Trombone | Left May 2004 over creative differences; last shows at The Living Room and the Arts Barn; replaced by Ben Howe (site news 26 May 2004 — Wayback Machine capture of `badlarryrec.tripod.com/newsarchives.htm`, 2004-08-24, read 2026-12-21) |
+| Rich "Stach" Moore | Saxophone | |
+| Matthew "Thew" Champney | Trumpet | A Matt joined on trumpet in summer 2003 per the band history page — presumably Champney (inference) (Wayback Machine capture of `badlarryrec.tripod.com/bios.htm`, 2004-05-01, read 2026-12-21). See the Mike Grant note below |
+| Ben Howe | Trombone | Joined June 2004, replacing Jay Wolan; from western MA / BU, had already played Shrewsbury with the band, full-time from late July 2004 (site news 11 Jun 2004 — Wayback Machine capture of `badlarryrec.tripod.com/newsarchives.htm`, 2004-08-24, read 2026-12-21). Tenure after that undocumented — see [Verification](verification.md) |
+
+Other horn players also rotated in and out of the band on/off; their names are not yet recorded (verified by Josh Kehoe, 2026-12-21). Some are documented in the band news archive — see era facts below.
+
+Drummer-by-release is the only personnel-by-era fact established so far: Dan Marotta on the EP, Scott Cappellini on the album. Do not assume the full roster above played on either recording, or at any given show, without further confirmation.
+
+## Era facts from the band news archive (2000–2003)
+
+From the band's own plan17.net news posts (provided by Josh Kehoe 2026-12-21; years inferred from post sequence):
+
+- **Founding (Dec 2000):** Josh and Chris swapped guitar/bass at the first practice, settling Josh on guitar and Chris on bass; no drummer yet at that first practice, though Dan is in the posts from January 2001 onward (news archive, 12/17/2000, 1/6/2001). Moose is the vocalist throughout the posts.
+- **Julie** — a horn player who tried out in March 2001; the band wanted a few more practices before deciding (news archive, 3/7/2001). Whether she joined is not stated. Two other beginner horn players were also trying out at the time.
+- **Jay and Matt** joined on trombone by October 2001 (news archive, 10/3/2001). Jay is presumably Jay Wolan (roster, trombone) — the posts give first names only.
+- **Adam** — trumpet; had been playing with the band about three weeks as of 13 Nov 2001, completing the horn section; out of the band by 1 Dec 2001 ("adam is a member of the past") (news archive, 11/13/2001, 12/01/2001).
+- **Kim** — saxophone, from Hanover; joined January 2002, described as a fast learner who would play the next show (news archive, 1/21/2002). This is Kim McCabe (roster, saxophone; verified by Josh Kehoe, 2026-12-21).
+- **Matty** — trombone; out of the band as of 5 Apr 2002, possibly to return in the summer (news archive, 4/5/2002). He is **not** Matthew "Thew" Champney — a different person (verified by Josh Kehoe, 2026-12-21). His surname is not recorded.
+- **Skankin' Scott is Scott Cappellini** (verified by Josh Kehoe, 2026-12-21). Namesake of the band's first song (Dec 2000); became second lead vocalist in March 2001; played drums in a side band, the Lowlifes, with the guitarist of FHA and Brian Weckbacher (Dec 2001); had a new emo band by October 2002; built the band's new website in April 2002 (news archive, 12/17/2000, 3/20/2001, 12/01/2001, 4/11/2002, 9/23/2002). He later played drums on *Don't Walk Away*, and after Plan 17 played in The Black Cheers and Stray Bullets (verified by Josh Kehoe, 2026-12-21).
+- The band was still looking to expand the horn section in September 2002 (news archive, 9/13/2002), consistent with the rotating-horn-players note above.
+
+## Era facts from the band history page and site news, 2003–2004 (Wayback Machine)
+
+From `bios.htm` on the band's Tripod site (Wayback Machine captures of `badlarryrec.tripod.com/bios.htm`, 2004-05-01 and 2004-08-24, read 2026-12-21) and the site news archive (`newsarchives.htm`, capture 2004-08-24, read 2026-12-21):
+
+- **Formation detail:** Dec 2000 lineup was Moose (vocals), Chris (guitar), Josh (bass), Dan (no kit yet); swapped day one to Josh guitar / Chris bass / Dan drums. Members came from Whitman, Hanson, Monponsett, Norwell, and Hanover.
+- **Matty's departure:** trombonist Matt left to pursue acting; Kim joined a few months later on **tenor sax** (the history page's sequence; the news archive dates Kim's joining to Jan 2002 and Matty's exit to Apr 2002 — the exact order/timing between the two accounts is not fully reconciled).
+- **Gully** joined on tenor sax in **winter 2003**.
+- **Mike Grant** — site news in **February 2003** introduced a new trumpeter, Mike Grant, 19, from Norwell. A Matt then joined on trumpet in **summer 2003** (history page) — presumably Matthew "Thew" Champney (inference) — and site news notes Matt was later sometimes introduced as "Mike" at shows. Whether Mike Grant and Matt/Champney are the same person, or Grant was a short-tenure trumpeter replaced by Champney, is **unresolved** — see [Verification](verification.md).
+- **May 2004 lineup:** Moose, Josh Kehoe, Chris Johnson, Dan Marotta, Jay Wolan (trombone), Kim McCabe (tenor sax), Gully (tenor sax), Matt (trumpet) — eight members, Dan still on drums.
+- **May–June 2004 trombone change:** **Jay Wolan left in May 2004** over creative differences (site news, 26 May 2004); his last shows were at The Living Room and the Arts Barn. **Ben Howe joined in June 2004** (site news, 11 Jun 2004) — from western MA / BU, he had already played Shrewsbury with the band and went full-time in late July 2004. (The history page's Aug 2004 update simply records Ben in the lineup.) Ben's tenure after 2004 is undocumented — see [Verification](verification.md).
+- Rich "Stach" Moore's tenure is still undocumented; he does not appear in the May 2004 lineup, suggesting he joined later or rotated in (inference).
+
+## Lineup shape (band-supplied)
+
+- c. 2000: 4-piece basement punk band ([Bandmine](https://www.bandmine.com/plan17)).
+- c. 2006: 3-piece horn section plus a "loud driving rhythm section"; total headcount not stated ([Bandmine](https://www.bandmine.com/plan17)). The verified roster names more horn players than three, consistent with Josh's note that horn players rotated on/off — who formed the section at any given time is undocumented.
+- Emergenza's 2005 report mentions "a little bass trouble" during the semi-final set, confirming a bassist on stage that night but not who it was ([Emergenza](https://www.emergenza.net/GB/en-gb/news/1674/10354/avalon-on-the-mind.aspx)).
+
+## Possible personnel leads — needs verification
+
+- **Scott Cappellini in The Black Cheers and Stray Bullets.** Boston Groupie News (7 Oct 2013) wrote that The Black Cheers' "personel history" included "Darkbuster, Razors in the Night, The AcroBrats & Plan 17, The Marvels, 007 Hundred Club," mentioning guitarist Danny O'Halloran and "Chris from The Acrobrats/Duck & Cover" — without saying which person was in Plan 17. Josh confirms the Plan 17 alumnus was **Scott Cappellini**, who played in The Black Cheers and also Stray Bullets after Plan 17 (verified by Josh Kehoe, 2026-12-21). ([Boston Groupie News](https://www.bostongroupienews.com/News100713.html))
+- **Josh Kehoe as bassist in Instigators (US), Plymouth, MA.** Bandsintown lists Instigators (US) — "90's Ska and Reggae veterans," Plymouth, Massachusetts — with Josh Kehoe on bass alongside William Modestino, Adam Carll, Ari Ebstein, and Bob Place. Plymouth is South Shore and the genre fits, so this may be the same Josh Kehoe, but identity is not proven by the source. (In Plan 17, Josh played guitar — verified by Josh Kehoe, 2026-12-21.) ([Bandsintown](https://www.bandsintown.com/a/145391-instigators))
+- **"Kim's Song"** on *Don't Walk Away* may refer to Kim McCabe — plausible from title + first name, unproven. Title source: [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932). See [Songs](songs.md).
+- **Bandmine profile photo** exists but the people in it are unidentified: https://www.bandmine.com/photos/23/51/88/b/p_tka.jpg (via [Bandmine](https://www.bandmine.com/plan17)).
+
+## Unknowns (explicit gaps)
+
+- Member eras beyond the facts above: Stach Moore's tenure; Ben Howe's tenure after joining in June 2004; whether Mike Grant (trumpeter introduced Feb 2003) is Matthew "Thew" Champney or a separate short-tenure member; when Dan Marotta handed drums to Scott Cappellini (Dan was still drummer in May 2004); Kim McCabe's departure date (after May 2004, by winter 2006); full list of rotating horn players; Matty's surname.
+- Full recording credits for the EP and album beyond the drummer-by-release fact above (none found online; liner-note photos pending from Josh — see [Discography](discography.md)).
+- Whether the Australian Josh Kehoe (Townsville/Brisbane jazz/school-music teacher) is a different person — he is; see [Ruled out](ruled-out.md).
+
+All of the above are consolidated in [Verification](verification.md).

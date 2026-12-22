@@ -1,0 +1,137 @@
+# Plan 17 — Discography
+
+See also: [Songs](songs.md) · [Online presence](online-presence.md) · [Verification](verification.md)
+
+Releases documented on the band's own archived website (Wayback Machine captures of `badlarryrec.tripod.com/music.htm` and `newsarchives.htm`, read 2026-12-21): the *Demo* (2001), *We Rock, We Roll, We're Out of Control* (2001, unreleased), the *When Ska Meets Rap Vol. 1* split with Handsome B Wonderful (2002), *Live @ Priority* (2002), the *Laying Awake* EP (2003), and *Don't Walk Away* (2006). The band's own news archive (plan17.net posts, provided by Josh Kehoe 2026-12-21) documents the early projects below. Announced plans in the posts are intentions, not proof they happened; each entry is labeled accordingly.
+
+Definitive track listings and the band's surviving recordings come from **Josh's Music library inventory, read 2026-12-21 with his permission** (file/folder names and file dates from `~/Music/Music/Media.localized/Music/Plan 17/` on his Mac). **File dates are rip/import dates, not necessarily recording or release dates**, and are labeled as such throughout.
+
+## *Laying Awake* EP — 2003
+
+- **Title verified: "Laying Awake"** (verified by Josh Kehoe, 2026-12-21). The band bio calls it the **"Laying Awake" EP**, "independently released," sold "in stores through out New England" (band's wording) ([Bandmine](https://www.bandmine.com/plan17)). A Record Nerd user collection list instead lists **"Plan 17 — Lying Awake"** ([Record Nerd](https://www.recordnerd.com/lists/neverdie2084/)) — that spelling is wrong; treat it as a collector-list typo.
+- **Release year: 2003** (correcting an earlier wiki entry that said 2004). The EP was **recorded at Moon Tower Studios, Cambridge, 10–11 May 2003** and **released in late July 2003** for **$6**, sold at Priority Music in Hanson and Sound Chasers/Crossroads in Hanover, with Newbury Comics stocking it soon after. The **CD-release show was 1 Aug 2003 at The Living Room, Providence**, with The Toasters and M-80 (Wayback Machine captures of `badlarryrec.tripod.com/music.htm`, 2004-08-24, and `newsarchives.htm`, 2004-08-24, read 2026-12-21; see [Shows](shows.md)). The band's merch page offering the EP on **pre-order for $8 in May 2004** (shirts $10, stickers/pins $1) was evidently a later repress/restock, not the original release (Wayback Machine capture of `badlarryrec.tripod.com`, May 2004, read 2026-12-21).
+- **Drums: Dan Marotta** (verified by Josh Kehoe, 2026-12-21). **Geoff of Jaya the Cat sang guest vocals on "Another Day" and "System"** (site news, 15 May 2003 — Wayback Machine capture of `badlarryrec.tripod.com/newsarchives.htm`, 2004-08-24, read 2026-12-21; guest appearance verified by Josh Kehoe, 2026-12-21). See [Members](members.md).
+- **Track listing (8 tracks)** per the band's discography page (Wayback Machine capture of `badlarryrec.tripod.com/music.htm`, 2004-08-24, read 2026-12-21):
+  1. Intro
+  2. My 2 Cents
+  3. No Cause for Concern
+  4. System
+  5. Lessons
+  6. Laying Awake
+  7. Another Day
+  8. Mopo Mafia
+- Josh's Music library *Laying Awake* folder holds those 8 tracks (as "My2Cents," "No Cause For Concern," etc.) **plus a 9th, "Bob Marley Jam," which is not on the EP listing** — its origin (outtake, live cut, or later addition) is undocumented (inventory read 2026-12-21 with his permission; files dated 2005-08-03, rip/import date). See [Songs](songs.md) and [Verification](verification.md).
+- **Not on streaming:** only *Don't Walk Away* is on Spotify/Apple etc.; *Laying Awake* is not (verified by Josh Kehoe, 2026-12-21).
+- **Not documented anywhere found online:** format beyond CD, label, catalog number. No Discogs, MusicBrainz, AllMusic, Bandcamp, or streaming record for the EP surfaced. **Pending asset:** Josh will provide photos of the liner notes for both albums, which may settle credits and catalog details.
+- The Record Nerd list also includes "Various Artists — Skandel - Boston Ska Sampler" nearby; that adjacency does **not** prove Plan 17 appears on *Skandel* ([Record Nerd](https://www.recordnerd.com/lists/neverdie2084/)). No confirmed commercial compilation appearance was found.
+
+## *Don't Walk Away* — album, 2006
+
+**Confirmed** by multiple records agreeing on artist + title + 2006:
+
+- [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) lists *Don't Walk Away* (2006), Plan 17 as Primary Artist, label rendered as **"Evil Plan."** Evil Plan was **the band's own imprint** (verified by Josh Kehoe, 2026-12-21).
+- **Drums: Scott Cappellini** (verified by Josh Kehoe, 2026-12-21). See [Members](members.md).
+- [Merchbar](https://www.merchbar.com/uncategorized/plan-17/plan-17-don-t-walk-away-cd) listed a "DON'T WALK AWAY CD" (out of stock; formerly $13.49/$11.99), confirming a physical CD release. No year/label/catalog/UPC/tracklist on that page. Its product image is likely cover art, pending Josh confirming it matches. **CD Baby loaded the album to streaming and printed the CD** (verified by Josh Kehoe, 2026-12-21).
+- The band bio (c. summer 2006) calls it "their best work yet and is available now," in the context of the second East Coast tour ([Bandmine](https://www.bandmine.com/plan17)).
+- [OnlineRadioBox](https://Onlineradiobox.com/album/200893079-don't-walk-away) carries a *Don't Walk Away* (2006) page with Apple/iTunes-CDN cover art, indicating the album was delivered to iTunes at some point; current Apple Music availability is unverified. Its five listed tracks are a partial scrape — see [Songs](songs.md).
+- A [Spotify artist page](https://open.spotify.com/artist/5g5PoO6ijz0typ7eHC8Mwg) exists and is **Josh's — he controls it** (verified by Josh Kehoe, 2026-12-21). **Only *Don't Walk Away* is on Spotify/Apple etc.**, loaded by CD Baby; *Laying Awake* is not on streaming (verified by Josh Kehoe, 2026-12-21). See [Online presence](online-presence.md).
+- **Early sessions:** in **July 2004** the band recorded **"Kims Song" and "Just the Way" at AI studio, Boston**, for the next full-length (Wayback Machine capture of `badlarryrec.tripod.com/newsarchives.htm`, 2004-08-24, read 2026-12-21) — presumably early *Don't Walk Away* sessions (inference; both songs are on the album). The band was also recording **3 new tracks in February 2004**, finishing at 4 a.m. (Wayback Machine captures of `badlarryrec.tripod.com/index2.htm`, Feb 2004, and `newsarchives.htm`, 2004-08-24, read 2026-12-21).
+
+**Track listing (12 tracks, definitive order)** — Josh's Music library inventory, read 2026-12-21 with his permission; files dated 2006-05-19 (rip/import date, not necessarily release date):
+
+1. Dylan
+2. Just The Way
+3. Kims Song
+4. One Shot
+5. 5446
+6. Times
+7. Don't Walk Away
+8. Junky
+9. 18 Wheels of Justice
+10. 10 Beers
+11. Chester Copperpot
+12. Revolution Rock
+
+AllMusic's 12th title, rendered literally as "." (see [Songs](songs.md)), is **likely "Revolution Rock"** — the one album track AllMusic does not name (inference, not confirmed). "Revolution Rock" is a Clash cover, confirmed by Josh's own filename on a live recording ("Revolution Rock (the clash)"); see [Songs](songs.md) for posting-rights caution. Track durations from the band's MySpace page (Wayback Machine capture of `myspace.com/plan17`, Apr 2016, read 2026-12-21): Revolution Rock 4:07, 18 Wheels of Justice 2:36, Junky 2:47, Don't Walk Away 4:37, Chester Copperpot 3:26, 5446 3:50, Times 3:00.
+
+**Not documented:** exact release date, catalog number, UPC/barcode, producer/studio/liner credits, personnel beyond drums. No Discogs or MusicBrainz entry surfaced — a presence there would have to be created from Josh's physical copies. **Pending asset:** Josh will provide photos of the liner notes for both albums, which may settle credits and catalog details.
+
+## Early releases and projects, 2001–2003
+
+From the band's discography page and news archive on its archived website (Wayback Machine captures of `badlarryrec.tripod.com/music.htm`, 2004-08-24, and `newsarchives.htm`, 2004-08-24, read 2026-12-21) and the plan17.net news posts (provided by Josh Kehoe 2026-12-21):
+
+- ***Demo* (2001), 4 tracks:** Skankin Scott, Almo is White Trash, Astro Pizza, Lazy (band discography page). This matches the demo session of **1 Jul 2001**: songs slated were "Skankin' Scott," "Astro Pizza," "Lazy," "Almo Is White Trash," and "Bus Driver Cal" if time allowed; rough mixes were to be sold as a demo for $3 (news archive, 6/24/2001). The follow-up post says the demo came out well, most songs in one or two takes ("Cal" was given up on during the session), recorded by Joe, the engineer who had recorded the Darkbuster CD; CDs were to be sold at Priority Music, through the band, and soon in record stores (news archive, 7/11/2001). Earlier still, **five songs were recorded on a 4-track and posted to the site's sounds page** in January 2001 (news archive, 1/27/2001).
+- **Planned 7" split with FHA (2001) — did not happen.** Recording was planned for February 2001, release for March on green vinyl, possibly CDs as well (news archive, 1/19/2001); Josh confirms the split never happened (verified by Josh Kehoe, 2026-12-21).
+- **Easton Punk Records compilation, "This is Massachusetts not MTV" (planned 2001).** The band expected to record tracks for the comp in spring 2001 (news archive, 3/25/2001; also mentioned in site news, Mar 2001). **Outcome still open** — Josh doesn't remember whether it happened (2026-12-21).
+- **Shelved album: *We Rock, We Roll, We're Out of Control* (2001, unreleased).** The band's discography page dates it **2001** and marks it **unreleased**; its 12-track listing **matches Josh's library folder exactly** (an earlier wiki note claiming "My 2 Cents" was listed here was a misreading — resolved) (Wayback Machine capture of `badlarryrec.tripod.com/music.htm`, 2004-08-24, read 2026-12-21). Recorded across 2001 under a rotating set of working titles — *Astro Pizza*, *Skankin' Your Worries Away*, *Skippin' School* (the band noted the title changed weekly). By November 2001, final guitar/bass/drums/vocals were down on 12 songs, aiming for 15; finishing touches on 10 songs on New Year's Eve 2001; declared done 31 Jan 2002 with mp3s posted on the site, CD release show planned for 8 Mar 2002 at Beanzies, Hanover Mall (later rescheduled). By 5 Apr 2002 the album was "put to rest" — recorded and mastered but unreleased because the band was broke; by June 2002 the band had given up on it, judging the tracks below its new standard (news archive, 2/6/2001, 11/1/2001, 11/13/2001, 1/10/2002, 1/21/2002, 1/31/2002, 4/5/2002, 6/6/2002). **The shelved album survives in full** in Josh's Music library (inventory read 2026-12-21 with his permission; folder "We Rock...We Roll...We're Out Of Control!", files dated 2007-01-05 — rip/import date). Track listing (12):
+  1. Skankin' Scott
+  2. Astro Pizza
+  3. Almo Is White Trash
+  4. Mr. Belvedere
+  5. Skippin' School
+  6. Help (Beatles cover — confirmed by the band's discography page listing; see [Songs](songs.md))
+  7. Fridaze
+  8. Mailman
+  9. Lazy
+  10. Should I Stay Or Should I Go (Clash cover — see [Songs](songs.md))
+  11. Bus Driver Cal
+  12. Joyride
+- ***When Ska Meets Rap Vol. 1* (2002) — split with Handsome B Wonderful.** Some shelved-album tracks were used on a split with local rap act Handsome B Wonderful (news archive, 6/6/2002); the band's discography page gives the release and full track listing (Wayback Machine capture of `badlarryrec.tripod.com/music.htm`, 2004-08-24, read 2026-12-21):
+  1. Plan 17
+  2. Mr Belvedere
+  3. Mailman
+  4. Help (Beatles)
+  5. Bus Driver Cal
+  6. Fridaze
+  7. Handsome B Wonderful
+  8. Francis
+  9. Horny on the Run
+  10. Erection
+  11. Oh Lordy (Dirty Shemale Mix)
+  12. The Captain & the B
+
+  Tracks 2–6 are the Plan 17 contributions (all from the shelved album); the rest are presumably Handsome B Wonderful's (inference from the split format). Format and sales/distribution are undocumented.
+- ***Live @ Priority* (2002), 6 tracks:** Moose Ballad, Skippin' School, Bombshell (Operation Ivy), Fridaze, Bus Driver Cal, Mopo Mafia (band discography page, Wayback Machine capture of `badlarryrec.tripod.com/music.htm`, 2004-08-24, read 2026-12-21). Recorded at the **Priority Music battle of the bands** in Hanson, where the band placed **2nd of ~15** (band history page, Wayback Machine capture of `badlarryrec.tripod.com/bios.htm`, 2004-05-01, read 2026-12-21). The band's past-shows page dates the battle heats to 7 Apr 2002 and the finals to 5 Apr 2002 — an apparent source-order anomaly (finals before heats), flagged rather than corrected (Wayback Machine capture of `badlarryrec.tripod.com/pastshows.html`, 2005-11-26, read 2026-12-21). The news archive reported the crowd on stage for "Bombshell" and a live CD (and possibly DVD) planned at $5, with mixing under way in May 2002 (news archive, 4/8/2002, 5/7/2002). A flyer for the free 5 May 2002 Priority Music makeup show (for the cancelled Hanover Mall show) states "It is also being recorded" (flyer `may502.jpg`, provided by Josh Kehoe, 2026-12-21), so **two 2002 live-recording dates are documented**; which show(s) the released 6 tracks draw on, and whether the CD was actually sold, remain undocumented. The 6-track listing matches Josh's library "Live @ Priority" folder exactly (see Archive holdings). (An earlier wiki entry dated this release 2003 from a misreading; the discography page says 2002.)
+- **Manager Rick and Bad Larry Records (2002–2003).** Manager Rick worked with the band from November 2002 to February 2003; site news recounts a falling-out (the "DAD story" in the posts), money going into a home 24-track studio (about $1,000, Mar 2003), and **"Bad Larry Records is born" (6 Mar 2003)** (Wayback Machine capture of `badlarryrec.tripod.com/newsarchives.htm`, 2004-08-24, read 2026-12-21; news archive, 11/15/2002). Bad Larry Records was a **made-up label**, not a real one (verified by Josh Kehoe, 2026-12-21) — though the band's website later lived at `badlarryrec.tripod.com` (see [Online presence](online-presence.md)). The name had been teased earlier: "Bad Larry Records is coming very very soon!" (news archive, 5/14/2002).
+- **mp3.com / IUMA pages (planned).** Josh was building an mp3.com page to post unused shelved-album tracks and rare live recordings (news archive, 6/6/2002); an IUMA page was mentioned in February 2001 ("we should have an iuma page but i dont know whats up with that," news archive, 2/1/2001). **Outcomes unknown**; no mp3.com/IUMA trace was found in online research. The band did have a **PureVolume page, `purevolume.com/Plan17`**, listed on its own site (Wayback Machine capture of `badlarryrec.tripod.com/music.htm`, 2004-08-24, read 2026-12-21) — see [Online presence](online-presence.md).
+- **Moon Tower Studios session (May 2003).** A demo was planned for February 2003 at Moon Tower Studios with Geoff of Jaya the Cat guesting on vocals (news archive, 12/24/2002, 1/10/2003). What happened was the *Laying Awake* EP sessions: recorded at **Moon Tower Studios, Cambridge, 10–11 May 2003**, with Geoff singing on "Another Day" and "System" (site news 15 May 2003; photo captions, Wayback Machine captures of `badlarryrec.tripod.com/newsarchives.htm` and `pics.htm`, read 2026-12-21). A Christmas-break demo and Fork in Hand studio time were also planned in late 2002 (news archive, 9/13/2002, 11/15/2002); outcomes undocumented.
+- **Videos on the band's site:** live clips from The Living Room, "No Cause For Concern" and "Mopo Mafia," were linked from the site — the links were already dead when captured (Wayback Machine capture of `badlarryrec.tripod.com/music.htm`, 2004-08-24, read 2026-12-21). Whether the footage survives in Josh's hi8 archive is unknown.
+
+## Press on the releases (band's site)
+
+The band's discography page quoted two reviews (Wayback Machine capture of `badlarryrec.tripod.com/music.htm`, 2004-08-24, read 2026-12-21; paraphrased here, originals not independently located):
+
+- **CTSka** praised the horn section and songwriting, with comparisons to Big D and the Kids Table, Catch 22, Less Than Jake, and Reel Big Fish.
+- **Hartford Informer** covered the band's "second album" as a DIY release — no label or distribution beyond indie retailers, shows, and word of mouth.
+
+Which release each review covered is not stated on the page. See [Scene](scene.md).
+
+## Archive holdings (Josh's Music library)
+
+Beyond the releases and the shelved album, Josh's Music library holds live recordings, demos, and session material (inventory read 2026-12-21 with his permission). **File dates are rip/import dates, not necessarily recording dates.** This is prime upload material for the archive project — subject to the cover-song rights caution in [Songs](songs.md).
+
+| Folder | File dates | Contents |
+|---|---|---|
+| Live at Madison Arts Barn | 2005-01-27 | 9 tracks: Just The Way, Kims Song, One Shot, Lessons, Revolution Rock (the clash), Junky, 5446 (toots), Chester Copperpot, Hedgecore (op ivy). Madison Arts Barn shows are now dated 3 Apr 2004, 17 Jul 2004, 2 Oct 2004, and 23 Jul 2005 (past-shows page) — which show this set is from is unconfirmed |
+| plan 17 - 3 songs - rough mix | 2005-01-21 | Junky, One Shot, 10 Beers |
+| Other Studio Stuff | 2005-03-22 | Just the Way, Junky Rap (numbered 02 and 04 — other tracks missing from folder) |
+| Live At The Middle East | 2005-03-23 | 7 tracks: Kims Song, No Cause, Junky, 5446, Another Day, One Shot, 10 Beers |
+| 6_28_05 Session | 2005-06-30 | 3 untitled tracks |
+| Live @ Priority | 2005-08-03 | 6 tracks: Moose Ballad, Skippin' School, Bombshell, Fridaze, Bus Driver Cal, Mopo Mafia — matches the *Live @ Priority* (2002) release listing exactly |
+| Live @ Priority (rejects) | 2005-08-03 | 6 tracks: Skankin' Scott, Astro Pizza, Shaws, Mr. Belvedere, Help, Joyride |
+| Live at Madison Arts Barn 2 | 2005-08-29 | 8 tracks: One Shot, Times, Kims Song, Date Rape, Junky, Revolution Rock, Copperpot, 10 Beers |
+| Feb 18 06 | 2006-02-20 | Junky, Kims Song |
+| New Demos | 2006-03-08 | 11 tracks: 18 Wheels of Justice, 5446, Chester Copperpot, Chorus Song, Dylan, Just the Way, Junky, Kims Song, One Shot, Times, 10 Beers |
+| RM (rough mixes) | 2006-04-25 | 10 Beers RM2, 18 beers FM1, 5446 RM 1, Copperpot FM1, Core-Us FM1 |
+| Don't Walk Away Demo | 2006-08-03 | Single track titled "Demo" |
+| Live @ The Middle East | 2006-08-27/28 | 13 tracks with duplicate track numbers (possibly two sets/sources): Dylan, Borrowed Time, One Shot, Don't Walk Away, Badfish, Just The Way, Date Rape, Times, Sink Florida Sink, Junky, 18 Wheels Of Justice, Another Day, Chester Copperpot |
+
+**Confirmed guest appearance:** Rhyging — *Rhyging EP* — "05 The Pit (Featuring Plan 17)" is **Josh and Moose guesting** (verified by Josh Kehoe, 2026-12-21). Rhyging is a different act, but the feature is genuinely them — a real collaboration credit, not a namesake. A copy is in Josh's Music library. See [Ruled out](ruled-out.md) for the namesake-act distinction.
+
+## What is not documented
+
+- Any release after *Don't Walk Away*. (The FHA 7" split did not happen and Bad Larry Records was made up — both verified by Josh Kehoe, 2026-12-21. Outcome still open: Easton Punk comp; mp3.com/IUMA pages.)
+- Exact release date within 2006 (album); catalog/UPC/credits for either album — liner-note photos from Josh are pending and may settle these. (The EP's recording and release are now dated: Moon Tower Studios, Cambridge, 10–11 May 2003; released late July 2003.)
+- Lyrics, sales figures beyond the band's own "sold extremely well" claim ([Bandmine](https://www.bandmine.com/plan17)), and the full text of the CTSka/Hartford Informer reviews quoted on the band's site.
+
+Note: Discogs results for "Plan 17" refer to an unrelated 1990s emo/hardcore label and a German studio — see [Ruled out](ruled-out.md).

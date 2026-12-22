@@ -1,0 +1,924 @@
+
+---
+
+# Plan 17 Wiki
+
+Source material for Josh Kehoe's Plan 17 archive project: digitizing the band's hi8 home video for possible YouTube edits, and considering a social-media page for the band's content, songs, history, and stories.
+
+Plan 17 was a ska/punk band from Hanson, Massachusetts (South Shore), later described as Boston-based, active through around 2007/8 with on/off reunions after. Josh Kehoe played guitar and handled booking ([Bandmine](https://www.bandmine.com/plan17); [BostonSka.com](http://bostonska.com/links/bands.html); roster, hometown, name origin, and active years verified by Josh Kehoe, 2026-12-21). This wiki compiles what could be found online on 2026-12-21, plus facts Josh verified himself that day, the band's own news archive (plan17.net posts, Dec 2000–Jan 2003) that Josh provided from his computer the same day, and an inventory of Josh's Music library Plan 17 folders read the same day with his permission. Wayback Machine captures of the band's Tripod site (`badlarryrec.tripod.com`) and MySpace page (`myspace.com/plan17`) were also read and integrated on 2026-12-21, including the full transcription of the site's past-shows page (2001–2005 show history), news archives, links, shows, index, and discography pages. Twelve show flyers Josh provided the same day (May 2002–Sep 2003, saved in `files/flyers/`) were integrated into the show history, scene, and online-presence pages. It is a research record, not a finished public history: gaps and unverified claims are marked rather than filled in.
+
+**Last updated:** 2026-12-21 (Josh-verified facts folded in, round 1: full roster, EP title spelling, Evil Plan imprint, "5446" cover/rights scope, active years, Spotify ownership; band news archive integrated across all pages; Josh's Music library inventory integrated — definitive EP/album/shelved-album track listings and archive holdings; **round 2**: Skankin' Scott = Scott Cappellini, Matty ≠ Champney, Hanson hometown, name origin/Mr. Meggs' class, Josh as news author, FHA split never happened, Geoff of Jaya vocals on 2 EP songs, Bad Larry Records made up, Rhyging feature confirmed as Josh + Moose, CD Baby distribution/streaming scope, Emergenza 9th place official, Living Room Providence show, Madison CT, Sublime/Against Me! covers confirmed. **Wayback integration (same day):** plan17.net was only a redirector to the real site at `badlarryrec.tripod.com`; its history/bio page (`bios.htm`) documents member towns, founding, early lineup changes, first show, and the May 2004 lineup. MySpace captures show the band still active into 2008. Lyrics page was never archived. **Flyers (same day):** 12 show flyers provided by Josh (May 2002–Sep 2003) integrated — Gallery Cafe East Bridgewater as regular 2003 venue, 2002 church-hall shows, 5 May 2002 makeup/live-recording show corroborated, Toasters/Big D Providence show dated 8 Feb 2003, `plan17.tripod.com` as the earlier site URL. **Wayback transcription (same day, completing the follow-up fetch):** full past-shows list 2001–2005 (~100 shows) integrated into [Shows](shows.md); **EP year corrected to 2003** (recorded Moon Tower Studios, Cambridge, 10–11 May 2003; released late July 2003; CD-release show 1 Aug 2003) — superseding an initial partial read that said 2004; Geoff of Jaya's songs identified ("Another Day," "System"); early discography settled (*Demo* 2001, *We Rock* 2001 unreleased, *When Ska Meets Rap Vol. 1* split 2002, *Live @ Priority* 2002); "Help" (Beatles) and "Bombshell" (Operation Ivy) covers confirmed; Jay Wolan left May 2004 / Ben Howe joined June 2004; KITH Braintree dated 12 Jul 2002; Madison Arts Barn dates and Emergenza exact dates supplied; ASOB bill located (Hawks Nest, Hartford); PureVolume page, CTSka/Hartford Informer press, links page, manager Rick/Bad Larry timeline integrated. Pending from Josh: liner-note photos for both albums and Emergenza-era photos)
+
+## Pages
+
+- [Band](band.md) — overview, origin, sound/influences, history timeline
+- [Members](members.md) — known members, roles, lineup shape, unknowns
+- [Discography](discography.md) — the EP and album, formats, labels, documentation gaps
+- [Songs](songs.md) — every known song title, where documented, durations, cover questions
+- [Shows](shows.md) — dated shows, Emergenza 2005 run, claimed venues/bills, tours
+- [Scene](scene.md) — peer bands and Boston/New England ska context
+- [Online presence](online-presence.md) — known URLs/profiles, alive/dead/contaminated status, what each is good for
+- [Sources](sources.md) — full source list and what each supports
+- [Verification](verification.md) — consolidated questions for Josh
+- [Ruled out](ruled-out.md) — same-name acts that are **not** this band
+
+## Confidence key
+
+- **Verified by Josh Kehoe** — confirmed directly by band member Josh Kehoe (dated where it appears; rounds 1 and 2 both 2026-12-21). Highest confidence in this wiki.
+- **Confirmed** — matches the band's fingerprint (ska/ska-punk, Boston/Massachusetts/New England, roughly 2000–2007, Josh Kehoe) and is stated by a source clearly about this band.
+- **Likely** — matches the fingerprint but rests on a single, indirect, or user-contributed source, or is a flagged inference.
+- **Possible — needs verification** — ambiguous identity, spelling, date, or personnel link. Never treat as fact until Josh confirms.
+- **Band-supplied** — from the band's own promotional bio on [Bandmine](https://www.bandmine.com/plan17) (apparently band-authored, frozen c. summer 2006). Attributed to the band, not independently verified. Promotional wording ("packed crowds," "sold extremely well") is quoted as the band's claim. (The bio's "placing 9th" at Emergenza is now verified official by Josh Kehoe, 2026-12-21.)
+- **Josh's Music library inventory** — file/folder names and file dates from Josh's Mac Music library (`~/Music/Music/Media.localized/Music/Plan 17/`), read 2026-12-21 with his permission. Authoritative for track listings and what recordings survive; file dates are rip/import dates, not necessarily recording or release dates, and are labeled as such.
+- **Wayback Machine captures** — archived copies of the band's own website at `badlarryrec.tripod.com` (reached via the `plan17.net` redirector) and of `myspace.com/plan17`, read 2026-12-21 and cited by capture date. Band-authored primary source for history, lineups, discography, news, and the 2001–2005 show history as of each capture; statements are the band's own account at the time, and known source date errors (e.g. three shows dated 15 Aug 2003) are flagged rather than corrected. Era contact details on the archived contact page are deliberately not republished here.
+- **Band news archive** — the band's own plan17.net news posts (Dec 2000–Jan 2003), provided by Josh Kehoe 2026-12-21; cited by post date, years inferred from sequence. Primary source for founding, early members, songs, shows, and recordings. Statements about past events are treated as band-reported fact; announced plans (future shows/releases) are labeled planned/booked, not proof they happened. The raw archive is preserved privately and contains era contact details that are deliberately not republished here.
+- **Show flyers** — 12 flyers provided by Josh Kehoe 2026-12-21, saved in `files/flyers/` and cited by filename. Primary source for billed dates, venues, bills, and prices (May 2002–Sep 2003); a flyer proves a show was billed, not that it took place as billed. Phone numbers printed on flyers are deliberately not republished here.
+
+Every factual claim carries its source. Where sources conflict, the conflict is shown. See [Verification](verification.md) for everything Josh can settle, and [Ruled out](ruled-out.md) before importing anything from a search result — several unrelated acts share the name, and at least one database merges them (see [Online presence](online-presence.md)).
+
+---
+
+# Plan 17 — Band
+
+See also: [Members](members.md) · [Discography](discography.md) · [Shows](shows.md) · [Scene](scene.md)
+
+## Overview
+
+**Confirmed:** Plan 17 was a Massachusetts ska/punk band, later described as Boston-based, with Josh Kehoe (guitar) as booking contact and `booking@plan17.net` as the booking email. The [Bandmine profile](https://www.bandmine.com/plan17) lists location "Massachusetts, US" and genre "Rock / Reggae / Punk." Full roster: see [Members](members.md).
+
+**Origin:** Hanson, Massachusetts (verified by Josh Kehoe, 2026-12-21), on the South Shore; later Boston-based. The band's own history page describes a South Shore band whose members came from **Whitman, Hanson, Monponsett, Norwell, and Hanover** (Wayback Machine capture of `badlarryrec.tripod.com/bios.htm`, 2004-05-01, read 2026-12-21). [BostonSka.com](http://bostonska.com/links/bands.html) called them a "new band from the south shore"; the later band bio says "Now Boston based" ([Bandmine](https://www.bandmine.com/plan17)). The band's own news archive (plan17.net posts, provided by Josh Kehoe 2026-12-21) puts the early band in South Shore towns — Hanson (hometown and practice base), East Bridgewater, Whitman, Hanover — with posts referencing school (finals, graduations in June 2002, an East Bridgewater high school lock-in), consistent with a high-school-age band in 2001–2002. When/why the band became "Boston based" is still unconfirmed — see [Verification](verification.md).
+
+**Name origin:** Plan 17 was a World War battle plan the founders heard about in history class — Mr. Meggs' class, where Dan, Josh, and Moose first met. They wanted a band name with a number (verified by Josh Kehoe, 2026-12-21).
+
+**Practice base (early years):** basements and garages at first, then a room at Priority Studios for **$50/week** (Wayback Machine capture of `badlarryrec.tripod.com/bios.htm`, 2004-05-01, read 2026-12-21). Priority Music in Hanson, room 304, Tuesday practices (news archive, 1/6/2001, 2/6/2001). The band later knocked down a wall at Priority to make one large practice room (news archive, 11/1/2001).
+
+The band was **active through around 2007/8, then played on/off reunions for a few years after** (verified by Josh Kehoe, 2026-12-21). Documented online activity runs from 2000 into 2008: MySpace captures show the band still active in 2008, with an upcoming show listed for 20 Jan 2008 at Paradise Lounge, Boston, and last logins on 16 Jan and 23 Jun 2008 (Wayback Machine captures of `myspace.com/plan17`, Jan and Jul 2008, read 2026-12-21); the page was also still being recommended in April 2008 ([Bandmine](https://www.bandmine.com/plan17); [Concert Archives](https://www.concertarchives.org/bands/plan-17); [Ultimate Guitar forum](https://www.ultimate-guitar.com/forum/showthread.php?t=830619)). No breakup or last-show announcement was found, and reunion dates are undocumented — see [Verification](verification.md).
+
+## Origin story (band-supplied)
+
+The fullest account is the band's own bio on [Bandmine](https://www.bandmine.com/plan17), apparently band-authored and frozen around summer 2006:
+
+> "Plan 17 started out their career as a 4 piece basement punk band back in 2000, they have come a very long way since then. Today, Plan 17 is an energetic ska/punk band with Reggae, Rock, and Hip-hop influences. They include a 3 piece horn section with a loud driving rhythm section to create their unique sound. The bands influences range from Operation Ivy and The Clash to Bob Marley and Toots and the Maytals. Now Boston based, the band plays to packed crowds all around Massachusetts. In the past few years Plan 17 has moved from playing local VFW shows to playing predominant Massachusetts clubs including: The Middle East (upstairs and downstairs), The Paradise Rock Club, Harpers Ferry, Bills Bar, and The Avalon. Plan 17 has also played up and down the east coast from Maine to Florida. It was at these venues where the band shared the stage with the greats of their genre such as: Catch 22, Big D and the Kids Table, The Toasters, Kicked in the Head, ASOB, The Stray Bullets, Mass Hysteria, and Beat Soup just to name a few. On their first summer tour Plan 17 played at the Live World Cafe (the biggest All-Ages Venue in Philly) and Kahunnaville (Wilmington DE, which features acts such as The Wailers). The band has also independently released the "Laying Awake" EP which has sold extremely well in stores through out New England. Plan 17 recently competed in the Emergenza International Music Festival battle of the bands. They made it into the National USA finals placing 9th out of hundreds of bands from around the country. In the Summer of 2006 the band set off for their 2nd east coast tour. Their new album, "Don't Walk Away", is their best work yet and is available now."
+
+Promotional claims in that bio — "packed crowds," "sold extremely well" — are the band's own wording, not independently verified. The Emergenza **9th-place finish is official** (verified by Josh Kehoe, 2026-12-21); Josh also has lots of photos from that era he can provide access to later. The name origin is documented above.
+
+## Founding and early years (band news archive)
+
+The band's own news posts from plan17.net (provided by Josh Kehoe 2026-12-21; posts dated month/day, years inferred — see [Sources](sources.md)) document the founding in detail. **Josh wrote the news posts** (verified by Josh Kehoe, 2026-12-21). Dan, Josh, and Moose first met in Mr. Meggs' history class, where they heard about the World War battle plan that gave the band its name (verified by Josh Kehoe, 2026-12-21). Statements about past events are primary-source; announced plans are labeled planned, not proof they happened.
+
+- **First practice, mid-December 2000** (post dated 12/17/2000, "last tuesday"): no drums yet. The original plan was Chris on guitar and Josh on bass; they swapped, leaving Josh on guitar and Chris on bass. They wrote their first song, "Skankin' Scott," that day and were already looking for horn players (news archive, 12/17/2000).
+- **January 2001:** moved into a practice room at Priority Studios, Hanson; Tuesday practices; early covers were Operation Ivy and The Clash; a website existed from the start (news archive, 1/6/2001, 1/19/2001, 2/6/2001). See [Songs](songs.md) for the early repertoire.
+- **Horn section assembled piecemeal:** horn-player tryouts through early 2001; Jay and Matt joined on trombone by October 2001; Adam on trumpet November–December 2001; Kim joined on saxophone in January 2002 (news archive, 3/7/2001, 10/3/2001, 11/13/2001, 12/01/2001, 1/21/2002). See [Members](members.md).
+- **First show 23 Dec 2001** at the Art Center, Natick, with Up the Ante and Jaya the Cat (news archive, 11/13/2001, 12/01/2001; confirmed as played by the band's history page — Wayback Machine capture of `badlarryrec.tripod.com/bios.htm`, 2004-05-01, read 2026-12-21) — see [Shows](shows.md).
+- **First album recorded, then shelved:** *We Rock, We Roll, We're Out of Control* was finished in January 2002 and put to rest that April, recorded and mastered but unreleased (news archive, 1/31/2002, 4/5/2002). See [Discography](discography.md).
+- **Manager Rick** was working with the band by November 2002 (news archive, 11/15/2002); he was gone by February 2003, after a falling-out recounted in site news (the "DAD story"), with money going into a home 24-track studio (about $1,000, Mar 2003) and "Bad Larry Records is born" on 6 Mar 2003 (Wayback Machine capture of `badlarryrec.tripod.com/newsarchives.htm`, 2004-08-24, read 2026-12-21). Bad Larry Records was a made-up label (verified by Josh Kehoe, 2026-12-21).
+- By early 2003 the band was playing Boston-area rooms (Chopping Block), promoting on college radio (89.9 and the BSC station, planned January 2003), and played Providence with The Toasters and Big D and the Kids Table in February 2003 at The Living Room (verified by Josh Kehoe, 2026-12-21) (news archive, 11/21/2002, 1/10/2003, 1/21/2003). That summer they recorded the *Laying Awake* EP at Moon Tower Studios, Cambridge (10–11 May 2003) and released it in late July 2003, with the CD-release show at The Living Room on 1 Aug 2003; a planned 5–17 Jul 2003 summer tour was cancelled (site news, capture 2004-08-24). See [Discography](discography.md) and [Shows](shows.md).
+
+## The band's website and its history page (Wayback Machine)
+
+`plan17.net` was only a **redirector** — 10 redirect captures, Jun 2003–Apr 2005. The real site lived at **`badlarryrec.tripod.com`** (reached via a Brinkster splash page in 2003). The history/bio page Josh remembered is **`bios.htm`** (captures 2004-05-01 and 2004-08-24) (Wayback Machine captures of `badlarryrec.tripod.com` / `myspace.com/plan17`, read 2026-12-21). The site's `lyrics.htm` was never archived, so no lyrics are recoverable from Wayback. The follow-up fetch completed 2026-12-21: `newsarchives.htm` (2004-08-24), `links.htm` (2004-02-16), `shows.htm` (2004-02-16), `index2.htm` (2004-02-15 and 2004-08-23), `music.htm` (2004-08-24), and the full `pastshows.html` transcription (2005-11-26 capture, show history 12/23/01–11/23/05) are now integrated across this wiki. Scott (Cappellini) was the webmaster; `plan17.net` dates from February 2003, and the site went ad-free in January 2004 at $4.95/month (site news, capture 2004-08-24). See [Online presence](online-presence.md) for the capture inventory.
+
+What `bios.htm` adds to the history above:
+
+- **Formation, Dec 2000:** Moose (vocals), Chris (guitar), Josh (bass), and Dan (no drum kit yet); they swapped on day one to Josh on guitar, Chris on bass, Dan on drums. Early rehearsals in basements/garages, then the $50/week Priority Studios room. Early songs: "Skankin' Scott," "Almo is White Trash," "Astro Pizza," "Lazy."
+- **Oct 2001:** Jay and Matt joined, both on trombone. **First show 23 Dec 2001** at the Art Center, Natick, with Up the Ante and Jaya the Cat — confirming the announced first show took place (see [Shows](shows.md)).
+- Trombonist Matt left to pursue acting; Kim joined a few months later on tenor sax.
+- The band recorded the 12-song full-length *We Rock, We Roll, We're Out of Control* and a live album at a Priority Studios battle of the bands, where they placed **2nd of ~15** (see [Discography](discography.md), [Shows](shows.md)).
+- **Winter 2003:** Gully joined on tenor sax. **Summer 2003:** Matt joined on trumpet — presumably Matthew "Thew" Champney (inference, not stated on the page).
+- By 2004 the band had played with The Toasters, Catch 22, Big D and the Kids Table, Kicked in the Head, Jaya the Cat, Beat Soup, and ASOB, per the bio.
+- **May 2004 lineup:** Moose, Josh Kehoe, Chris Johnson, Dan Marotta, Jay Wolan (trombone), Kim McCabe (tenor sax), Gully (tenor sax), Matt (trumpet). Site news refines the trombone change: **Jay Wolan left in May 2004** (creative differences; last shows The Living Room/Arts Barn) and **Ben Howe joined in June 2004** (western MA/BU; full-time late July) — the history page's Aug 2004 update records Ben in place. See [Members](members.md).
+
+Other archived pages: `index2.htm` news (Feb 2004: recording 3 new tracks, Norwell/Kingston shows, a Jan 2004 New Hampshire trip van breakdown, a 17 Jan 2004 show with the Blue Bloods, 21+, and a street team offer of a free CD for flyering; Aug 2004: Ben's debut and CD release show plans); `newsarchives.htm` (site news 2001–2004 — EP recording/release, manager Rick, lineup changes, cancelled/planned tours; integrated across this wiki); `pastshows.html` (full show history 2001–2005, integrated in [Shows](shows.md)); `links.htm` (scene links — see [Scene](scene.md)); `pics.htm` captions (including recording at **Moontower, 10–11 May 2003** — the *Laying Awake* EP sessions; live shots); some image files survive (promopic, biospic, bsc, ccoffee). A contact page existed with Josh as booking contact; its phone number and street address are deliberately not republished here.
+
+## Sound and influences
+
+- **Band-supplied:** ska/punk with reggae, rock, and hip-hop influences; 3-piece horn section over a "loud driving rhythm section"; influences named: Operation Ivy, The Clash, Bob Marley, Toots and the Maytals ([Bandmine](https://www.bandmine.com/plan17)).
+- **Earlier scene description:** "fast ska with mixes of punk, jazz, reggae, and rock & roll" ([BostonSka.com](http://bostonska.com/links/bands.html)). The jazz/rock & roll framing predates the bio's hip-hop framing; whether the sound actually shifted or just the pitch did is unknown.
+- **Contemporary live description:** "ska-ish jams and stage antics" ([Emergenza, 13 May 2005](https://www.emergenza.net/GB/en-gb/news/1674/10354/avalon-on-the-mind.aspx)).
+- **Press quoted on the band's site:** CTSka praised the horn section and songwriting with Big D/Catch 22/Less Than Jake/Reel Big Fish comparisons; the Hartford Informer covered the band's DIY "second album" (Wayback Machine capture of `badlarryrec.tripod.com/music.htm`, 2004-08-24, read 2026-12-21; paraphrased — see [Discography](discography.md), [Scene](scene.md)).
+- No interviews or lyrics were found online (the site's lyrics page was never archived). See [Songs](songs.md) for title-level evidence only.
+
+## History timeline
+
+| When | What | Confidence / source |
+|---|---|---|
+| Mid-Dec 2000 | First practice (no drums yet); Josh/Chris guitar–bass swap; first song "Skankin' Scott" written; looking for horn players | Band news archive, 12/17/2000 (provided by Josh Kehoe 2026-12-21) |
+| Jan 2001 | Practice room at Priority Studios, Hanson (room 304, Tuesdays); website live; early Op Ivy/Clash covers | Band news archive, 1/6/2001, 1/19/2001, 2/6/2001 |
+| 2000 | Started as a "4 piece basement punk band" | Band-supplied ([Bandmine](https://www.bandmine.com/plan17)) |
+| 23 Dec 2001 | **First show:** Art Center, Natick, with Up the Ante and Jaya the Cat | Announced in band news archive, 11/13/2001, 12/01/2001; confirmed as played by band history page (Wayback Machine capture of `badlarryrec.tripod.com/bios.htm`, 2004-05-01, read 2026-12-21) |
+| Jan 2002 | Kim joins on saxophone (from Hanover); first album *We Rock, We Roll, We're Out of Control* finished 31 Jan, shelved by April | Band news archive, 1/21/2002, 1/31/2002, 4/5/2002 |
+| Oct 2002 | Ejected from Palladium (Worcester) battle of the bands before playing; banned from venue | Band news archive, 10/15/2002; see [Shows](shows.md) |
+| 11 Dec 2002 | Played with Catch 22 at BSC | Band news archive, 12/4/2002, 12/24/2002 |
+| Nov 2002 | Working with manager Rick | Band news archive, 11/15/2002 |
+| Feb 2003 | Played Providence with The Toasters and Big D and the Kids Table at The Living Room, 8 Feb (booked by Stu, ex-owner of the Pond); new trumpeter Mike Grant introduced | Show verified by Josh Kehoe, 2026-12-21; booking in band news archive, 1/10/2003, 1/21/2003; Mike Grant in site news, capture 2004-08-24 |
+| May–Aug 2003 | *Laying Awake* EP recorded at Moon Tower Studios, Cambridge (10–11 May; Geoff of Jaya the Cat guest vocals on "Another Day" and "System"), released late July ($6); CD-release show 1 Aug at The Living Room, Providence, with The Toasters/M-80. Planned 5–17 Jul summer tour cancelled | Site news/discography pages (Wayback Machine captures of `badlarryrec.tripod.com/newsarchives.htm` and `music.htm`, 2004-08-24, read 2026-12-21) |
+| 2003–2004 | ~65 shows across New England (Gallery Cafe East Bridgewater regular; Hawks Nest Hartford; Madison Arts Barn CT; CT Ska Fest 13 Nov 2004) | Band past-shows page (Wayback Machine capture of `badlarryrec.tripod.com/pastshows.html`, 2005-11-26, read 2026-12-21); see [Shows](shows.md) |
+| May–Jun 2004 | Jay Wolan leaves (creative differences); Ben Howe joins on trombone | Site news, 26 May / 11 Jun 2004 (capture 2004-08-24) |
+| Jul 2004 | "Kims Song" + "Just the Way" recorded at AI studio, Boston, for next full-length; Canada tour with Reserve planned; Big D/Streetlight Living Room show falls through | Site news (capture 2004-08-24) |
+| Undated, early 2000s | Listed by BostonSka as a "new band from the south shore"; website `www.plan17.net` | Confirmed listing ([BostonSka.com](http://bostonska.com/links/bands.html)) |
+| 17 Jan 2003 | Dee Dee's Lounge, Quincy, MA | Confirmed flyer listing ([Massachusetts Punk Flyers](https://massachusettspunkflyers.neocities.org/southshorebars)); see [Shows](shows.md) |
+| 2004 | Dated New England shows in Hamden CT, Providence RI, and CT Ska Fest | Likely — fan database ([Concert Archives](https://www.concertarchives.org/bands/plan-17)) |
+| 12 Mar–25 Jun 2005 | Emergenza Festival run: Middle East Upstairs first round (12 Mar) → Paradise semi-final win (1 May) → National Final at Avalon, Boston (25 Jun), **placing 9th** | Confirmed ([Boston Phoenix](https://bostonphoenix.com/boston/news_features/other_stories/documents/04531987.asp); [Emergenza](https://www.emergenza.net/GB/en-gb/news/1674/10354/avalon-on-the-mind.aspx), [Emergenza](https://www.emergenza.net/GB/en-gb/news/1674/10430/taking-avalon.aspx); exact dates from past-shows page, capture 2005-11-26). 9th place official (verified by Josh Kehoe, 2026-12-21; Josh has photos he can provide later) |
+| 22–31 Jul 2005 | Summer tour: Kingston MA → Madison CT → Philadelphia → Wilmington DE → Newark DE → Circleville NY → Nashua NH → Harpers Ferry, Boston | Band past-shows page (capture 2005-11-26) |
+| Winter–summer 2003 | Gully joins on tenor sax (winter); Matt joins on trumpet (summer; presumably Matthew "Thew" Champney — inference) | Band history page (Wayback Machine capture of `badlarryrec.tripod.com/bios.htm`, 2004-05-01, read 2026-12-21) |
+| 2003 | *Laying Awake* EP released late July (8 tracks; drums: Dan Marotta; Geoff of Jaya the Cat guest vocals) | Band discography/news pages (Wayback Machine captures of `badlarryrec.tripod.com/music.htm` and `newsarchives.htm`, 2004-08-24, read 2026-12-21); title spelling/drummer verified by Josh Kehoe, 2026-12-21; see [Discography](discography.md) |
+| Summer 2006 | Second East Coast tour; album *Don't Walk Away* released 2006 on Evil Plan, the band's own imprint (drums: Scott Cappellini) | Band-supplied + [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932); imprint/drummer verified by Josh Kehoe, 2026-12-21 |
+| By winter 2006 | Former saxophonist Kim McCabe at Connecticut College, co-founding Great Skaught! | Confirmed — peer source ([Bandmine — Great Skaught!](https://www.bandmine.com/greatskaught)) and verified by Josh Kehoe, 2026-12-21; see [Members](members.md) |
+| 15 Dec 2006 | The Middle East, Cambridge, with Sweetfist and Roots of Creation | Likely ([Concert Archives](https://www.concertarchives.org/bands/plan-17)) |
+| 18 Feb 2007 | Massasoit Elks Lodge, Cambridge, with Darkbuster et al. — latest dated show found; falls inside the band's active window (active through ~2007/8, verified by Josh Kehoe, 2026-12-21), though the specific date/bill rest on the fan-database listing alone | Likely — listing-sourced ([Concert Archives](https://www.concertarchives.org/bands/plan-17)) |
+| Jan–Jun 2008 | Band still active: MySpace lists "BOSTON/SOUTH SHORE, Massachusetts — Rock / Reggae / Punk," an upcoming show 20 Jan 2008 at Paradise Lounge, Boston, ~577 friends; last logins 16 Jan and 23 Jun 2008 | Wayback Machine captures of `myspace.com/plan17`, Jan and Jul 2008, read 2026-12-21 |
+| Apr 2008 | MySpace page still linked/recommended | Confirmed discussion ([Ultimate Guitar forum](https://www.ultimate-guitar.com/forum/showthread.php?t=830619)) |
+| c. 2007/8 | End of regular activity | Verified by Josh Kehoe, 2026-12-21 |
+| After c. 2007/8 | On/off reunions for a few years; dates undocumented | Verified by Josh Kehoe, 2026-12-21; see [Verification](verification.md) |
+
+First summer tour stops (Live World Cafe, Philadelphia; Kahunnaville, Wilmington DE) plausibly belong to the documented 22–31 Jul 2005 tour leg (inference — see [Shows](shows.md)); the 2006 tour's routing is undocumented.
+
+---
+
+# Plan 17 — Members
+
+See also: [Band](band.md) · [Scene](scene.md) · [Verification](verification.md)
+
+The roster below was **verified by Josh Kehoe, 2026-12-21**, with Ben Howe added from the band's own history page (Wayback Machine capture of `badlarryrec.tripod.com/bios.htm`, 2004-08-24, read 2026-12-21). Online sources alone named only Josh and Kim McCabe; eras and tenures are now partly documented (see below), with gaps remaining — see [Verification](verification.md).
+
+## Roster (verified by Josh Kehoe, 2026-12-21)
+
+| Person | Role | Notes |
+|---|---|---|
+| Josh Kehoe | Guitar | Also booking contact (`booking@plan17.net`) ([Bandmine](https://www.bandmine.com/plan17)) |
+| Steve "Moose" Moore | Vocals | |
+| Chris Johnson | Bass | |
+| Dan Marotta | Drums | Played drums on the *Laying Awake* EP |
+| Scott Cappellini | Drums | Played drums on *Don't Walk Away*. He is also "Skankin' Scott" from the early years — second lead vocalist, website builder, namesake of the band's first song (verified by Josh Kehoe, 2026-12-21; see era facts below). After Plan 17 he played in The Black Cheers and Stray Bullets (verified by Josh Kehoe, 2026-12-21) |
+| Kim McCabe | Tenor saxophone | Former member; by winter 2006 at Connecticut College co-founding Great Skaught! ([Bandmine — Great Skaught!](https://www.bandmine.com/greatskaught)). Tenor sax per band history page (Wayback Machine capture of `badlarryrec.tripod.com/bios.htm`, 2004-05-01, read 2026-12-21) |
+| Michael "Gully" Gully-Santiago | Tenor saxophone | Joined winter 2003 (Wayback Machine capture of `badlarryrec.tripod.com/bios.htm`, 2004-05-01, read 2026-12-21) |
+| Jay Wolan | Trombone | Left May 2004 over creative differences; last shows at The Living Room and the Arts Barn; replaced by Ben Howe (site news 26 May 2004 — Wayback Machine capture of `badlarryrec.tripod.com/newsarchives.htm`, 2004-08-24, read 2026-12-21) |
+| Rich "Stach" Moore | Saxophone | |
+| Matthew "Thew" Champney | Trumpet | A Matt joined on trumpet in summer 2003 per the band history page — presumably Champney (inference) (Wayback Machine capture of `badlarryrec.tripod.com/bios.htm`, 2004-05-01, read 2026-12-21). See the Mike Grant note below |
+| Ben Howe | Trombone | Joined June 2004, replacing Jay Wolan; from western MA / BU, had already played Shrewsbury with the band, full-time from late July 2004 (site news 11 Jun 2004 — Wayback Machine capture of `badlarryrec.tripod.com/newsarchives.htm`, 2004-08-24, read 2026-12-21). Tenure after that undocumented — see [Verification](verification.md) |
+
+Other horn players also rotated in and out of the band on/off; their names are not yet recorded (verified by Josh Kehoe, 2026-12-21). Some are documented in the band news archive — see era facts below.
+
+Drummer-by-release is the only personnel-by-era fact established so far: Dan Marotta on the EP, Scott Cappellini on the album. Do not assume the full roster above played on either recording, or at any given show, without further confirmation.
+
+## Era facts from the band news archive (2000–2003)
+
+From the band's own plan17.net news posts (provided by Josh Kehoe 2026-12-21; years inferred from post sequence):
+
+- **Founding (Dec 2000):** Josh and Chris swapped guitar/bass at the first practice, settling Josh on guitar and Chris on bass; no drummer yet at that first practice, though Dan is in the posts from January 2001 onward (news archive, 12/17/2000, 1/6/2001). Moose is the vocalist throughout the posts.
+- **Julie** — a horn player who tried out in March 2001; the band wanted a few more practices before deciding (news archive, 3/7/2001). Whether she joined is not stated. Two other beginner horn players were also trying out at the time.
+- **Jay and Matt** joined on trombone by October 2001 (news archive, 10/3/2001). Jay is presumably Jay Wolan (roster, trombone) — the posts give first names only.
+- **Adam** — trumpet; had been playing with the band about three weeks as of 13 Nov 2001, completing the horn section; out of the band by 1 Dec 2001 ("adam is a member of the past") (news archive, 11/13/2001, 12/01/2001).
+- **Kim** — saxophone, from Hanover; joined January 2002, described as a fast learner who would play the next show (news archive, 1/21/2002). This is Kim McCabe (roster, saxophone; verified by Josh Kehoe, 2026-12-21).
+- **Matty** — trombone; out of the band as of 5 Apr 2002, possibly to return in the summer (news archive, 4/5/2002). He is **not** Matthew "Thew" Champney — a different person (verified by Josh Kehoe, 2026-12-21). His surname is not recorded.
+- **Skankin' Scott is Scott Cappellini** (verified by Josh Kehoe, 2026-12-21). Namesake of the band's first song (Dec 2000); became second lead vocalist in March 2001; played drums in a side band, the Lowlifes, with the guitarist of FHA and Brian Weckbacher (Dec 2001); had a new emo band by October 2002; built the band's new website in April 2002 (news archive, 12/17/2000, 3/20/2001, 12/01/2001, 4/11/2002, 9/23/2002). He later played drums on *Don't Walk Away*, and after Plan 17 played in The Black Cheers and Stray Bullets (verified by Josh Kehoe, 2026-12-21).
+- The band was still looking to expand the horn section in September 2002 (news archive, 9/13/2002), consistent with the rotating-horn-players note above.
+
+## Era facts from the band history page and site news, 2003–2004 (Wayback Machine)
+
+From `bios.htm` on the band's Tripod site (Wayback Machine captures of `badlarryrec.tripod.com/bios.htm`, 2004-05-01 and 2004-08-24, read 2026-12-21) and the site news archive (`newsarchives.htm`, capture 2004-08-24, read 2026-12-21):
+
+- **Formation detail:** Dec 2000 lineup was Moose (vocals), Chris (guitar), Josh (bass), Dan (no kit yet); swapped day one to Josh guitar / Chris bass / Dan drums. Members came from Whitman, Hanson, Monponsett, Norwell, and Hanover.
+- **Matty's departure:** trombonist Matt left to pursue acting; Kim joined a few months later on **tenor sax** (the history page's sequence; the news archive dates Kim's joining to Jan 2002 and Matty's exit to Apr 2002 — the exact order/timing between the two accounts is not fully reconciled).
+- **Gully** joined on tenor sax in **winter 2003**.
+- **Mike Grant** — site news in **February 2003** introduced a new trumpeter, Mike Grant, 19, from Norwell. A Matt then joined on trumpet in **summer 2003** (history page) — presumably Matthew "Thew" Champney (inference) — and site news notes Matt was later sometimes introduced as "Mike" at shows. Whether Mike Grant and Matt/Champney are the same person, or Grant was a short-tenure trumpeter replaced by Champney, is **unresolved** — see [Verification](verification.md).
+- **May 2004 lineup:** Moose, Josh Kehoe, Chris Johnson, Dan Marotta, Jay Wolan (trombone), Kim McCabe (tenor sax), Gully (tenor sax), Matt (trumpet) — eight members, Dan still on drums.
+- **May–June 2004 trombone change:** **Jay Wolan left in May 2004** over creative differences (site news, 26 May 2004); his last shows were at The Living Room and the Arts Barn. **Ben Howe joined in June 2004** (site news, 11 Jun 2004) — from western MA / BU, he had already played Shrewsbury with the band and went full-time in late July 2004. (The history page's Aug 2004 update simply records Ben in the lineup.) Ben's tenure after 2004 is undocumented — see [Verification](verification.md).
+- Rich "Stach" Moore's tenure is still undocumented; he does not appear in the May 2004 lineup, suggesting he joined later or rotated in (inference).
+
+## Lineup shape (band-supplied)
+
+- c. 2000: 4-piece basement punk band ([Bandmine](https://www.bandmine.com/plan17)).
+- c. 2006: 3-piece horn section plus a "loud driving rhythm section"; total headcount not stated ([Bandmine](https://www.bandmine.com/plan17)). The verified roster names more horn players than three, consistent with Josh's note that horn players rotated on/off — who formed the section at any given time is undocumented.
+- Emergenza's 2005 report mentions "a little bass trouble" during the semi-final set, confirming a bassist on stage that night but not who it was ([Emergenza](https://www.emergenza.net/GB/en-gb/news/1674/10354/avalon-on-the-mind.aspx)).
+
+## Possible personnel leads — needs verification
+
+- **Scott Cappellini in The Black Cheers and Stray Bullets.** Boston Groupie News (7 Oct 2013) wrote that The Black Cheers' "personel history" included "Darkbuster, Razors in the Night, The AcroBrats & Plan 17, The Marvels, 007 Hundred Club," mentioning guitarist Danny O'Halloran and "Chris from The Acrobrats/Duck & Cover" — without saying which person was in Plan 17. Josh confirms the Plan 17 alumnus was **Scott Cappellini**, who played in The Black Cheers and also Stray Bullets after Plan 17 (verified by Josh Kehoe, 2026-12-21). ([Boston Groupie News](https://www.bostongroupienews.com/News100713.html))
+- **Josh Kehoe as bassist in Instigators (US), Plymouth, MA.** Bandsintown lists Instigators (US) — "90's Ska and Reggae veterans," Plymouth, Massachusetts — with Josh Kehoe on bass alongside William Modestino, Adam Carll, Ari Ebstein, and Bob Place. Plymouth is South Shore and the genre fits, so this may be the same Josh Kehoe, but identity is not proven by the source. (In Plan 17, Josh played guitar — verified by Josh Kehoe, 2026-12-21.) ([Bandsintown](https://www.bandsintown.com/a/145391-instigators))
+- **"Kim's Song"** on *Don't Walk Away* may refer to Kim McCabe — plausible from title + first name, unproven. Title source: [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932). See [Songs](songs.md).
+- **Bandmine profile photo** exists but the people in it are unidentified: https://www.bandmine.com/photos/23/51/88/b/p_tka.jpg (via [Bandmine](https://www.bandmine.com/plan17)).
+
+## Unknowns (explicit gaps)
+
+- Member eras beyond the facts above: Stach Moore's tenure; Ben Howe's tenure after joining in June 2004; whether Mike Grant (trumpeter introduced Feb 2003) is Matthew "Thew" Champney or a separate short-tenure member; when Dan Marotta handed drums to Scott Cappellini (Dan was still drummer in May 2004); Kim McCabe's departure date (after May 2004, by winter 2006); full list of rotating horn players; Matty's surname.
+- Full recording credits for the EP and album beyond the drummer-by-release fact above (none found online; liner-note photos pending from Josh — see [Discography](discography.md)).
+- Whether the Australian Josh Kehoe (Townsville/Brisbane jazz/school-music teacher) is a different person — he is; see [Ruled out](ruled-out.md).
+
+All of the above are consolidated in [Verification](verification.md).
+
+---
+
+# Plan 17 — Discography
+
+See also: [Songs](songs.md) · [Online presence](online-presence.md) · [Verification](verification.md)
+
+Releases documented on the band's own archived website (Wayback Machine captures of `badlarryrec.tripod.com/music.htm` and `newsarchives.htm`, read 2026-12-21): the *Demo* (2001), *We Rock, We Roll, We're Out of Control* (2001, unreleased), the *When Ska Meets Rap Vol. 1* split with Handsome B Wonderful (2002), *Live @ Priority* (2002), the *Laying Awake* EP (2003), and *Don't Walk Away* (2006). The band's own news archive (plan17.net posts, provided by Josh Kehoe 2026-12-21) documents the early projects below. Announced plans in the posts are intentions, not proof they happened; each entry is labeled accordingly.
+
+Definitive track listings and the band's surviving recordings come from **Josh's Music library inventory, read 2026-12-21 with his permission** (file/folder names and file dates from `~/Music/Music/Media.localized/Music/Plan 17/` on his Mac). **File dates are rip/import dates, not necessarily recording or release dates**, and are labeled as such throughout.
+
+## *Laying Awake* EP — 2003
+
+- **Title verified: "Laying Awake"** (verified by Josh Kehoe, 2026-12-21). The band bio calls it the **"Laying Awake" EP**, "independently released," sold "in stores through out New England" (band's wording) ([Bandmine](https://www.bandmine.com/plan17)). A Record Nerd user collection list instead lists **"Plan 17 — Lying Awake"** ([Record Nerd](https://www.recordnerd.com/lists/neverdie2084/)) — that spelling is wrong; treat it as a collector-list typo.
+- **Release year: 2003** (correcting an earlier wiki entry that said 2004). The EP was **recorded at Moon Tower Studios, Cambridge, 10–11 May 2003** and **released in late July 2003** for **$6**, sold at Priority Music in Hanson and Sound Chasers/Crossroads in Hanover, with Newbury Comics stocking it soon after. The **CD-release show was 1 Aug 2003 at The Living Room, Providence**, with The Toasters and M-80 (Wayback Machine captures of `badlarryrec.tripod.com/music.htm`, 2004-08-24, and `newsarchives.htm`, 2004-08-24, read 2026-12-21; see [Shows](shows.md)). The band's merch page offering the EP on **pre-order for $8 in May 2004** (shirts $10, stickers/pins $1) was evidently a later repress/restock, not the original release (Wayback Machine capture of `badlarryrec.tripod.com`, May 2004, read 2026-12-21).
+- **Drums: Dan Marotta** (verified by Josh Kehoe, 2026-12-21). **Geoff of Jaya the Cat sang guest vocals on "Another Day" and "System"** (site news, 15 May 2003 — Wayback Machine capture of `badlarryrec.tripod.com/newsarchives.htm`, 2004-08-24, read 2026-12-21; guest appearance verified by Josh Kehoe, 2026-12-21). See [Members](members.md).
+- **Track listing (8 tracks)** per the band's discography page (Wayback Machine capture of `badlarryrec.tripod.com/music.htm`, 2004-08-24, read 2026-12-21):
+  1. Intro
+  2. My 2 Cents
+  3. No Cause for Concern
+  4. System
+  5. Lessons
+  6. Laying Awake
+  7. Another Day
+  8. Mopo Mafia
+- Josh's Music library *Laying Awake* folder holds those 8 tracks (as "My2Cents," "No Cause For Concern," etc.) **plus a 9th, "Bob Marley Jam," which is not on the EP listing** — its origin (outtake, live cut, or later addition) is undocumented (inventory read 2026-12-21 with his permission; files dated 2005-08-03, rip/import date). See [Songs](songs.md) and [Verification](verification.md).
+- **Not on streaming:** only *Don't Walk Away* is on Spotify/Apple etc.; *Laying Awake* is not (verified by Josh Kehoe, 2026-12-21).
+- **Not documented anywhere found online:** format beyond CD, label, catalog number. No Discogs, MusicBrainz, AllMusic, Bandcamp, or streaming record for the EP surfaced. **Pending asset:** Josh will provide photos of the liner notes for both albums, which may settle credits and catalog details.
+- The Record Nerd list also includes "Various Artists — Skandel - Boston Ska Sampler" nearby; that adjacency does **not** prove Plan 17 appears on *Skandel* ([Record Nerd](https://www.recordnerd.com/lists/neverdie2084/)). No confirmed commercial compilation appearance was found.
+
+## *Don't Walk Away* — album, 2006
+
+**Confirmed** by multiple records agreeing on artist + title + 2006:
+
+- [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) lists *Don't Walk Away* (2006), Plan 17 as Primary Artist, label rendered as **"Evil Plan."** Evil Plan was **the band's own imprint** (verified by Josh Kehoe, 2026-12-21).
+- **Drums: Scott Cappellini** (verified by Josh Kehoe, 2026-12-21). See [Members](members.md).
+- [Merchbar](https://www.merchbar.com/uncategorized/plan-17/plan-17-don-t-walk-away-cd) listed a "DON'T WALK AWAY CD" (out of stock; formerly $13.49/$11.99), confirming a physical CD release. No year/label/catalog/UPC/tracklist on that page. Its product image is likely cover art, pending Josh confirming it matches. **CD Baby loaded the album to streaming and printed the CD** (verified by Josh Kehoe, 2026-12-21).
+- The band bio (c. summer 2006) calls it "their best work yet and is available now," in the context of the second East Coast tour ([Bandmine](https://www.bandmine.com/plan17)).
+- [OnlineRadioBox](https://Onlineradiobox.com/album/200893079-don't-walk-away) carries a *Don't Walk Away* (2006) page with Apple/iTunes-CDN cover art, indicating the album was delivered to iTunes at some point; current Apple Music availability is unverified. Its five listed tracks are a partial scrape — see [Songs](songs.md).
+- A [Spotify artist page](https://open.spotify.com/artist/5g5PoO6ijz0typ7eHC8Mwg) exists and is **Josh's — he controls it** (verified by Josh Kehoe, 2026-12-21). **Only *Don't Walk Away* is on Spotify/Apple etc.**, loaded by CD Baby; *Laying Awake* is not on streaming (verified by Josh Kehoe, 2026-12-21). See [Online presence](online-presence.md).
+- **Early sessions:** in **July 2004** the band recorded **"Kims Song" and "Just the Way" at AI studio, Boston**, for the next full-length (Wayback Machine capture of `badlarryrec.tripod.com/newsarchives.htm`, 2004-08-24, read 2026-12-21) — presumably early *Don't Walk Away* sessions (inference; both songs are on the album). The band was also recording **3 new tracks in February 2004**, finishing at 4 a.m. (Wayback Machine captures of `badlarryrec.tripod.com/index2.htm`, Feb 2004, and `newsarchives.htm`, 2004-08-24, read 2026-12-21).
+
+**Track listing (12 tracks, definitive order)** — Josh's Music library inventory, read 2026-12-21 with his permission; files dated 2006-05-19 (rip/import date, not necessarily release date):
+
+1. Dylan
+2. Just The Way
+3. Kims Song
+4. One Shot
+5. 5446
+6. Times
+7. Don't Walk Away
+8. Junky
+9. 18 Wheels of Justice
+10. 10 Beers
+11. Chester Copperpot
+12. Revolution Rock
+
+AllMusic's 12th title, rendered literally as "." (see [Songs](songs.md)), is **likely "Revolution Rock"** — the one album track AllMusic does not name (inference, not confirmed). "Revolution Rock" is a Clash cover, confirmed by Josh's own filename on a live recording ("Revolution Rock (the clash)"); see [Songs](songs.md) for posting-rights caution. Track durations from the band's MySpace page (Wayback Machine capture of `myspace.com/plan17`, Apr 2016, read 2026-12-21): Revolution Rock 4:07, 18 Wheels of Justice 2:36, Junky 2:47, Don't Walk Away 4:37, Chester Copperpot 3:26, 5446 3:50, Times 3:00.
+
+**Not documented:** exact release date, catalog number, UPC/barcode, producer/studio/liner credits, personnel beyond drums. No Discogs or MusicBrainz entry surfaced — a presence there would have to be created from Josh's physical copies. **Pending asset:** Josh will provide photos of the liner notes for both albums, which may settle credits and catalog details.
+
+## Early releases and projects, 2001–2003
+
+From the band's discography page and news archive on its archived website (Wayback Machine captures of `badlarryrec.tripod.com/music.htm`, 2004-08-24, and `newsarchives.htm`, 2004-08-24, read 2026-12-21) and the plan17.net news posts (provided by Josh Kehoe 2026-12-21):
+
+- ***Demo* (2001), 4 tracks:** Skankin Scott, Almo is White Trash, Astro Pizza, Lazy (band discography page). This matches the demo session of **1 Jul 2001**: songs slated were "Skankin' Scott," "Astro Pizza," "Lazy," "Almo Is White Trash," and "Bus Driver Cal" if time allowed; rough mixes were to be sold as a demo for $3 (news archive, 6/24/2001). The follow-up post says the demo came out well, most songs in one or two takes ("Cal" was given up on during the session), recorded by Joe, the engineer who had recorded the Darkbuster CD; CDs were to be sold at Priority Music, through the band, and soon in record stores (news archive, 7/11/2001). Earlier still, **five songs were recorded on a 4-track and posted to the site's sounds page** in January 2001 (news archive, 1/27/2001).
+- **Planned 7" split with FHA (2001) — did not happen.** Recording was planned for February 2001, release for March on green vinyl, possibly CDs as well (news archive, 1/19/2001); Josh confirms the split never happened (verified by Josh Kehoe, 2026-12-21).
+- **Easton Punk Records compilation, "This is Massachusetts not MTV" (planned 2001).** The band expected to record tracks for the comp in spring 2001 (news archive, 3/25/2001; also mentioned in site news, Mar 2001). **Outcome still open** — Josh doesn't remember whether it happened (2026-12-21).
+- **Shelved album: *We Rock, We Roll, We're Out of Control* (2001, unreleased).** The band's discography page dates it **2001** and marks it **unreleased**; its 12-track listing **matches Josh's library folder exactly** (an earlier wiki note claiming "My 2 Cents" was listed here was a misreading — resolved) (Wayback Machine capture of `badlarryrec.tripod.com/music.htm`, 2004-08-24, read 2026-12-21). Recorded across 2001 under a rotating set of working titles — *Astro Pizza*, *Skankin' Your Worries Away*, *Skippin' School* (the band noted the title changed weekly). By November 2001, final guitar/bass/drums/vocals were down on 12 songs, aiming for 15; finishing touches on 10 songs on New Year's Eve 2001; declared done 31 Jan 2002 with mp3s posted on the site, CD release show planned for 8 Mar 2002 at Beanzies, Hanover Mall (later rescheduled). By 5 Apr 2002 the album was "put to rest" — recorded and mastered but unreleased because the band was broke; by June 2002 the band had given up on it, judging the tracks below its new standard (news archive, 2/6/2001, 11/1/2001, 11/13/2001, 1/10/2002, 1/21/2002, 1/31/2002, 4/5/2002, 6/6/2002). **The shelved album survives in full** in Josh's Music library (inventory read 2026-12-21 with his permission; folder "We Rock...We Roll...We're Out Of Control!", files dated 2007-01-05 — rip/import date). Track listing (12):
+  1. Skankin' Scott
+  2. Astro Pizza
+  3. Almo Is White Trash
+  4. Mr. Belvedere
+  5. Skippin' School
+  6. Help (Beatles cover — confirmed by the band's discography page listing; see [Songs](songs.md))
+  7. Fridaze
+  8. Mailman
+  9. Lazy
+  10. Should I Stay Or Should I Go (Clash cover — see [Songs](songs.md))
+  11. Bus Driver Cal
+  12. Joyride
+- ***When Ska Meets Rap Vol. 1* (2002) — split with Handsome B Wonderful.** Some shelved-album tracks were used on a split with local rap act Handsome B Wonderful (news archive, 6/6/2002); the band's discography page gives the release and full track listing (Wayback Machine capture of `badlarryrec.tripod.com/music.htm`, 2004-08-24, read 2026-12-21):
+  1. Plan 17
+  2. Mr Belvedere
+  3. Mailman
+  4. Help (Beatles)
+  5. Bus Driver Cal
+  6. Fridaze
+  7. Handsome B Wonderful
+  8. Francis
+  9. Horny on the Run
+  10. Erection
+  11. Oh Lordy (Dirty Shemale Mix)
+  12. The Captain & the B
+
+  Tracks 2–6 are the Plan 17 contributions (all from the shelved album); the rest are presumably Handsome B Wonderful's (inference from the split format). Format and sales/distribution are undocumented.
+- ***Live @ Priority* (2002), 6 tracks:** Moose Ballad, Skippin' School, Bombshell (Operation Ivy), Fridaze, Bus Driver Cal, Mopo Mafia (band discography page, Wayback Machine capture of `badlarryrec.tripod.com/music.htm`, 2004-08-24, read 2026-12-21). Recorded at the **Priority Music battle of the bands** in Hanson, where the band placed **2nd of ~15** (band history page, Wayback Machine capture of `badlarryrec.tripod.com/bios.htm`, 2004-05-01, read 2026-12-21). The band's past-shows page dates the battle heats to 7 Apr 2002 and the finals to 5 Apr 2002 — an apparent source-order anomaly (finals before heats), flagged rather than corrected (Wayback Machine capture of `badlarryrec.tripod.com/pastshows.html`, 2005-11-26, read 2026-12-21). The news archive reported the crowd on stage for "Bombshell" and a live CD (and possibly DVD) planned at $5, with mixing under way in May 2002 (news archive, 4/8/2002, 5/7/2002). A flyer for the free 5 May 2002 Priority Music makeup show (for the cancelled Hanover Mall show) states "It is also being recorded" (flyer `may502.jpg`, provided by Josh Kehoe, 2026-12-21), so **two 2002 live-recording dates are documented**; which show(s) the released 6 tracks draw on, and whether the CD was actually sold, remain undocumented. The 6-track listing matches Josh's library "Live @ Priority" folder exactly (see Archive holdings). (An earlier wiki entry dated this release 2003 from a misreading; the discography page says 2002.)
+- **Manager Rick and Bad Larry Records (2002–2003).** Manager Rick worked with the band from November 2002 to February 2003; site news recounts a falling-out (the "DAD story" in the posts), money going into a home 24-track studio (about $1,000, Mar 2003), and **"Bad Larry Records is born" (6 Mar 2003)** (Wayback Machine capture of `badlarryrec.tripod.com/newsarchives.htm`, 2004-08-24, read 2026-12-21; news archive, 11/15/2002). Bad Larry Records was a **made-up label**, not a real one (verified by Josh Kehoe, 2026-12-21) — though the band's website later lived at `badlarryrec.tripod.com` (see [Online presence](online-presence.md)). The name had been teased earlier: "Bad Larry Records is coming very very soon!" (news archive, 5/14/2002).
+- **mp3.com / IUMA pages (planned).** Josh was building an mp3.com page to post unused shelved-album tracks and rare live recordings (news archive, 6/6/2002); an IUMA page was mentioned in February 2001 ("we should have an iuma page but i dont know whats up with that," news archive, 2/1/2001). **Outcomes unknown**; no mp3.com/IUMA trace was found in online research. The band did have a **PureVolume page, `purevolume.com/Plan17`**, listed on its own site (Wayback Machine capture of `badlarryrec.tripod.com/music.htm`, 2004-08-24, read 2026-12-21) — see [Online presence](online-presence.md).
+- **Moon Tower Studios session (May 2003).** A demo was planned for February 2003 at Moon Tower Studios with Geoff of Jaya the Cat guesting on vocals (news archive, 12/24/2002, 1/10/2003). What happened was the *Laying Awake* EP sessions: recorded at **Moon Tower Studios, Cambridge, 10–11 May 2003**, with Geoff singing on "Another Day" and "System" (site news 15 May 2003; photo captions, Wayback Machine captures of `badlarryrec.tripod.com/newsarchives.htm` and `pics.htm`, read 2026-12-21). A Christmas-break demo and Fork in Hand studio time were also planned in late 2002 (news archive, 9/13/2002, 11/15/2002); outcomes undocumented.
+- **Videos on the band's site:** live clips from The Living Room, "No Cause For Concern" and "Mopo Mafia," were linked from the site — the links were already dead when captured (Wayback Machine capture of `badlarryrec.tripod.com/music.htm`, 2004-08-24, read 2026-12-21). Whether the footage survives in Josh's hi8 archive is unknown.
+
+## Press on the releases (band's site)
+
+The band's discography page quoted two reviews (Wayback Machine capture of `badlarryrec.tripod.com/music.htm`, 2004-08-24, read 2026-12-21; paraphrased here, originals not independently located):
+
+- **CTSka** praised the horn section and songwriting, with comparisons to Big D and the Kids Table, Catch 22, Less Than Jake, and Reel Big Fish.
+- **Hartford Informer** covered the band's "second album" as a DIY release — no label or distribution beyond indie retailers, shows, and word of mouth.
+
+Which release each review covered is not stated on the page. See [Scene](scene.md).
+
+## Archive holdings (Josh's Music library)
+
+Beyond the releases and the shelved album, Josh's Music library holds live recordings, demos, and session material (inventory read 2026-12-21 with his permission). **File dates are rip/import dates, not necessarily recording dates.** This is prime upload material for the archive project — subject to the cover-song rights caution in [Songs](songs.md).
+
+| Folder | File dates | Contents |
+|---|---|---|
+| Live at Madison Arts Barn | 2005-01-27 | 9 tracks: Just The Way, Kims Song, One Shot, Lessons, Revolution Rock (the clash), Junky, 5446 (toots), Chester Copperpot, Hedgecore (op ivy). Madison Arts Barn shows are now dated 3 Apr 2004, 17 Jul 2004, 2 Oct 2004, and 23 Jul 2005 (past-shows page) — which show this set is from is unconfirmed |
+| plan 17 - 3 songs - rough mix | 2005-01-21 | Junky, One Shot, 10 Beers |
+| Other Studio Stuff | 2005-03-22 | Just the Way, Junky Rap (numbered 02 and 04 — other tracks missing from folder) |
+| Live At The Middle East | 2005-03-23 | 7 tracks: Kims Song, No Cause, Junky, 5446, Another Day, One Shot, 10 Beers |
+| 6_28_05 Session | 2005-06-30 | 3 untitled tracks |
+| Live @ Priority | 2005-08-03 | 6 tracks: Moose Ballad, Skippin' School, Bombshell, Fridaze, Bus Driver Cal, Mopo Mafia — matches the *Live @ Priority* (2002) release listing exactly |
+| Live @ Priority (rejects) | 2005-08-03 | 6 tracks: Skankin' Scott, Astro Pizza, Shaws, Mr. Belvedere, Help, Joyride |
+| Live at Madison Arts Barn 2 | 2005-08-29 | 8 tracks: One Shot, Times, Kims Song, Date Rape, Junky, Revolution Rock, Copperpot, 10 Beers |
+| Feb 18 06 | 2006-02-20 | Junky, Kims Song |
+| New Demos | 2006-03-08 | 11 tracks: 18 Wheels of Justice, 5446, Chester Copperpot, Chorus Song, Dylan, Just the Way, Junky, Kims Song, One Shot, Times, 10 Beers |
+| RM (rough mixes) | 2006-04-25 | 10 Beers RM2, 18 beers FM1, 5446 RM 1, Copperpot FM1, Core-Us FM1 |
+| Don't Walk Away Demo | 2006-08-03 | Single track titled "Demo" |
+| Live @ The Middle East | 2006-08-27/28 | 13 tracks with duplicate track numbers (possibly two sets/sources): Dylan, Borrowed Time, One Shot, Don't Walk Away, Badfish, Just The Way, Date Rape, Times, Sink Florida Sink, Junky, 18 Wheels Of Justice, Another Day, Chester Copperpot |
+
+**Confirmed guest appearance:** Rhyging — *Rhyging EP* — "05 The Pit (Featuring Plan 17)" is **Josh and Moose guesting** (verified by Josh Kehoe, 2026-12-21). Rhyging is a different act, but the feature is genuinely them — a real collaboration credit, not a namesake. A copy is in Josh's Music library. See [Ruled out](ruled-out.md) for the namesake-act distinction.
+
+## What is not documented
+
+- Any release after *Don't Walk Away*. (The FHA 7" split did not happen and Bad Larry Records was made up — both verified by Josh Kehoe, 2026-12-21. Outcome still open: Easton Punk comp; mp3.com/IUMA pages.)
+- Exact release date within 2006 (album); catalog/UPC/credits for either album — liner-note photos from Josh are pending and may settle these. (The EP's recording and release are now dated: Moon Tower Studios, Cambridge, 10–11 May 2003; released late July 2003.)
+- Lyrics, sales figures beyond the band's own "sold extremely well" claim ([Bandmine](https://www.bandmine.com/plan17)), and the full text of the CTSka/Hartford Informer reviews quoted on the band's site.
+
+Note: Discogs results for "Plan 17" refer to an unrelated 1990s emo/hardcore label and a German studio — see [Ruled out](ruled-out.md).
+
+---
+
+# Plan 17 — Songs
+
+See also: [Discography](discography.md) · [Members](members.md) · [Verification](verification.md)
+
+Song titles are documented online (table below), in the band's own news archive (plan17.net posts, provided by Josh Kehoe 2026-12-21) and archived website discography page (Wayback Machine capture of `badlarryrec.tripod.com/music.htm`, 2004-08-24, read 2026-12-21), and — definitively for the releases and the shelved album — in **Josh's Music library inventory, read 2026-12-21 with his permission** (file/folder names and file dates from `~/Music/Music/Media.localized/Music/Plan 17/` on his Mac; file dates are rip/import dates, not necessarily recording/release dates). No lyrics or chord/tab pages were found online (the band site's `lyrics.htm` was never archived). Release track order below is from Josh's library and the band's discography page; [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932)'s song list is an alphabetical-ish aggregate.
+
+## Known titles
+
+| Title | Where documented | Duration | Notes |
+|---|---|---|---|
+| 10 Beers | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932); [OnlineRadioBox](https://Onlineradiobox.com/album/200893079-don't-walk-away) | 03:28 | |
+| 18 Wheels of Justice | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | — | Cover question open (see below) |
+| 5446 | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | — | **Toots & the Maytals cover — confirmed** (verified by Josh Kehoe, 2026-12-21). Rights were purchased to print it on the CD only; that does **not** cover streaming/video/social posting (see below) |
+| Chester Copperpot | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | — | Cover question open |
+| Don't Walk Away | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932); [OnlineRadioBox](https://Onlineradiobox.com/album/200893079-don't-walk-away) | 04:37 | Album title track |
+| Dylan | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932); [OnlineRadioBox](https://Onlineradiobox.com/album/200893079-don't-walk-away) | 04:35 | Cover question open |
+| Junky | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932); [OnlineRadioBox](https://Onlineradiobox.com/album/200893079-don't-walk-away) | 02:47 | Spelling as listed |
+| Just the Way | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | — | |
+| Kim's Song | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | — | Possibly about/for Kim McCabe — unproven; see [Members](members.md) |
+| No Cause for Concern | *Laying Awake* EP track 3 (Josh's Music library inventory, read 2026-12-21); also [Art of the Mix](https://www.artofthemix.org/mix/91214/) | — | Confirmed EP track (see below) |
+| One Shot | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | — | |
+| Times | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | — | |
+| Revolution Rock | *Don't Walk Away* track 12 (Josh's Music library inventory, read 2026-12-21) | — | **Clash cover — confirmed** by Josh's filename "Revolution Rock (the clash)" on a live recording; posting-rights caution applies |
+| . | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932); [OnlineRadioBox](https://Onlineradiobox.com/album/200893079-don't-walk-away) | 04:07 | Title literally rendered as a period — **likely AllMusic's rendering of "Revolution Rock"**, the one album track it does not name (inference, not confirmed) |
+
+Durations are from [OnlineRadioBox](https://Onlineradiobox.com/album/200893079-don't-walk-away)'s partial listing (5 of the 12 AllMusic titles). Definitive release track order is from Josh's Music library — see [Discography](discography.md): *Don't Walk Away* runs Dylan, Just The Way, Kims Song, One Shot, 5446, Times, Don't Walk Away, Junky, 18 Wheels of Justice, 10 Beers, Chester Copperpot, Revolution Rock. Note the library filename spelling "Kims Song" (no apostrophe) vs. AllMusic's "Kim's Song."
+
+## "No Cause for Concern"
+
+**Confirmed:** track 3 of the *Laying Awake* EP (Josh's Music library inventory, read 2026-12-21 with his permission). It also appears in a user-made Art of the Mix mix, "Skank for Life," described by its maker as containing "a lot of local-ish New England ska," sequenced near Bim Skala Bim and Catch 22's "Dear Sergio" ([Art of the Mix](https://www.artofthemix.org/mix/91214/)) — consistent with EP circulation in New England. It does not appear in AllMusic's album list. Not to be confused with Vice Squad's album of the same name ([Ruled out](ruled-out.md)).
+
+## Additional titles (Josh's Music library)
+
+Documented in Josh's Music library inventory, read 2026-12-21 with his permission (file dates are rip/import dates). Full folder contents in [Discography](discography.md) (Archive holdings).
+
+| Title | Where documented | Notes |
+|---|---|---|
+| Intro | *Laying Awake* track 1 | |
+| My2Cents | *Laying Awake* track 2 | Spelling as in filename |
+| System | *Laying Awake* track 4 | **Geoff of Jaya the Cat guest vocals** (site news, 15 May 2003) |
+| Lessons | *Laying Awake* track 5; also live sets | In live sets by Jan 2005 file dates |
+| Laying Awake | *Laying Awake* track 6 | EP title track |
+| Another Day | *Laying Awake* track 7; also live sets | **Geoff of Jaya the Cat guest vocals** (site news, 15 May 2003) |
+| Mopo Mafia | *Laying Awake* track 8; also *Live @ Priority* (2002) | Live clip from The Living Room was linked on the band's site (links dead when captured) |
+| Bob Marley Jam | Josh's library *Laying Awake* folder, 9th track | **Not on the EP's 8-track listing** (band discography page) — origin undocumented; title suggests a Marley-derived jam/cover, unconfirmed; rights caution until Josh confirms |
+| Skippin' School | Shelved album track 5; also *Live @ Priority* (2002) | Also a shelved-album working title (news archive) |
+| Help | Shelved album track 6; *When Ska Meets Rap Vol. 1* split; also Live @ Priority (rejects) | **Beatles cover — confirmed** by the band's discography page listing "Help (Beatles)"; posting-rights caution |
+| Fridaze | Shelved album track 7; split; *Live @ Priority* (2002) | Spelling as in filename |
+| Mailman | Shelved album track 8; split | |
+| Joyride | Shelved album track 12; also Live @ Priority (rejects) | |
+| Moose Ballad | *Live @ Priority* (2002) track 1 | |
+| Bombshell | *Live @ Priority* (2002) | **Operation Ivy cover — confirmed** by the band's discography page listing; crowd-on-stage moment at the Priority battle (news archive, 4/8/2002); posting-rights caution |
+| Shaws | Live @ Priority (rejects) | |
+| Junky Rap | Other Studio Stuff | Companion/variant of "Junky" presumed — unconfirmed |
+| Chorus Song | New Demos (2006) | Working title presumed — meaning unconfirmed |
+| Borrowed Time | Live @ The Middle East (2006) | |
+| Core-Us | RM rough mixes ("Core-Us FM1") | Title meaning unconfirmed |
+| 18 Beers | RM rough mixes ("18 beers FM1") | Possibly a mashup/working title — unconfirmed |
+| Hedgecore | Live at Madison Arts Barn | **Operation Ivy cover — confirmed** by Josh's filename "Hedgecore (op ivy)"; posting-rights caution |
+| Badfish | Live @ The Middle East (2006) | **Sublime cover — confirmed** (verified by Josh Kehoe, 2026-12-21); posting-rights caution |
+| Date Rape | Live at Madison Arts Barn 2; Live @ The Middle East (2006) | **Sublime cover — confirmed** (verified by Josh Kehoe, 2026-12-21); posting-rights caution |
+| Sink Florida Sink | Live @ The Middle East (2006) | **Against Me! cover — confirmed** (verified by Josh Kehoe, 2026-12-21); posting-rights caution |
+
+## Early repertoire (band news archive, 2000–2002)
+
+Originals named in the band's plan17.net news posts (provided by Josh Kehoe 2026-12-21):
+
+| Title | Documented | Notes |
+|---|---|---|
+| Skankin' Scott | Written at the first practice, Dec 2000 (news archive, 12/17/2000) | The band's first song; 4-track demo Jan 2001; slated for the 1 Jul 2001 demo session |
+| Mr. Belvedere | Jan 2001 repertoire (news archive, 1/19/2001) | |
+| Johnny Danger | Jan 2001 repertoire (news archive, 1/19/2001) | |
+| I Wish I Had a Friend Named Sal | Jan 2001 repertoire (news archive, 1/19/2001) | |
+| Astro Pizza | Written Feb 2001 (news archive, 2/6/2001) | Music by Josh, lyrics by Dan; described as "a little irish"; slated for the 1 Jul 2001 demo session |
+| Lazy | Written Feb 2001 (news archive, 2/6/2001) | Music by Josh, lyrics by Moose; slated for the 1 Jul 2001 demo session |
+| Bus Driver Cal | Mar 2001 (news archive, 3/7/2001) | About a bus driver named Cal; recording attempted Jul 2001 and given up on during the session |
+| Almo Is White Trash | Slated for 1 Jul 2001 demo session (news archive, 6/24/2001) | Title as posted |
+| Bombshell | Played live Apr 2002 (news archive, 4/8/2002) | Operation Ivy cover (confirmed by band discography page); crowd on stage for it at the Priority Music battle of the bands; on *Live @ Priority* (2002) |
+
+Early covers (news archive, 12/17/2000, 1/19/2001): Operation Ivy's "Yellin in My Ear" (planned from the first practice) and "Knowledge," and The Clash's "Should I Stay or Should I Go." A further Operation Ivy cover was being worked up in November 2001, title teased but not stated. **Posting-rights caution:** like "5446" (below), these are other writers' songs — live footage or audio of them needs the same clearance consideration before YouTube/social posting.
+
+Early originals that survive on the shelved album (Josh's Music library): Skankin' Scott, Astro Pizza, Almo Is White Trash, Mr. Belvedere, Lazy, Bus Driver Cal. Four of them — Skankin Scott, Almo is White Trash, Astro Pizza, Lazy — also make up the *Demo* (2001) track listing on the band's discography page (Wayback Machine capture of `badlarryrec.tripod.com/music.htm`, 2004-08-24, read 2026-12-21). Bombshell survives in the *Live @ Priority* (2002) recording. Johnny Danger and I Wish I Had a Friend Named Sal have not surfaced in the library inventory. No early-original titles appear on the *Laying Awake* EP or *Don't Walk Away* track listings. Titles on the Handsome B Wonderful side of the *When Ska Meets Rap Vol. 1* split (Francis, Horny on the Run, Erection, Oh Lordy (Dirty Shemale Mix), The Captain & the B) are presumably that act's songs, not Plan 17's (inference) — see [Discography](discography.md).
+
+## Cover songs
+
+- **"5446" is a Toots & the Maytals cover** ("54-46 Was My Number") — confirmed (verified by Josh Kehoe, 2026-12-21; also Josh's filename "5446 (toots)"). The band purchased the rights to print it on the CD, but nothing further. **That purchase does not cover streaming, video, or social-media posting rights** — treat any upload of "5446" (audio or live footage) as needing separate clearance. The band cites Toots as an influence ([Bandmine](https://www.bandmine.com/plan17)).
+- **"Revolution Rock" is a Clash cover** — confirmed by Josh's filename "Revolution Rock (the clash)" (Music library inventory, read 2026-12-21). It closes *Don't Walk Away* and appears in live sets. Same posting-rights caution.
+- **"Hedgecore" is an Operation Ivy cover** — confirmed by Josh's filename "Hedgecore (op ivy)" (live recording). Same caution.
+- **"Should I Stay Or Should I Go"** (Clash) is on the shelved album track listing. Same caution.
+- **"Badfish" and "Date Rape" are Sublime covers; "Sink Florida Sink" is an Against Me! cover** — confirmed (verified by Josh Kehoe, 2026-12-21). All appear in live recordings. Same posting-rights caution.
+- **"Help" is a Beatles cover and "Bombshell" is an Operation Ivy cover** — confirmed by the band's own discography page listings ("Help (Beatles)," "Bombshell (Operation Ivy)") (Wayback Machine capture of `badlarryrec.tripod.com/music.htm`, 2004-08-24, read 2026-12-21). Same caution.
+- **Title-suggested only, still unconfirmed:** "Bob Marley Jam" (in Josh's library EP folder but not on the EP listing). See [Verification](verification.md).
+- **"Dylan," "Chester Copperpot," "18 Wheels of Justice"** — titles suggest possible references/covers; nothing confirms or denies. Still open.
+- Which titles are covers matters for YouTube/social posting rights — the caution applies to every cover above.
+
+## Gaps
+
+Full track durations unknown; no lyrics found online — a lyrics page existed on the band's site (`lyrics.htm`) but was never archived by Wayback, so lyrics are unrecoverable from that source (an earlier lyrics page on plan17.net is mentioned in the band news archive, 2/2/2001). Live setlists are partially documented by the library's live recordings (see [Discography](discography.md)). Josh's hi8 archive and physical CDs remain likely better sources than the web for the rest.
+
+---
+
+# Plan 17 — Shows
+
+See also: [Band](band.md) · [Scene](scene.md) · [Verification](verification.md)
+
+The core show history below comes from the band's own **past-shows page** (`pastshows.html`, Wayback Machine capture 2005-11-26, read 2026-12-21), which lists shows from 23 Dec 2001 through 23 Nov 2005 — roughly 100 shows — supplemented by the band's news archive (plan17.net posts, provided by Josh Kehoe 2026-12-21), 12 show flyers Josh provided the same day (saved in `files/flyers/`, cited by filename), site news pages (Wayback Machine captures of `badlarryrec.tripod.com/newsarchives.htm`, `index2.htm`, and `shows.htm`, read 2026-12-21), and online listings. Anecdotes from the past-shows page are paraphrased. **Source date errors exist and are flagged, not silently corrected** — notably three different shows dated 15 Aug 2003, and Priority battle finals dated before the heats in April 2002.
+
+Conventions: posts announcing future shows are labeled **planned/booked**; posts and the past-shows page reporting past shows are labeled **played** (band-reported); flyers prove a show was **billed**, not that it took place as billed. Phone numbers printed on flyers are not republished here. Fan-database entries ([Concert Archives](https://www.concertarchives.org/bands/plan-17)) are leads; that page merges this band with a current Mexican banda of the same name — its 2026 Mexico dates are not Plan 17 (Boston); see [Ruled out](ruled-out.md).
+
+## 2001–2002
+
+| Date | Venue | City | Bill / notes | Status / source |
+|---|---|---|---|---|
+| 23 Dec 2001 | Art Center | Natick, MA | The band's **first show**, with Up the Ante and Jaya the Cat; 11 songs, Dan sick | Played (past-shows page, capture 2005-11-26; announced in news archive, 11/13/2001, 12/01/2001; confirmed by band history page, capture 2004-05-01) |
+| Dec 2001 | East Bridgewater high school lock-in | East Bridgewater, MA | School lock-in gig, "paid in FREE FOOD" | Planned (news archive, 12/01/2001) |
+| 8 Mar 2002 | Beanzies, Hanover Mall | Hanover, MA | CD release show for *We Rock, We Roll, We're Out of Control* | Planned, then rescheduled within March (news archive, 1/21/2002, 1/31/2002); album later shelved |
+| 3 Apr 2002 | The Miracle | East Abington, MA | | Played (past-shows page, capture 2005-11-26) |
+| 5/7 Apr 2002 | Priority Music — battle of the bands | Hanson, MA | Crowd on stage for "Bombshell"; recorded for the *Live @ Priority* release; placed **2nd of ~15**. Past-shows page dates heats 7 Apr and finals 5 Apr — apparent source-order anomaly, flagged | Played (past-shows page, capture 2005-11-26; news archive, 4/5/2002, 4/8/2002; history page, capture 2004-05-01). See [Discography](discography.md) |
+| 17 Apr 2002 | Chris's backyard | Hanson, MA | "Party" show | Planned (news archive, 4/8/2002) |
+| 26 Apr 2002 | Beanzies, Hanover Mall | Hanover, MA | Cancelled on arrival by mall security — see story below | Cancelled (news archive, 4/29/2002; past-shows page, capture 2005-11-26) |
+| 5 May 2002 | Priority Music, Main St | Hanson, MA | Free makeup show, doors 2 p.m. Flyer: "This show is for everyone who showed up to the mall last friday for no good reason. It is also being recorded." | Billed (flyer `may502.jpg`, provided by Josh Kehoe, 2026-12-21); corroborates the cancellation and a live recording |
+| 30 May 2002 | Jarrod's, 31 Bank Street | Attleboro, MA | Beat Soup headlining, with Plan 17, 12 Cent, Component, and The Stray Bullets; $5, 7 p.m. Past-shows page: 6 songs, no Kim, unpaid — and confirms Stray Bullets on the bill | Billed (flyer `may3002.jpg`); played (past-shows page, capture 2005-11-26). Jaya the Cat had been planned for this date but did not play — Stray Bullets played in their place (verified by Josh Kehoe, 2026-12-21; news archive, 4/8/2002). The news archive's "played for 6 people" in Attleboro (6/6/2002) is likely this show (inference) |
+| 31 May 2002 | Norwell Methodist Church | Norwell, MA | Ska/punk show with Lastride, Jeepers H Crackers, Plan 17, Chasing Tomorrow, and a special headlining guest; $8, 7 p.m. | Billed (flyer `may3102.jpg`, provided by Josh Kehoe, 2026-12-21) |
+| Jun 2002 | Mass Skate | Westfield, MA | | Played (past-shows page, capture 2005-11-26) |
+| 22 Jun 2002 | Josh's house | Hanson, MA (presumed) | House show | Played (past-shows page, capture 2005-11-26) |
+| 5 Jul 2002 | Hanover Congregational Church (across from town hall) | Hanover, MA | 12 Cent / Jeepers H Crackers / Plan 17 / Good Grief / Built to Burn; $8, doors 6:30 | Billed (flyer `july503.jpg`); played (past-shows page, capture 2005-11-26) |
+| 12 Jul 2002 | Knights of Columbus, 875 Washington St | Braintree, MA | Kicked in the Head with 12 Cent, Plan 17, and That's What She Said (Maine); all ages, $8, doors 6:30. **Date supplied by the past-shows page** — the flyer itself is undated | Billed (flyer `kith.jpg`, provided by Josh Kehoe, 2026-12-21); dated/played (past-shows page, capture 2005-11-26) |
+| Summer 2002 | Backyard | Rockland, MA | Backyard show | Played (past-shows page, capture 2005-11-26) |
+| 4 Oct 2002 | Priority Music Hall, Main St | Hanson, MA | Benefit for Joe Richner (Reserve), leaving for the Army; $4, 6 p.m. Joke "Britney Spears — live one night only" flyer; bill Plan 17 / Reserve / D Marotta Experience (Dan Marotta side project, presumably — inference) | Planned (news archive, 9/23/2002); billed (flyer `october402.jpg`); played (past-shows page, capture 2005-11-26) |
+| 11 Oct 2002 | Whitman VFW | Whitman, MA | Kendra's birthday party, with Skankin' Scott's new emo band and Chasing Tomorrow | Planned (news archive, 9/23/2002); played (past-shows page, capture 2005-11-26) |
+| 19 Oct 2002 | The Palladium — battle of the bands | Worcester, MA | Ejected before playing; banned — see story below | Did not play (news archive, 10/15/2002; past-shows page, capture 2005-11-26) |
+| 11 Dec 2002 | BSC (likely Bridgewater State College) | Bridgewater, MA (inferred) | With **Catch 22**; 200+ people per past-shows page | Played (news archive, 12/4/2002, 12/24/2002; past-shows page, capture 2005-11-26) |
+| 27 Dec 2002 → 4 Jan 2003 | The Chopping Block | Boston, MA | 21+ show, moved from 27 Dec to 4 Jan | Planned/moved (news archive, 11/21/2002, 12/24/2002); played 4 Jan 2003 (past-shows page, capture 2005-11-26) |
+
+**Hanover Mall cancellation (26 Apr 2002).** The band arrived at Beanzies in the Hanover Mall to find a "show cancelled" sign and Hanover police present; nobody had called them. Per the post, mall security had not been told about the show by the store and shut it down as the crowd arrived, with security reportedly declaring that "ska is not like reggae, ska is thrash music and we can't have that in the Hanover mall." Over 30 people had shown up 45 minutes early, including band families and teachers; the Beanzies booking contact wanted to reschedule, but the band wasn't counting on it (news archive, 4/29/2002).
+
+**Palladium ejection (Oct 2002).** Booked for a battle of the bands at the Palladium in Worcester on 19 Oct 2002, the band was ejected before playing after a misunderstanding with venue staff escalated: Moose and Dan were called into the office and removed from the bill, appeals by Dan and Jay failed, and a confrontation with a bouncer followed outside. Police detained the band briefly against a wall and their car before letting them leave; they were told not to play the Palladium or return to that part of Worcester, and offered ticket refunds (news archive, 10/15/2002).
+
+## 2003
+
+Roughly 30 shows on the past-shows page, with the Gallery Cafe in East Bridgewater as a regular room. Dated entries and highlights (past-shows page, capture 2005-11-26, unless otherwise noted):
+
+| Date | Venue | City | Bill / notes | Status / source |
+|---|---|---|---|---|
+| 4 Jan 2003 | The Chopping Block | Boston, MA | 21+ show (moved from 27 Dec 2002) | Played (past-shows page; news archive, 12/24/2002) |
+| 8 Jan 2003 | Gallary Cafe [sic], Rt. 18 | East Bridgewater, MA | With special guests Sutter; $5, 7:30 p.m. Flyer carries a photo strip of six members | Billed (flyer `january803.jpg`); played (past-shows page). Likely one of the January Gallery Cafe shows the news archive said "made a lot of money and a lot of new fans" (1/10/2003) — inference |
+| 15 Jan 2003 | Gallary Cafe [sic], Rt. 18 | East Bridgewater, MA | With The Stray Bullets; $5, 7:30 p.m. (Scott Cappellini later joined Stray Bullets — see [Members](members.md)) | Billed (flyer `january1503.jpg`); played (past-shows page) |
+| 17 Jan 2003 | Dee Dee's Lounge, 297 Newport Ave. | Quincy, MA | Blue Bloods / Weekend Bowlers / Larkin Brigade / Plan 17 / Jeepers H / Crackers | Confirmed flyer listing ([Massachusetts Punk Flyers](https://massachusettspunkflyers.neocities.org/southshorebars)) |
+| 8 Feb 2003 | The Living Room | Providence, RI | The Toasters + Big D and the Kids Table ("Good Luck" tour), with Montys Fanclub and Plan 17; all ages, $10, doors 8 p.m. Booked by Stu (former owner of the Pond) | Played (verified by Josh Kehoe, 2026-12-21; flyer `february803.jpg`; past-shows page; news archive, 1/10/2003, 1/21/2003) |
+| 27 Mar 2003 | Gallary Cafe [sic], Rt. 18 | East Bridgewater, MA | Plan 17 + JMC with Calm Surrender; $5, doors 7 p.m. Flyer: "come support us we need money to go on tour!" | Billed (flyer `march703.jpg`); played (past-shows page) |
+| Spring 2003 | Hanover High School | Hanover, MA | School show | Played (past-shows page) |
+| Jun 2003 | Graduation parties | South Shore, MA | Multiple graduation-party shows | Played (past-shows page) |
+| 9 Jul 2003 | Gallery Cafe | East Bridgewater, MA (presumed; flyer gives no town) | "A ska party" with Mass Hysteria and Plan 17; $5, 7 p.m. | Billed (flyer `ebflyer5_copy.jpg`); played (past-shows page) |
+| 1 Aug 2003 | The Living Room | Providence, RI | ***Laying Awake* CD-release show** with The Toasters and M-80 | Played (past-shows page; site news, capture 2004-08-24). See [Discography](discography.md) |
+| 15 Aug 2003 (source date — see note) | Hawks Nest | Hartford, CT | With **ASOB** (Arrogant Sons of Bitches), Big D and the Kids Table, Infamous Jake, and Sixteenth Floor | Played (past-shows page). **Date flagged:** the page dates three different shows 15 Aug 2003, so at least two of those dates are source errors; the bill/venue are as listed |
+| Summer 2003 | Ocean Mist | Matunuck, RI | | Played (past-shows page) |
+| 5 Sep 2003 | BSC (likely Bridgewater State College) | Bridgewater, MA (inferred) | | Played (past-shows page) |
+| 13 Sep 2003 | Pearl Street | Northampton, MA | With The Toasters | Played (past-shows page) |
+| 30 Sep 2003 | Gallery Cafe, Rt. 18 | East Bridgewater, MA | 12 Cent vs. Plan 17, with the Comicbook Heros [sic]; $5, 7 p.m. | Billed (flyer `ebflyer6_copy.jpg`); played (past-shows page) |
+| 2003 | Hawks Nest (second show) | Hartford, CT | Two Hawks Nest shows in 2003 in total | Played (past-shows page) |
+| 2003 | All Asia (×2) | Cambridge, MA | Two shows | Played (past-shows page) |
+| 2003 | Gallery Cafe (further dates) | East Bridgewater, MA | Regular room through 2003 | Played (past-shows page) |
+
+**Touring 2003:** a summer tour was planned for **5–17 Jul 2003** but was **cancelled** (site news attributes the cancellation to Scotty — Wayback Machine capture of `badlarryrec.tripod.com/newsarchives.htm`, 2004-08-24, read 2026-12-21). The 27 Mar 2003 flyer's "we need money to go on tour!" was fundraising for it.
+
+**Regular early venues.** The Gallery Cafe (spelled "Gallary Cafe" on the band's own flyers) on Rt. 18 in East Bridgewater was a regular venue through 2003 — four flyers span 8 Jan to 30 Sep 2003, all $5 weeknight shows, and the past-shows page lists further dates. The 2002 circuit ran through church halls (Norwell Methodist, Hanover Congregational) and Priority Music Hall, Main St, Hanson (flyers provided by Josh Kehoe, 2026-12-21; past-shows page, capture 2005-11-26).
+
+## 2004
+
+Roughly 35 shows on the past-shows page (capture 2005-11-26), ranging across New England. Highlights and dated entries:
+
+- **17 Jan 2004 — Dee Dee's, Wollaston (Quincy), with the Blue Bloods, 21+** (past-shows page; site news, Feb 2004 capture). A January 2004 New Hampshire trip with a van breakdown en route is also reported in site news.
+- **26 Feb 2004 — Hawks Nest, Hartford, CT, with Badfish** (past-shows page).
+- **Mar 2004 — Dropzone, Cumberland, RI, St. Patrick's show** (past-shows page).
+- **3 Apr 2004 — Madison Arts Barn, Madison, CT** (first of four documented Madison dates; see below).
+- **Spring 2004 — Whitman-Hanson High School talent show; Norwell High School "Jamnesty," 1 May 2004** (Josh's birthday, per the past-shows page); **Hamden, CT** (the 10 Apr 2004 Hamden Elk's Lodge bill with Tip the Van, The Flaming Tsunamis, et al. in fan listings is likely this show — [Concert Archives](https://www.concertarchives.org/bands/plan-17)); **Curly's, Amherst, NH (×2)**; **Shrewsbury** (Milan venue; Ben Howe had already played Shrewsbury before formally joining in June 2004 — site news, 11 Jun 2004); **Lowell, MA**; graduation parties.
+- **Jay Wolan's last shows** (May 2004): The Living Room and the Arts Barn, before he left over creative differences (site news, 26 May 2004). See [Members](members.md).
+- **Summer 2004:** **two shows on 23 Jul 2004**; **All Asia, Cambridge (×2)**; **Star Creations, Plymouth (×3)**; **Kingston, MA Knights of Columbus (×2)**; **Club Drifters, Nashua, NH (×3)**; **WAG, Worcester**; a **Holyoke benefit**; **Burlington, VT**; **Boston University**; **17 Jul 2004 Madison Arts Barn**.
+- **Planned/fallen-through, summer 2004:** a **Canada tour with Reserve** planned for late July 2004, and a **Big D and the Kids Table / Streetlight Manifesto show at The Living Room** in July 2004 that fell through (the "Streetlight show letdown" in site news) (Wayback Machine capture of `badlarryrec.tripod.com/newsarchives.htm`, 2004-08-24, read 2026-12-21). Whether the Canada tour happened is undocumented.
+- **12 Sep 2004 — The Living Room, Providence, RI** with The Avenjers, Skarmy Of Darkness, Axis of Evil (fan listing — [Concert Archives](https://www.concertarchives.org/bands/plan-17)).
+- **2 Oct 2004 — Madison Arts Barn, Madison, CT.**
+- **13 Nov 2004 — CT Ska Fest, Marlborough American Legion, Marlborough, CT** with Hub City Stompers, Tip the Van, The Nudist Beach Rejects, Skaliosis, Fortunado, Sickboy, Stealing from Peter, Too Short Notice, Bob and the Sagets, The Delegates, The Nice Ups, The Skatamatics (past-shows page; fan listing agrees, lineup varies slightly between pages — [Concert Archives](https://www.concertarchives.org/bands/plan-17)).
+- **Late 2004 — Clark University "Hungerpalooza," Worcester** (past-shows page).
+- Early-2004 shows in **Norwell and Kingston, MA** were also noted in site news (Feb 2004 capture; `shows.htm`, capture 2004-02-16, lists Feb–Apr 2004 dates).
+
+**Madison Arts Barn, Madison, CT** — four documented dates: **3 Apr 2004, 17 Jul 2004, 2 Oct 2004, 23 Jul 2005** (past-shows page, capture 2005-11-26; town verified by Josh Kehoe, 2026-12-21). Two live sets from the venue survive in Josh's Music library; which dates they are from is unconfirmed (see [Discography](discography.md)).
+
+## 2005
+
+| Date | Venue | City | Bill / notes | Status / source |
+|---|---|---|---|---|
+| 20 Mar 2005 | Not stated | Sagamore, MA | | Played (past-shows page, capture 2005-11-26) |
+| 12 Mar 2005 | Middle East Upstairs — Emergenza first round | Cambridge, MA | Plan 17 / Pi Theta Pi / Matt Chase Group / Push / Audrey Can't Die / Straight to Video / Piracy / Green Acres | Played (past-shows page; [Boston Phoenix](https://bostonphoenix.com/boston/news_features/other_stories/documents/04531987.asp) listing) |
+| 20 Apr 2005 | BSC (likely Bridgewater State College) | Bridgewater, MA (inferred) | | Played (past-shows page) |
+| 1 May 2005 | Paradise Rock Club — Emergenza semi-final | Boston, MA | Plan 17 "took the night" despite "a little bass trouble" | Played (past-shows page; [Emergenza](https://www.emergenza.net/GB/en-gb/news/1674/10354/avalon-on-the-mind.aspx), reported 13 May 2005) |
+| 25 Jun 2005 | Avalon — Emergenza National Final | Boston, MA | 14 National Finalists; Sister Domatilla opened, The Mark and Plan 17 followed; **Plan 17 placed 9th** (official) | Played (past-shows page; [Emergenza](https://www.emergenza.net/GB/en-gb/news/1674/10430/taking-avalon.aspx), reported 1 Jul 2005; 9th place verified by Josh Kehoe, 2026-12-21) |
+| 22–31 Jul 2005 | Summer tour | Kingston, MA → Madison, CT (Arts Barn, 23 Jul) → Philadelphia, PA → Wilmington, DE → Newark, DE → Circleville, NY → Nashua, NH → Harpers Ferry, Boston | East Coast tour leg | Played (past-shows page) |
+| 13 Aug 2005 | Wingdom Fest | Philadelphia, PA | Festival set | Played (past-shows page) |
+| 26 Aug 2005 | Artspace | Gloucester, MA | | Played (past-shows page) |
+| 2 Sep 2005 | Not stated | Not stated | 12 Cent 10-year anniversary show | Played (past-shows page) |
+| 27 Oct 2005 | Dee Dee's | Quincy, MA | | Played (past-shows page) |
+| 13 Nov 2005 | O'Brien's | Allston, MA | | Played (past-shows page) |
+| 23 Nov 2005 | Middle East Downstairs | Cambridge, MA | Sweetfist / Alchemilla / Gavin Castleton / Plan 17 — "ska punk to indie electronica," 8 p.m., 18+, $9. Last show on the past-shows page | Played (past-shows page; listing preserved via secondary scrape — [Wordola](https://www.wordola.com/wusage/castleton/all.html)) |
+
+## 2006–2008 and after
+
+The past-shows page ends in Nov 2005; later shows rest on listings and MySpace:
+
+| Date | Venue | City | Bill | Confidence / source |
+|---|---|---|---|---|
+| Summer 2006 | Second East Coast tour | East Coast | Routing undocumented | Band-supplied ([Bandmine](https://www.bandmine.com/plan17)) |
+| 15 Dec 2006 | The Middle East | Cambridge, MA | Sweetfist / Plan 17 / Roots of Creation | Likely ([Concert Archives](https://www.concertarchives.org/bands/plan-17)) |
+| 18 Feb 2007 | Massasoit Elks Lodge No. 129 ("Hardcore Stadium") | Cambridge, MA | Darkbuster / The Pug Uglies / The Welch Boys / Plan 17 | **Likely:** latest dated show found; inside the active window (~2007/8, verified by Josh Kehoe, 2026-12-21) but resting on this fan-database listing alone |
+| 20 Jan 2008 | Paradise Lounge | Boston, MA | Upcoming show listed on MySpace; band still active into 2008 | Listed as upcoming (Wayback Machine capture of `myspace.com/plan17`, Jan 2008); whether it took place is unconfirmed |
+
+MySpace blog titles survive without bodies: a Nov 2007 update, "Save 18+," and tour diary entries (Day 4 / Day 9) — tour dates/route not recovered (Wayback Machine captures of `myspace.com/plan17`, Jan and Jul 2008, read 2026-12-21). Reunion shows after c. 2007/8 are undocumented — see [Verification](verification.md).
+
+## Recording-documented performances (Josh's Music library)
+
+Live recordings in Josh's Music library (inventory read 2026-12-21 with his permission) document additional performances. **Dates below are file dates (rip/import dates), not necessarily show dates.** Setlists are in [Discography](discography.md) (Archive holdings).
+
+| File date | Recording | Notes |
+|---|---|---|
+| 2005-01-27 | Live at Madison Arts Barn, Madison, CT (9 tracks) | One of the four documented Madison dates (2004–2005) — which is unconfirmed |
+| 2005-03-23 | Live At The Middle East (7 tracks) | Middle East, Cambridge; exact room/date unconfirmed |
+| 2005-08-03 | Live @ Priority (6 tracks) + "rejects" (6 tracks) | The *Live @ Priority* (2002) release set plus rejects; see [Discography](discography.md) |
+| 2005-08-29 | Live at Madison Arts Barn 2, Madison, CT (8 tracks) | Second Madison Arts Barn set |
+| 2006-02-20 | Feb 18 06 (2 tracks) | Venue unknown; folder name suggests a show around 18 Feb 2006 |
+| 2006-08-27/28 | Live @ The Middle East (13 tracks) | Duplicate track numbers suggest possibly two sets or two sources merged; exact date/room unconfirmed |
+
+## Emergenza 2005 run
+
+The best-documented stretch of the band's career, now with exact dates from the past-shows page (capture 2005-11-26):
+
+1. **First round** — Middle East Upstairs, Cambridge, **12 Mar 2005** ([Boston Phoenix](https://bostonphoenix.com/boston/news_features/other_stories/documents/04531987.asp)).
+2. **Semi-final** — Paradise Rock Club, Boston, **1 May 2005**. Emergenza reported 13 May 2005: "Plan 17 took the night with their ska-ish jams and stage antics. They came out on top despite a little bass trouble." ([Emergenza](https://www.emergenza.net/GB/en-gb/news/1674/10354/avalon-on-the-mind.aspx))
+3. **National Final** — Avalon, Boston, **25 Jun 2005**, among 14 National Finalists: "Sister Domatilla opened up the night… The Mark and Plan 17 followed. It was great seeing these guys on the Avalon stage." ([Emergenza](https://www.emergenza.net/GB/en-gb/news/1674/10430/taking-avalon.aspx))
+4. **Placing: 9th** in the National USA finals — **official** (verified by Josh Kehoe, 2026-12-21), matching the band bio's claim ([Bandmine](https://www.bandmine.com/plan17)). Josh has lots of photos from the era that he can provide access to later (pending asset).
+
+## Venues and shared bills claimed (band-supplied)
+
+From the [Bandmine bio](https://www.bandmine.com/plan17), now largely corroborated by the past-shows page, flyers, and news archive:
+
+- **Venues:** local VFW shows early on; later The Middle East (upstairs and downstairs), The Paradise Rock Club, Harpers Ferry, Bills Bar, and The Avalon. Middle East, Paradise, Avalon, and Harpers Ferry (31 Jul 2005 tour stop) are all corroborated above; Bills Bar still rests on the bio alone. No evidence was found that Plan 17 played T.T. the Bear's Place or appeared on WFNX — do not claim either without a source.
+- **Shared stages claimed:** Catch 22, Big D and the Kids Table, The Toasters, Kicked in the Head, ASOB (Arrogant Sons of Bitches), The Stray Bullets, Mass Hysteria, Beat Soup. **All are now dated:** Beat Soup (Jarrod's, Attleboro, 30 May 2002), Kicked in the Head (Knights of Columbus, Braintree, 12 Jul 2002), Catch 22 (BSC, 11 Dec 2002), The Stray Bullets (Jarrod's 30 May 2002 and Gallery Cafe 15 Jan 2003), The Toasters + Big D (The Living Room, Providence, 8 Feb 2003; Toasters again 1 Aug 2003 and Pearl Street, Northampton, 13 Sep 2003), Mass Hysteria (Gallery Cafe, 9 Jul 2003), and ASOB (Hawks Nest, Hartford, CT, with Big D, Infamous Jake, and Sixteenth Floor — past-shows page dates it 15 Aug 2003, one of three shows carrying that date, so the exact date is a probable source error; bill and venue as listed).
+
+## Tours
+
+- **Summer 2003 tour (planned 5–17 Jul 2003) — cancelled** (site news; see 2003 above).
+- **Canada tour with Reserve (planned late Jul 2004)** — outcome undocumented (site news).
+- **Summer 2005 tour (22–31 Jul 2005):** Kingston, MA → Madison, CT → Philadelphia, PA → Wilmington, DE → Newark, DE → Circleville, NY → Nashua, NH → Harpers Ferry, Boston (past-shows page). The bio's "first summer tour" stops — Live World Cafe, Philadelphia, and Kahunnaville, Wilmington, DE ([Bandmine](https://www.bandmine.com/plan17)) — plausibly belong to this leg (inference; venue names not on the past-shows page).
+- **Second East Coast tour:** summer 2006 (band-supplied, [Bandmine](https://www.bandmine.com/plan17)); routing undocumented. A shared-stage claim from Orlando, FL punk band Moral Decline is consistent with Florida touring but undated — see [Scene](scene.md) ([Moral Decline](https://to.punkrockdemo.com/bands/moraldecline/index.php)).
+- The bio's overall claim is East Coast touring "from Maine to Florida" ([Bandmine](https://www.bandmine.com/plan17)).
+
+---
+
+# Plan 17 — Scene
+
+See also: [Band](band.md) · [Shows](shows.md) · [Members](members.md)
+
+## Boston / New England ska context
+
+[BostonSka.com](http://bostonska.com/links/bands.html) listed Plan 17 under "The Boston Bands" as a "new band from the south shore," placing them in a directory alongside Allstonians, Beat Soup, Big D & the Kids Table, Bim Skala Bim, Black Market Medallions, Boston Jolly Pirates, Dion Knibb & The Agitators, Double Deckers, Dow Jones & The Industrials, 5 Bucks!, Jaya The Cat, Kicked In The Head, Lovewhip, Mass. Hysteria, Mighty Mighty Bosstones, Pressure Cooker, Roots Nation, Skavoovie & the Epitones, Steady Earnest, and Westbound Train, with a separate New England section including Skarmy of Darkness. (The legacy page now also carries unrelated spam links; cite only the band-list content.)
+
+That directory placement is scene context, **not** evidence Plan 17 shared bills with every band listed. Documented shared bills are in [Shows](shows.md).
+
+The band's own account of its trajectory — South Shore basement/VFW shows to Boston clubs (Middle East, Paradise, Avalon) and East Coast touring — is band-supplied ([Bandmine](https://www.bandmine.com/plan17)). A 2008 fan post recalled seeing them once and wished they played more all-ages shows ([Ultimate Guitar forum](https://www.ultimate-guitar.com/forum/showthread.php?t=830619)).
+
+## Shared-stage network
+
+**Claimed by the band** (undated, no venues): Catch 22, Big D and the Kids Table, The Toasters, Kicked in the Head, ASOB (Arrogant Sons of Bitches), The Stray Bullets, Mass Hysteria, Beat Soup ([Bandmine](https://www.bandmine.com/plan17)). All are now dated via flyers, the news archive, and the band's past-shows page (Wayback Machine capture 2005-11-26, read 2026-12-21) — including ASOB at the Hawks Nest, Hartford, CT (past-shows date 15 Aug 2003 is a probable source error; see [Shows](shows.md)).
+
+**Attested by peer bands' own profiles** (each is that band's claim, undated):
+
+| Peer band | Claim | Source |
+|---|---|---|
+| Life of the Party (MA ska/punk) | Lists Plan 17 among bands it played with (alongside Axis of Evil!, Patent Pending, Sweetfist, Boston Jolly Pirates, et al.) | [Bandmine](https://www.bandmine.com/lifeoftheparty) |
+| Pointless Security (Boston ska-rock, formed 2005) | Lists Plan 17 among bands it shared the stage with | [Bandmine](https://www.bandmine.com/pointlesssecurity) |
+| Lemon Lime Tennis Shoes (Warwick, RI punk/ska) | Lists Plan 17 among shared-stage acts | [Bandmine](https://www.bandmine.com/lemonlimetennisshoes) |
+| Seal Man Investigation (Bangor, ME punk/ska) | Connections list includes "PLAN 17" | [Bandmine](https://www.bandmine.com/sealmaninvestigation) |
+| Moral Decline (Orlando, FL punk) | Lists Plan 17 among bands it shared the stage with — plausibly a tour stop, given the claimed Maine-to-Florida touring | [punkrockdemo.com](https://to.punkrockdemo.com/bands/moraldecline/index.php) |
+
+**Dated bill-mates** (from [Shows](shows.md)): Tip the Van, The Flaming Tsunamis, Axis of Evil, Hub City Stompers, Skarmy Of Darkness, Sweetfist, Roots of Creation, Darkbuster, and the Emergenza 2005 field, among others ([Concert Archives](https://www.concertarchives.org/bands/plan-17); [Emergenza](https://www.emergenza.net/GB/en-gb/news/1674/10430/taking-avalon.aspx)).
+
+**Personnel bridges:** former saxophonist Kim McCabe co-founded Great Skaught! at Connecticut College in winter 2006 after a Big D and the Kids Table poster started the conversation ([Bandmine — Great Skaught!](https://www.bandmine.com/greatskaught)). Drummer Scott Cappellini played in **The Black Cheers and Stray Bullets** after Plan 17 (verified by Josh Kehoe, 2026-12-21) — settling the 2013 Boston Groupie News item that tied an unnamed Black Cheers member to a Plan 17 past ([Boston Groupie News](https://www.bostongroupienews.com/News100713.html)). See [Members](members.md).
+
+## Early scene, 2001–2003 (band news archive)
+
+People, bands, and places named in the band's plan17.net news posts (provided by Josh Kehoe 2026-12-21):
+
+- **Priority Music, Hanson** — the band's home base: practice rooms (room 304, Tuesdays), shows, battle of the bands, demo sales. A figure named Luke appears around Priority/studio business in the posts; his role is not stated.
+- **Jaya the Cat** — close scene peers: on the bill for Plan 17's announced first show (Natick, Dec 2001) and a planned Jarrod's Place show (30 May 2002, Attleboro) — though Jaya did not play that one; The Stray Bullets played in their place (verified by Josh Kehoe, 2026-12-21). Geoff of Jaya the Cat sang guest vocals on "Another Day" and "System" on the *Laying Awake* EP, recorded at Moon Tower Studios, Cambridge, 10–11 May 2003 (site news, 15 May 2003 — Wayback Machine capture of `badlarryrec.tripod.com/newsarchives.htm`, 2004-08-24, read 2026-12-21; guest appearance verified by Josh Kehoe, 2026-12-21).
+- **Stu, former owner of the Pond** — booked Plan 17 in Providence with The Toasters and Big D and the Kids Table after telling them at a Jaya show that he'd booked the Toasters; the show happened in February 2003 at The Living Room, Providence (verified by Josh Kehoe, 2026-12-21).
+- **FHA** — peer band; a planned 7" split with Plan 17 (2001) never happened (verified by Josh Kehoe, 2026-12-21); FHA's guitarist later played in the Lowlifes with Skankin' Scott (Scott Cappellini) and Brian Weckbacher.
+- **Reserve** — Joe Richner and Jake Doyle's band; Plan 17 played Joe's Army send-off benefit at Priority Music (4 Oct 2002).
+- **Handsome B Wonderful** — local rap act; the split *When Ska Meets Rap Vol. 1* (2002) paired five shelved-album tracks (Mr Belvedere, Mailman, Help, Bus Driver Cal, Fridaze) with their material (band discography page, Wayback Machine capture 2004-08-24, read 2026-12-21). See [Discography](discography.md).
+- **Chasing Tomorrow** and **12 Cent** — bill-mates at the Whitman VFW party (Oct 2002) and planned Jarrod's Place show (May 2002) respectively. Flyers Josh provided (2026-12-21) show both as recurring bill-mates: **12 Cent** shared bills at Jarrod's, Attleboro (30 May 2002), Hanover Congregational Church (5 Jul 2002), the Gallery Cafe, East Bridgewater (30 Sep 2003), and the undated Kicked in the Head show in Braintree; **Jeepers H Crackers** shared bills at Norwell Methodist Church (31 May 2002) and Hanover Congregational Church (5 Jul 2002), and appears again on the 17 Jan 2003 Dee Dee's Lounge, Quincy bill (see [Shows](shows.md)). Chasing Tomorrow was also on the 31 May 2002 Norwell bill. Other flyer bill-mates: Beat Soup, Component, Lastride, Good Grief, Built to Burn, Sutter, The Stray Bullets, Montys Fanclub, JMC, Calm Surrender, Mass Hysteria, the Comicbook Heros, That's What She Said (Maine), and the D Marotta Experience (presumably Dan Marotta's side project — inference).
+- **Studios:** Moon Tower Studios, Cambridge (EP sessions 10–11 May 2003); Fork in Hand studio (demo time hoped for, Sep 2002); AI studio, Boston ("Kims Song"/"Just the Way," Jul 2004); the July 2001 demo engineer, Joe, had recorded the Darkbuster CD.
+- **Manager Rick / Bad Larry Records:** manager Rick (Nov 2002–Feb 2003) exited after a falling-out recounted in site news; about $1,000 went into a home 24-track studio (Mar 2003) and "Bad Larry Records is born" was announced 6 Mar 2003 (Wayback Machine capture of `badlarryrec.tripod.com/newsarchives.htm`, 2004-08-24, read 2026-12-21). The label was made up (verified by Josh Kehoe, 2026-12-21).
+- **Venues/places:** the Chopping Block (Boston), Gallery Cafe, Beanzies at the Hanover Mall, Whitman VFW, Jarrod's Place, BSC (likely Bridgewater State College — Catch 22 show and campus radio), the Palladium (Worcester, ejected Oct 2002). Flyers Josh provided (2026-12-21) pin several of these down: the **Gallery Cafe** ("Gallary Cafe" on the band's flyers), Rt. 18, East Bridgewater, was a regular venue through 2003 (four $5 weeknight flyers, Jan–Sep 2003); **Jarrod's** was at 31 Bank Street, Attleboro; **Priority Music Hall**, Main St, Hanson, hosted the 5 May 2002 makeup/live-recording show and the 4 Oct 2002 benefit; and the 2002 circuit ran through church halls — **Norwell Methodist Church** and **Hanover Congregational Church** — plus the Knights of Columbus hall in Braintree (undated Kicked in the Head flyer). See [Shows](shows.md).
+- **Easton Punk Records** — planned compilation "This is Massachusetts not MTV" (2001, mentioned in news archive and site news, Mar 2001); whether it happened is still open (Josh doesn't remember, 2026-12-21). **Bad Larry Records** — mentioned May 2002, "born" 6 Mar 2003 per site news; a made-up label, not a real one (verified by Josh Kehoe, 2026-12-21).
+- **Radio:** college-radio promotion planned on 89.9 and the BSC station in January 2003 for the Toasters/Big D show.
+
+## Press footprint
+
+Thin: listings (Boston Phoenix, Harvard Crimson via mirror), Emergenza's own reports, and BostonSka's one-line description. Two reviews are quoted on the band's own discography page (Wayback Machine capture of `badlarryrec.tripod.com/music.htm`, 2004-08-24, read 2026-12-21; paraphrased — originals not independently located): **CTSka** praised the horn section and songwriting, with comparisons to Big D and the Kids Table, Catch 22, Less Than Jake, and Reel Big Fish; the **Hartford Informer** covered the band's "second album" as a DIY release with no label/distribution beyond indie retailers, shows, and word of mouth. Which release each covered is not stated. No newspaper feature was found; searches of WFNX, Boston Globe/Herald, Weekly Dig, WZBC/WMFO/WMBR surfaced no Plan 17 mention. That is a search result, not proof none exists. One lead: the band's news archive links an "interview with moose" in November 2001 (band news archive, 11/1/2001) — the interview itself has not been recovered. Sources: [Boston Phoenix](https://bostonphoenix.com/boston/news_features/other_stories/documents/04531987.asp); [Emergenza](https://www.emergenza.net/GB/en-gb/news/1674/10354/avalon-on-the-mind.aspx); [BostonSka.com](http://bostonska.com/links/bands.html).
+
+## The band's links page (Wayback Machine)
+
+The band's site links page (Wayback Machine capture of `badlarryrec.tripod.com/links.htm`, 2004-02-16, read 2026-12-21) listed, among band/label links, labels **Fork In Hand**, **Epitaph**, and **Hellcat**, and scene sites **Boston Punk**, **Boston Ska**, **Just Another Scene**, **Punk Bands**, and **Tony & Pals** — a snapshot of the scene the band saw itself in c. 2004. A links-page entry is aspiration/context, not evidence of a relationship with those labels.
+
+---
+
+# Plan 17 — Online Presence
+
+See also: [Discography](discography.md) · [Ruled out](ruled-out.md) · [Verification](verification.md)
+
+Status as researched 2026-12-21. "Contaminated" means the page mixes this band with a same-name act — import nothing from it without checking.
+
+## Known URLs and profiles
+
+| URL / profile | Status | What it is / good for |
+|---|---|---|
+| https://www.bandmine.com/plan17 | **Alive** | Richest surviving profile: full band bio (frozen c. 2006), booking contact Josh Kehoe, photo. Primary source for most band-supplied claims. Photo: https://www.bandmine.com/photos/23/51/88/b/p_tka.jpg |
+| http://bostonska.com/links/bands.html | **Alive** (legacy page; some spam-link pollution elsewhere on it) | Scene directory listing: South Shore origin, early sound description, link to plan17.net |
+| `www.plan17.net` (band's domain) | **Was only a redirector** — 10 redirect captures Jun 2003–Apr 2005 (Wayback Machine, read 2026-12-21); direct fetch returned HTTP 403 on 2026-12-21, current ownership/content unknown, do not assume it is still the band's | Historical official domain, linked from BostonSka; booking email `booking@plan17.net` matches. It pointed to the real site below |
+| `plan17.tripod.com` (earlier band site URL) | **Historical** — printed on the band's 2002 flyers and the Feb 2003 Toasters/Big D flyer (flyers provided by Josh Kehoe, 2026-12-21) | The band's site URL before `badlarryrec.tripod.com`; by Jul–Sep 2003 the flyers instead print `www.plan17.net`, matching the redirector era below. No captures of this hostname have been checked yet |
+| `badlarryrec.tripod.com` (band's actual website) | **Archived** — reached via a Brinkster splash page in 2003; all key captures read 2026-12-21 (see capture inventory below) | The history page Josh remembered is `bios.htm` (captures 2004-05-01, 2004-08-24). Also `music.htm` (discography, 2004-08-24), `newsarchives.htm` (site news 2001–2004, 2004-08-24), `pastshows.html` (full show history 12/23/01–11/23/05, 2005-11-26), `shows.htm` (2004-02-16), `links.htm` (scene links, 2004-02-16), `index2.htm` (news, Feb/Aug 2004), `pics.htm` (photo captions incl. Moontower recording 10–11 May 2003), merch page (May 2004), contact page (Josh booking — phone/street address not republished). `lyrics.htm` was **never archived** — no lyrics recoverable. Scott (Cappellini) was webmaster; `plan17.net` from Feb 2003; site ad-free Jan 2004 at $4.95/month. Some images archived (promopic, biospic, bsc, ccoffee) |
+| `purevolume.com/Plan17` | **Historical** — listed on the band's own discography page (Wayback Machine capture 2004-08-24, read 2026-12-21); no live page found in search | Era profile; recovery would depend on web archives |
+| `myspace.com/plan17` | **Archived** — captures Jan 2008, Jul 2008, Apr 2016 (Wayback Machine, read 2026-12-21) | 2008: "BOSTON/SOUTH SHORE, Massachusetts — Rock / Reggae / Punk," last logins 16 Jan 2008 and 23 Jun 2008, ~16.5k→20.3k views, 577 friends, upcoming show 20 Jan 2008 Paradise Lounge Boston; blog titles survive (Nov 2007 update, "Save 18+," tour diary Day 4/Day 9) but bodies not recovered. Band still active into 2008. 2016 capture lists *Don't Walk Away* tracks with durations. Also cited Apr 2008 in a fan thread |
+| https://www.allmusic.com/artist/plan-17-mn0002081932 | **Alive** (stub) | Album year/label rendering and 12 song titles; no bio, credits, or rating. See [Songs](songs.md) |
+| https://open.spotify.com/artist/5g5PoO6ijz0typ7eHC8Mwg | **Alive** (32 monthly listeners at research date; will drift) | This band's page — **Josh's, and he controls it** (verified by Josh Kehoe, 2026-12-21). Only *Don't Walk Away* is on Spotify/Apple etc., loaded by CD Baby (who also printed the CD); *Laying Awake* is not on streaming (verified by Josh Kehoe, 2026-12-21) |
+| https://Onlineradiobox.com/album/200893079-don't-walk-away | **Alive** (partial scrape) | 5 track durations; iTunes-CDN cover art suggests legacy iTunes delivery. A related track page showing radio play in Mexico is almost certainly automated catalog spillover, not touring evidence |
+| https://www.merchbar.com/uncategorized/plan-17/plan-17-don-t-walk-away-cd | **Alive, out of stock** | Confirms physical CD; product image likely cover art |
+| https://www.concertarchives.org/bands/plan-17 | **Alive but contaminated** | Fan database merging this band with Mexican Banda Plan 17 (2026 Mexico dates are not this band). 2004–2007 New England entries usable as leads — see [Shows](shows.md) |
+| https://www.recordnerd.com/lists/neverdie2084/ | **Alive** | User collection list with the "Lying Awake" EP spelling — now known to be wrong; the EP is *Laying Awake* (verified by Josh Kehoe, 2026-12-21) |
+| https://www.artofthemix.org/mix/91214/ | **Alive** | Fan mixtape listing "No Cause for Concern" — the song is confirmed as *Laying Awake* track 3 from Josh's Music library; see [Songs](songs.md) |
+| https://www.emergenza.net/GB/en-gb/news/1674/10354/avalon-on-the-mind.aspx and https://www.emergenza.net/GB/en-gb/news/1674/10430/taking-avalon.aspx | **Alive** | Organizer reports of the 2005 semi-final win and Avalon national final |
+| https://bostonphoenix.com/boston/news_features/other_stories/documents/04531987.asp | **Alive** | Contemporary club listing for the Emergenza first round |
+| https://massachusettspunkflyers.neocities.org/southshorebars | **Alive** | Flyer archive; Jan 2003 Quincy show listing |
+| https://www.ultimate-guitar.com/forum/showthread.php?t=830619 | **Alive** | 2008 fan thread linking the MySpace; audience-memory evidence only |
+| https://www.bandmine.com/greatskaught | **Alive** | Peer profile naming Kim McCabe as former Plan 17 saxophonist (confirmed by Josh Kehoe, 2026-12-21) |
+| Peer Bandmine profiles: [Life of the Party](https://www.bandmine.com/lifeoftheparty), [Pointless Security](https://www.bandmine.com/pointlesssecurity), [Lemon Lime Tennis Shoes](https://www.bandmine.com/lemonlimetennisshoes), [Seal Man Investigation](https://www.bandmine.com/sealmaninvestigation) | **Alive** | Shared-stage claims — see [Scene](scene.md) |
+| https://www.jambase.com/band/plan-17 | **Possible — needs verification** | Artist page with no bio/dates in snippet; could be this band, the Mexican banda, or another act. Do not use until checked |
+
+## No trace found
+
+Searches found **no** matching presence on: YouTube (no live clips, audio uploads, or Topic channel — Josh's hi8 footage would be genuinely new material; note the band's site once linked live clips from The Living Room, "No Cause For Concern"/"Mopo Mafia," already dead when captured), Discogs, MusicBrainz, Bandcamp, Rate Your Music, Last.fm (only the Mexican banda), setlist.fm, archive.org (beyond the Wayback captures above), Genius, mp3.com, IUMA, GarageBand.com, ReverbNation, SoundClick, Sonicbids, GeoCities/Angelfire (the band's site was on Tripod — see above), or any existing Instagram/Facebook/Threads page for the Boston band. (CD Baby distributed *Don't Walk Away* to streaming and printed the CD — verified by Josh Kehoe, 2026-12-21 — but no public CD Baby store page surfaced in search.) Absence in search is not proof of absence, especially for dead era platforms. Wayback recovery of the Tripod site and MySpace is complete as of 2026-12-21 (bios, music, news archives, past shows, shows, links, index, pics, merch, contact); `lyrics.htm` was never archived, and MySpace blog bodies were not recovered.
+
+Apple Music: *Don't Walk Away* is on Apple Music etc. via CD Baby (verified by Josh Kehoe, 2026-12-21); *Laying Awake* is not on streaming.
+
+---
+
+# Plan 17 — Sources
+
+See also: [Online presence](online-presence.md) · [Ruled out](ruled-out.md)
+
+Full source list for this wiki, researched 2026-12-21, plus the band news archive provided by Josh Kehoe the same day, Wayback Machine captures of the band's Tripod site and MySpace page read the same day (including the full past-shows/news-archives/links transcription), and 12 show flyers Josh provided the same day. "Supports" summarizes what each source is used for here; confidence handling is on the linked pages.
+
+| Source | URL | Supports |
+|---|---|---|
+| Band news archive — plan17.net news posts, Dec 2000–Jan 2003 (43 posts, month/day dates, years inferred) | Provided by Josh Kehoe 2026-12-21 from his computer; raw copy preserved privately (contains era contact details — not republished) | Founding and first practice; Priority Music Hanson practice base; early member eras (Jay/Matt, Adam, Kim, Matty, Skankin' Scott); early songs and covers; demos, shelved album *We Rock, We Roll, We're Out of Control*, live CD, planned split/comp/demo; 2001–2003 shows incl. Hanover Mall cancellation and Palladium ejection; manager Rick; scene people/venues. Announced plans labeled planned, not proof |---|
+| Wayback Machine — `badlarryrec.tripod.com/bios.htm` (captures 2004-05-01, 2004-08-24) | https://web.archive.org/web/20040501/http://badlarryrec.tripod.com/bios.htm | Band history page: member towns (Whitman/Hanson/Monponsett/Norwell/Hanover), Dec 2000 formation and day-one instrument swap, basements/garages then $50/week Priority Studios, early songs, Jay+Matt Oct 2001, first show 23 Dec 2001 Art Center Natick, Matt leaves for acting/Kim joins tenor sax, shelved album + live album recording, Priority battle 2nd of ~15, Gully winter 2003, Matt trumpet summer 2003, shared stages by 2004, May 2004 lineup, Jay Wolan quits/Ben Howe joins Aug 2004 |
+| Wayback Machine — `badlarryrec.tripod.com/music.htm` (capture 2004-08-24) | https://web.archive.org/web/20040824/http://badlarryrec.tripod.com/music.htm | Band discography page: *Demo* (2001, 4 tracks), *We Rock, We Roll, We're Out of Control* (2001, unreleased, 12 tracks matching Josh's library), *When Ska Meets Rap Vol. 1* split with Handsome B Wonderful (2002, full tracklist; "Help (Beatles)"), *Live @ Priority* (2002, 6 tracks; "Bombshell (Operation Ivy)"), *Laying Awake* EP (8 tracks); PureVolume page `purevolume.com/Plan17`; CTSka and Hartford Informer review quotes (paraphrased in wiki); dead Living Room live-video links |
+| Wayback Machine — `badlarryrec.tripod.com/newsarchives.htm` (capture 2004-08-24) | https://web.archive.org/web/20040824/http://badlarryrec.tripod.com/newsarchives.htm | Site news 2001–2004: EP recorded Moon Tower Studios Cambridge 10–11 May 2003, Geoff of Jaya vocals on "Another Day"/"System" (15 May 2003), EP released late July 2003 ($6, retail outlets), CD-release show 1 Aug 2003; manager Rick Nov 2002–Feb 2003, home studio ~$1,000, "Bad Larry Records is born" 6 Mar 2003; Mike Grant trumpeter Feb 2003; summer 2003 tour cancelled (planned 5–17 Jul); Canada tour with Reserve planned late Jul 2004; Big D/Streetlight Living Room show fell through Jul 2004; Feb 2004 studio 3 tracks finished 4 a.m.; Jul 2004 "Kims Song"/"Just the Way" at AI studio Boston; Jay Wolan leaves May 2004, Ben Howe joins Jun 2004; Scott webmaster, plan17.net from Feb 2003, site $4.95/month ad-free Jan 2004; Easton Punk comp mentioned Mar 2001 |
+| Wayback Machine — `badlarryrec.tripod.com/pastshows.html` (capture 2005-11-26) | https://web.archive.org/web/20051126/http://badlarryrec.tripod.com/pastshows.html | Full show history 12/23/01–11/23/05 (~100 shows): first show details (11 songs, Dan sick), Priority battle heats/finals Apr 2002 (source-order anomaly flagged), Attleboro 30 May 2002 (Stray Bullets, 6 songs, no Kim, unpaid), KITH Braintree 12 Jul 2002, Catch 22 BSC 11 Dec 2002 (200+), 2003 Gallery Cafe/Hawks Nest/ASOB bill (15 Aug 2003 date flagged as probable source error — three shows share it), Madison Arts Barn dates (3 Apr/17 Jul/2 Oct 2004, 23 Jul 2005), CT Ska Fest 13 Nov 2004, Emergenza exact dates (12 Mar/1 May/25 Jun 2005), summer 2005 tour 22–31 Jul, final listed show 23 Nov 2005 Middle East Downstairs. Anecdotes paraphrased in wiki |
+| Wayback Machine — `badlarryrec.tripod.com` other pages (captures 2003–2005) | https://web.archive.org/web/2004/http://badlarryrec.tripod.com/ | `index2.htm` news Feb 2004 (3 new tracks recording, Norwell/Kingston shows, Jan 2004 NH van breakdown, 17 Jan 2004 Blue Bloods 21+ show, street team) and Aug 2004 (Ben's debut, CD release plans); `shows.htm` Feb–Apr 2004 dates (capture 2004-02-16); `links.htm` scene links — Fork In Hand/Epitaph/Hellcat, Boston Punk/Boston Ska/Just Another Scene/Punk Bands/Tony & Pals (capture 2004-02-16); `pics.htm` captions (Moontower recording 10–11 May 2003, live shots); merch page May 2004 (EP pre-order $8 — later repress/restock, shirts $10, stickers/pins $1); contact page (Josh booking; phone/street address not republished); archived images (promopic, biospic, bsc, ccoffee). `lyrics.htm` never archived |
+| Wayback Machine — `plan17.net` (10 redirect captures, Jun 2003–Apr 2005) | https://web.archive.org/web/2003/http://www.plan17.net/ | Domain was only a redirector to the Tripod site (via Brinkster splash page in 2003) |
+| Wayback Machine — `myspace.com/plan17` (captures Jan 2008, Jul 2008, Apr 2016) | https://web.archive.org/web/2008/http://myspace.com/plan17 | 2008: "BOSTON/SOUTH SHORE, Massachusetts — Rock / Reggae / Punk," last logins 16 Jan/23 Jun 2008, ~16.5k→20.3k views, 577 friends, upcoming 20 Jan 2008 Paradise Lounge Boston show, blog titles only (Nov 2007 update, Save 18+, tour diary Day 4/Day 9); band active into 2008. 2016: *Don't Walk Away* track durations |
+| Show flyers (12) — May 2002–Sep 2003, one undated | Provided by Josh Kehoe 2026-12-21; saved in `files/flyers/` (`may502.jpg`, `may3002.jpg`, `may3102.jpg`, `july503.jpg`, `october402.jpg`, `january803.jpg`, `january1503.jpg`, `february803.jpg`, `march703.jpg`, `ebflyer5_copy.jpg`, `ebflyer6_copy.jpg`, `kith.jpg`); phone numbers on flyers not republished | Billed dates/venues/bills/prices: Priority Music Hanson makeup + live recording 5 May 2002 and benefit 4 Oct 2002; Beat Soup at Jarrod's Attleboro 30 May 2002; Norwell Methodist Church 31 May 2002; Hanover Congregational Church 5 Jul 2002; Gallery Cafe East Bridgewater regular venue 2003 (Jan–Sep); Toasters + Big D at The Living Room Providence 8 Feb 2003; Kicked in the Head Braintree (undated); `plan17.tripod.com` → `www.plan17.net` URL transition |
+| Bandmine — Plan 17 profile | https://www.bandmine.com/plan17 | Anchor identity (Massachusetts, Josh Kehoe booking, `booking@plan17.net`); band-supplied bio: 2000 start, horn section, influences, venues, shared stages, tours, EP, Emergenza 9th (now verified official by Josh Kehoe, 2026-12-21), 2006 album/tour; profile photo |
+| BostonSka.com — Boston Bands links | http://bostonska.com/links/bands.html | South Shore origin; early sound description; `www.plan17.net` as band site; scene directory context |
+| Bandmine — Great Skaught! | https://www.bandmine.com/greatskaught | Kim McCabe, former saxophonist, at Connecticut College by winter 2006 |
+| AllMusic — Plan 17 artist page | https://www.allmusic.com/artist/plan-17-mn0002081932 | *Don't Walk Away* (2006), "Evil Plan" label rendering, 12 song titles incl. "." |
+| OnlineRadioBox — *Don't Walk Away* | https://Onlineradiobox.com/album/200893079-don-t-walk-away | 5 track durations; iTunes-CDN cover art (legacy iTunes delivery) |
+| Merchbar — *Don't Walk Away* CD | https://www.merchbar.com/uncategorized/plan-17/plan-17-don-t-walk-away-cd | Physical CD existence; likely cover art image |
+| Record Nerd — user list neverdie2084 | https://www.recordnerd.com/lists/neverdie2084/ | "Lying Awake" EP spelling; *Skandel* adjacency (not proof of appearance) |
+| Art of the Mix — "Skank for Life" | https://www.artofthemix.org/mix/91214/ | "No Cause for Concern" song title in New England ska context |
+| Spotify — Plan 17 artist page | https://open.spotify.com/artist/5g5PoO6ijz0typ7eHC8Mwg | Likely streaming presence; ska related-artist cluster |
+| Spotify — Liquid Cheese track pages | https://open.spotify.com/track/6d2ZQB4VyQu6BgZAZ9VXb2 · https://open.spotify.com/track/3Qhy7x1f6HZGSfUJ8Bf6yw | Related-artist corroboration for the Spotify identity |
+| Concert Archives — Plan 17 | https://www.concertarchives.org/bands/plan-17 | Dated 2004–2007 New England shows (fan-maintained; page contaminated with Mexican banda dates) |
+| Massachusetts Punk Flyers — South Shore bars | https://massachusettspunkflyers.neocities.org/southshorebars | 17 Jan 2003 Dee Dee's Lounge, Quincy bill |
+| Boston Phoenix — club listings | https://bostonphoenix.com/boston/news_features/other_stories/documents/04531987.asp | Emergenza first-round listing, Middle East Upstairs, Sat 12 Mar (2005 inferred) |
+| Emergenza — "Avalon on the Mind" (13 May 2005) | https://www.emergenza.net/GB/en-gb/news/1674/10354/avalon-on-the-mind.aspx | Semi-final win; "ska-ish jams and stage antics"; bass trouble |
+| Emergenza — "Taking Avalon" (1 Jul 2005) | https://www.emergenza.net/GB/en-gb/news/1674/10430/taking-avalon.aspx | National Final at Avalon, 14 finalists, running order |
+| Wordola — Castleton listing mirror | https://www.wordola.com/wusage/castleton/all.html | 23 Nov 2005 Middle East Downstairs bill (secondary preservation of a Harvard Crimson listing) |
+| Ultimate Guitar forum thread | https://www.ultimate-guitar.com/forum/showthread.php?t=830619 | `myspace.com/plan17` cited Apr 2008; fan recollection |
+| Boston Groupie News (7 Oct 2013) | https://www.bostongroupienews.com/News100713.html | Unnamed Black Cheers member's Plan 17 past (personnel lead only) |
+| Bandsintown — Instigators (US) | https://www.bandsintown.com/a/145391-instigators | Possible same-Josh-Kehoe bassist lead, Plymouth MA |
+| Bandmine — Life of the Party | https://www.bandmine.com/lifeoftheparty | Shared-bill claim |
+| Bandmine — Pointless Security | https://www.bandmine.com/pointlesssecurity | Shared-stage claim |
+| Bandmine — Lemon Lime Tennis Shoes | https://www.bandmine.com/lemonlimetennisshoes | Shared-stage claim |
+| Bandmine — Seal Man Investigation | https://www.bandmine.com/sealmaninvestigation | Connections-list mention |
+| Moral Decline band page | https://to.punkrockdemo.com/bands/moraldecline/index.php | Shared-stage claim (Orlando, FL) |
+| JamBase — Plan 17 | https://www.jambase.com/band/plan-17 | Possible match only; identity unchecked |
+
+Sources for ruled-out same-name acts are listed on [Ruled out](ruled-out.md). Negative searches (platforms/press with no trace) are summarized on [Online presence](online-presence.md) and [Scene](scene.md).
+
+---
+
+# Plan 17 — Verification Questions for Josh
+
+Consolidated, deduplicated from all four research passes (2026-12-21), updated the same day with Josh's first and second rounds of answers, with the band's own news archive (plan17.net posts, Dec 2000–Jan 2003, provided by Josh 2026-12-21), with Josh's Music library inventory (read 2026-12-21 with his permission), with 12 show flyers Josh provided the same day, and with the full Wayback transcription of the band's archived website (past-shows page, news archives, links, shows, index, and music pages, read 2026-12-21) — see "Answered" at the bottom. Each question notes why it matters for the video/social project. Nothing here should be published as fact until answered. See also: [Members](members.md) · [Discography](discography.md) · [Shows](shows.md) · [Online presence](online-presence.md)
+
+## Identity / roster
+
+1. **Member eras and tenures** — largely documented now: news archive (Jay/Matt trombone by Oct 2001, Adam trumpet Nov–Dec 2001, Kim joined Jan 2002, Matty out Apr 2002), band history page (Gully joined winter 2003, Matt trumpet summer 2003, May 2004 lineup with Dan still on drums), and site news (Mike Grant introduced as trumpeter Feb 2003; Jay Wolan left May 2004, Ben Howe joined June 2004 — Wayback Machine captures read 2026-12-21). Still undocumented: Stach Moore's tenure; Ben Howe's tenure after 2004 (Q42); whether Mike Grant is Matthew "Thew" Champney (Q45/Q48); when Dan Marotta handed drums to Scott Cappellini; Kim McCabe's departure date; full list of rotating horn players. *Why:* credits/captions for every video and post; matching faces in hi8 footage to names and years.
+2. **Is "Kim's Song" about/for Kim McCabe?** ([AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932)) *Why:* song story for social content.
+3. ~~**Which member of The Black Cheers was in Plan 17**~~ — **Answered 2026-12-21 (round 2): Scott Cappellini**, who played in The Black Cheers and Stray Bullets after Plan 17. See [Members](members.md).
+4. **Is the Instigators (US) bassist Josh Kehoe (Plymouth, MA) you?** ([Bandsintown](https://www.bandsintown.com/a/145391-instigators)) *Why:* if so, a later project belongs in the wiki.
+5. **Hometown: Hanson, MA** (verified by Josh Kehoe, 2026-12-21). Still open: where was the "basement," and when/why did the band become "Boston based"? The news archive evidences the South Shore base — practice at Priority Music in Hanson, shows/home turf in East Bridgewater, Whitman, and Hanover, Kim from Hanover, school references (East Bridgewater high school lock-in, graduations June 2002). ([BostonSka.com](http://bostonska.com/links/bands.html); [Bandmine](https://www.bandmine.com/plan17)) *Why:* origin story; tagging locations in video descriptions.
+6. ~~**Name origin:** why "Plan 17"?~~ — **Answered 2026-12-21 (round 2):** a World War battle plan heard about in Mr. Meggs' history class, where Dan, Josh, and Moose first met; they wanted a band name with a number. See [Band](band.md).
+7. **Reunions and the end:** the band was active through ~2007/8 with on/off reunions for a few years after (verified by Josh Kehoe, 2026-12-21), and MySpace captures show activity into 2008 (upcoming 20 Jan 2008 Paradise Lounge show, last login 23 Jun 2008 — Wayback Machine captures of `myspace.com/plan17`, read 2026-12-21) — did the Paradise Lounge show happen, what were the reunion dates/venues, was there a formal last show, and how did regular activity wind down? *Why:* dates on every profile/bio.
+8. **Who is in the Bandmine profile photo**, and may it be reused on the social page? https://www.bandmine.com/photos/23/51/88/b/p_tka.jpg *Why:* likely the only surviving band photo online; reuse rights/identification.
+
+## Releases / songs
+
+9. ~~***Laying Awake* EP details**~~ — **largely answered 2026-12-21 (Wayback transcription):** recorded at Moon Tower Studios, Cambridge, 10–11 May 2003; released late July 2003 for $6 (Priority Hanson, Sound Chasers/Crossroads Hanover, Newbury Comics soon after); CD-release show 1 Aug 2003 at The Living Room, Providence, with The Toasters/M-80; 8-track listing settled (Intro through Mopo Mafia). The May 2004 $8 pre-order was a later repress/restock. (An earlier wiki entry dated the EP 2004 — corrected.) Still open: label/catalog/credits — **pending asset:** liner-note photos from Josh. See [Discography](discography.md).
+10. ***Don't Walk Away* details:** track order is now definitive (12 tracks, closing with Clash cover "Revolution Rock"; AllMusic's "." is likely that track — inference). Distribution settled: CD Baby loaded it to streaming and printed the CD (verified by Josh Kehoe, 2026-12-21). Still open: exact release date; catalog/UPC; studio/producer/credits; who played on it beyond Scott Cappellini on drums. **Pending asset:** liner-note photos from Josh may settle credits/catalog. ([AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932)) *Why:* metadata for streaming/social; creating Discogs/MusicBrainz entries from physical copies.
+11. **Other covers:** confirmed covers are "5446" (Toots, CD-print rights only), "Revolution Rock" (Clash), "Hedgecore" (Operation Ivy), "Should I Stay Or Should I Go" (Clash), "Badfish" and "Date Rape" (Sublime), "Sink Florida Sink" (Against Me!), and — confirmed by the band's discography page (Wayback transcription, 2026-12-21) — **"Help" (Beatles)** and **"Bombshell" (Operation Ivy)**; see [Songs](songs.md). Any covers among "Dylan," "Chester Copperpot," "18 Wheels of Justice," "Bob Marley Jam"? *Why:* posting rights on YouTube/social; setlist identification in hi8 footage.
+12. **Early originals' fate:** "No Cause for Concern" is confirmed as *Laying Awake* track 3, and shelved-album/live survivals are documented in [Songs](songs.md). Still open: did "Johnny Danger" or "I Wish I Had a Friend Named Sal" survive anywhere (renamed?), and were any EP/album songs reworked early originals? *Why:* complete song catalog for video titles/descriptions.
+13. **Early-project outcomes and any other releases:** the news archive documents planned/early projects (see [Discography](discography.md)) — outcomes are asked individually below (questions 25–28). Beyond those: *Skandel — Boston Ska Sampler* appearance (adjacent in one collection list, not proof), college-radio airplay, or WFNX connection that search didn't surface? ([Record Nerd](https://www.recordnerd.com/lists/neverdie2084/)) *Why:* completeness; compilation tracks are often the best-preserved recordings.
+
+## Shows / tours
+
+14. **18 Feb 2007 Darkbuster bill** at Massasoit Elks Lodge, Cambridge — the date falls inside the band's active window, but the specific date/bill rest on the fan-database listing alone; does Josh remember the show? ([Concert Archives](https://www.concertarchives.org/bands/plan-17)) *Why:* anchors the late-period timeline.
+15. **Emergenza 2005:** the **9th-place finish is official** (verified by Josh Kehoe, 2026-12-21), Josh has lots of photos he can provide access to later (pending asset), and the round dates are now exact from the past-shows page: **12 Mar 2005 Middle East Upstairs, 1 May 2005 Paradise, 25 Jun 2005 Avalon final** (Wayback transcription, 2026-12-21). Still open: any program/certificate/video from the Avalon final. ([Bandmine](https://www.bandmine.com/plan17); [Emergenza](https://www.emergenza.net/GB/en-gb/news/1674/10430/taking-avalon.aspx)) *Why:* the band's best-documented achievement; a headline fact for bios.
+16. **Tour history:** largely documented now — summer 2003 tour (planned 5–17 Jul 2003) was cancelled; Canada tour with Reserve planned late Jul 2004 (outcome undocumented); summer 2005 tour 22–31 Jul 2005 routed Kingston MA → Madison CT → Philadelphia → Wilmington DE → Newark DE → Circleville NY → Nashua NH → Harpers Ferry Boston (past-shows page, Wayback transcription 2026-12-21). Still open: did the Canada tour happen; 2006 second East Coast tour routing; surviving flyers/itineraries. ([Bandmine](https://www.bandmine.com/plan17)) *Why:* matching hi8 footage to dates/places.
+17. ~~**Shared-bill details**~~ — **answered 2026-12-21 (Wayback transcription):** every claimed shared bill is now dated — Beat Soup (30 May 2002), Kicked in the Head (12 Jul 2002), Catch 22 (11 Dec 2002), The Stray Bullets (30 May 2002, 15 Jan 2003), The Toasters + Big D (8 Feb 2003), Mass Hysteria (9 Jul 2003), and **ASOB at the Hawks Nest, Hartford, CT, with Big D, Infamous Jake, and Sixteenth Floor** (past-shows page dates it 15 Aug 2003, one of three shows with that date — exact date a probable source error, Q49). See [Shows](shows.md).
+18. **Flyers/ephemera:** ~~only one flyer lead found online~~ — **largely answered 2026-12-21:** Josh provided 12 show flyers (May 2002–Sep 2003, saved in `files/flyers/`), now integrated in [Shows](shows.md); the Dee Dee's Lounge, Quincy, 17 Jan 2003 flyer listing also stands ([Massachusetts Punk Flyers](https://massachusettspunkflyers.neocities.org/southshorebars)). Still open: any further flyers/ephemera (2004 onward, tours, Emergenza) in personal collections. *Why:* ephemera is ideal social content and corroborates dates.
+
+## Online
+
+19. **plan17.net / band website:** largely answered by Wayback (read 2026-12-21): plan17.net was only a redirector (10 redirect captures Jun 2003–Apr 2005) to the real site at `badlarryrec.tripod.com` (via Brinkster splash in 2003); the history page Josh remembered is `bios.htm`; Scott (Cappellini) was webmaster, plan17.net from Feb 2003, site ad-free Jan 2004 at $4.95/month; the full transcription (news archives, links, shows, index, music, past shows) is integrated. Still open: when the domain lapsed (current domain returns 403; ownership unknown); `lyrics.htm` was never archived. *Why:* archive recovery; avoid linking a domain someone else now controls.
+20. **Era profiles:** myspace.com/plan17 was the band's (captures Jan/Jul 2008 and Apr 2016 read 2026-12-21 — see [Online presence](online-presence.md)); blog bodies (Nov 2007 update, Save 18+, tour diary) not recovered. A **PureVolume page (`purevolume.com/Plan17`) existed** — listed on the band's discography page (Wayback transcription, 2026-12-21). The news archive mentions a planned mp3.com page (Jun 2002) and a possible IUMA page (Feb 2001) — did either actually go live (also Q28)? Any other era profiles (GarageBand, SoundClick, Sonicbids, early Facebook)? None found in search. *Why:* archive recovery; claiming handles.
+21. ~~**Spotify/Apple Music catalog**~~ — **Answered 2026-12-21 (round 2):** only *Don't Walk Away* is on Spotify/Apple etc., loaded by CD Baby (who also printed the CD); *Laying Awake* is not on streaming. The [Spotify artist page](https://open.spotify.com/artist/5g5PoO6ijz0typ7eHC8Mwg) is Josh's.
+22. **JamBase "Plan 17" page** — yours or a namesake? https://www.jambase.com/band/plan-17 *Why:* avoid linking the wrong act; see [Ruled out](ruled-out.md).
+23. **Did the band maintain the Bandmine profile** (i.e., is the bio band-authored as it appears)? ([Bandmine](https://www.bandmine.com/plan17)) *Why:* determines how confidently the bio can be quoted as primary source.
+
+## From the news archive (added 2026-12-21)
+
+24. ~~**Is Skankin' Scott Scott Cappellini?**~~ — **Answered 2026-12-21 (round 2): yes.** See [Members](members.md).
+25. ~~**Did the 7" split with FHA happen** (planned Mar 2001, green vinyl)?~~ — **Answered 2026-12-21 (round 2): no, it did not happen.**
+26. **Did the Easton Punk Records comp "This is Massachusetts not MTV" happen,** and is Plan 17 on it? Josh doesn't remember (2026-12-21) — still open. *Why:* compilation tracks are often the best-preserved recordings.
+27. ~~**Geoff of Jaya the Cat's guest vocals and the Moontower session**~~ — **answered 2026-12-21 (Wayback transcription):** Geoff sang on **"Another Day" and "System"** (site news, 15 May 2003); the Moon Tower session (Cambridge, 10–11 May 2003) was the *Laying Awake* EP recording. See [Discography](discography.md).
+28. **Did the mp3.com page (and/or IUMA page) actually go live?** *Why:* archive recovery of unused shelved-album tracks and rare live recordings the posts say were headed there.
+29. ~~**What was Bad Larry Records** (mentioned May 2002 as "coming very very soon")?~~ — **Answered 2026-12-21 (round 2): a made-up label.**
+30. ~~**Did the February 2003 Providence show with The Toasters and Big D and the Kids Table happen as billed?** Venue, date, any footage?~~ — **Answered 2026-12-21 (round 2 + flyer): yes, Sat 8 Feb 2003 at The Living Room, Providence**, with Montys Fanclub also on the bill (flyer `february803.jpg`). (Footage still undocumented.)
+31. ~~**Who wrote the news posts?**~~ — **Answered 2026-12-21 (round 2): Josh wrote them.**
+32. ~~**Is Matty (out Apr 2002) Matthew "Thew" Champney?**~~ — **Answered 2026-12-21 (round 2): no — a different person.** Matty's surname is still unrecorded.
+33. **Live album *Live @ Priority* (2002):** the band's discography page lists it as a 2002 release with 6 tracks (Moose Ballad, Skippin' School, Bombshell, Fridaze, Bus Driver Cal, Mopo Mafia — matching Josh's library folder exactly), recorded at the Priority battle of the bands (2nd of ~15; past-shows page dates heats 7 Apr 2002, finals 5 Apr 2002 — source-order anomaly) (Wayback transcription, 2026-12-21). Still open: which show(s) the tracks draw on (the 5 May 2002 makeup show was also recorded, per its flyer), was the CD actually sold, and does the planned DVD survive? *Why:* live recordings for the archive project.
+34. ~~**The shelved album / Handsome B Wonderful split**~~ — **answered 2026-12-21 (Wayback transcription):** the split is ***When Ska Meets Rap Vol. 1* (2002)**; Plan 17's tracks were Mr Belvedere, Mailman, Help (Beatles), Bus Driver Cal, and Fridaze, all from the shelved album *We Rock, We Roll, We're Out of Control* (2001, unreleased, survives in full in Josh's library). See [Discography](discography.md). Still open: split format/distribution.
+35. ~~**First show:** did the announced 23 Dec 2001 Natick show with Jaya the Cat take place as billed?~~ — **Answered 2026-12-21 (Wayback): yes** — 23 Dec 2001, Art Center, Natick, with Up the Ante and Jaya the Cat (band history page, capture 2004-05-01). See [Shows](shows.md).
+
+## From the Music library inventory (added 2026-12-21)
+
+36. ~~**Rhyging feature:** is "The Pit (Featuring Plan 17)" this Plan 17?~~ — **Answered 2026-12-21 (round 2): yes — Josh and Moose guesting.** See [Discography](discography.md) and [Ruled out](ruled-out.md).
+37. ~~**Likely live covers:** "Badfish"/"Date Rape" (Sublime), "Sink Florida Sink" (Against Me!)?~~ — **Answered 2026-12-21 (round 2): yes, all three are covers**; posting-rights caution applies. See [Songs](songs.md).
+38. ~~**Madison Arts Barn shows**~~ — **answered 2026-12-21 (Wayback transcription):** Madison, CT (verified by Josh Kehoe), with four documented dates — **3 Apr 2004, 17 Jul 2004, 2 Oct 2004, 23 Jul 2005** (past-shows page). Still open: which dates the two recorded sets in Josh's library are from. *Why:* dating live recordings; matching hi8 footage.
+39. **Working-title meanings:** what are "Chorus Song" (New Demos), "Core-Us" and "18 Beers" (rough mixes) — final titles, mashups, jokes? *Why:* song catalog accuracy.
+40. **Other Studio Stuff missing tracks:** the folder holds tracks numbered 02 and 04 only — what were 01 and 03, and do they survive elsewhere? *Why:* archive completeness.
+41. **Live @ Priority (rejects):** alternate takes, a second set, or rejected mixes of the same show? And the 6_28_05 Session's three untitled tracks — what are they? *Why:* labeling upload material correctly.
+
+## From the Wayback captures (added 2026-12-21)
+
+42. **Ben Howe's tenure:** he joined on trombone in June 2004, replacing Jay Wolan (who left in May 2004) — how long did Ben stay, and did Jay ever return? *Why:* credits for 2004–2006 footage/photos.
+43. ~~**"My 2 Cents" discrepancy**~~ — **resolved 2026-12-21 (Wayback transcription):** the band discography page's *We Rock* listing matches Josh's library exactly (12 tracks, no "My 2 Cents"); the earlier discrepancy was a misreading. "My 2 Cents" is an EP track.
+44. ~~**Moontower session details (10–11 May 2003)**~~ — **answered 2026-12-21 (Wayback transcription):** the *Laying Awake* EP sessions at Moon Tower Studios, Cambridge; see Q9/Q27. Still open: engineer/producer credits (liner notes pending).
+45. **Summer 2003 trumpet "Matt"** — confirm this is Matthew "Thew" Champney, and see Q48 on Mike Grant. *Why:* roster/credits.
+46. ~~**Pending Wayback fetch**~~ — **done 2026-12-21:** `newsarchives.htm`, `links.htm`, `shows.htm`, `index2.htm`, `music.htm`, and the full `pastshows.html` transcription are integrated across the wiki. `lyrics.htm` was never archived, so lyrics remain unrecoverable from Wayback.
+
+## From the flyers (added 2026-12-21)
+
+47. ~~**Kicked in the Head flyer date**~~ — **answered 2026-12-21 (Wayback transcription):** the Braintree Knights of Columbus show (Kicked in the Head / 12 Cent / Plan 17 / That's What She Said) was **12 Jul 2002** (past-shows page).
+
+## From the Wayback transcription (added 2026-12-21)
+
+48. **Mike Grant vs. Matt Champney:** site news introduced trumpeter **Mike Grant, 19, from Norwell, in February 2003**; a Matt joined on trumpet in summer 2003 (presumably Matthew "Thew" Champney) and was later sometimes introduced as "Mike" at shows. Same person, or a short-tenure Grant replaced by Champney? *Why:* roster/credits; matching faces in footage.
+49. **ASOB show date:** the past-shows page dates the Hawks Nest, Hartford ASOB/Big D/Infamous Jake/Sixteenth Floor bill **15 Aug 2003**, but three different shows carry that date, so at least two are source errors. Does Josh remember the actual date? *Why:* show-history accuracy.
+50. **"Bob Marley Jam" origin:** it sits in Josh's library *Laying Awake* folder but is not on the EP's 8-track listing — outtake, live cut, or later addition? And is it a Marley cover/jam for rights purposes? *Why:* discography accuracy; posting rights.
+51. **Canada tour with Reserve (planned late Jul 2004)** — did it happen? And the Big D/Streetlight Manifesto Living Room show that fell through in July 2004 — any story there? *Why:* tour history; social content.
+
+## Answered by Josh Kehoe, 2026-12-21
+
+### Wayback transcription (2026-12-21)
+
+Source: Wayback Machine captures of `badlarryrec.tripod.com` — `pastshows.html` (2005-11-26), `newsarchives.htm` (2004-08-24), `links.htm` (2004-02-16), `shows.htm` (2004-02-16), `index2.htm` (2004-02-15 + 2004-08-23), `music.htm` (2004-08-24) — read 2026-12-21. Raw transcription preserved privately; anecdotes paraphrased, no phone numbers/emails republished.
+
+- **EP corrected to 2003 (Q9):** *Laying Awake* recorded at Moon Tower Studios, Cambridge, 10–11 May 2003; released late July 2003 ($6; Priority Hanson, Sound Chasers/Crossroads Hanover, Newbury Comics soon after); CD-release show 1 Aug 2003, The Living Room, Providence, with The Toasters/M-80. May 2004 $8 pre-order was a repress/restock. 8-track listing settled; "Bob Marley Jam" in Josh's library is not on it (Q50).
+- **Geoff's songs (Q27/Q44):** "Another Day" and "System" (site news, 15 May 2003); Moon Tower session was the EP recording.
+- **Early discography settled:** *Demo* (2001, 4 tracks); *We Rock* (2001, unreleased, tracklist matches Josh's library — Q43 discrepancy resolved); *When Ska Meets Rap Vol. 1* split with Handsome B Wonderful (2002; Plan 17 tracks Mr Belvedere/Mailman/Help/Bus Driver Cal/Fridaze — Q34); *Live @ Priority* (2002, 6 tracks matching Josh's library; "Moose Ballad" is its track 1; Q33 narrowed). **"Help" is a Beatles cover and "Bombshell" an Operation Ivy cover** (Q11 narrowed).
+- **Lineup timing refined:** Jay Wolan left May 2004 (creative differences; last shows Living Room/Arts Barn); Ben Howe joined June 2004 (western MA/BU, full-time late July). Mike Grant introduced as trumpeter Feb 2003 (Q48 added).
+- **Shows (Q17/Q38/Q47):** full 2001–2005 past-shows list integrated (~100 shows); KITH Braintree dated 12 Jul 2002; Madison Arts Barn dates 3 Apr/17 Jul/2 Oct 2004 and 23 Jul 2005; ASOB bill at Hawks Nest, Hartford (15 Aug 2003 source date flagged, Q49); Emergenza exact dates 12 Mar/1 May/25 Jun 2005 (Q15); summer 2005 tour 22–31 Jul routed; summer 2003 tour cancelled; Canada/Reserve and Big D/Streetlight July 2004 items (Q51).
+- **Scene/press/online:** PureVolume page existed (`purevolume.com/Plan17`); CTSka + Hartford Informer reviews quoted on the band's site; links page (Fork In Hand/Epitaph/Hellcat; Boston Punk/Boston Ska/Just Another Scene/Punk Bands/Tony & Pals); manager Rick Nov 2002–Feb 2003, home studio ~$1,000, "Bad Larry Records is born" 6 Mar 2003; Scott webmaster, plan17.net from Feb 2003, site $4.95/month ad-free Jan 2004; July 2004 "Kims Song"/"Just the Way" recorded at AI studio, Boston; Living Room live-video links dead even then.
+
+### Show flyers (2026-12-21)
+
+Source: 12 show flyers provided by Josh Kehoe, 2026-12-21, saved in `files/flyers/` and cited by filename in [Shows](shows.md). Phone numbers on flyers not republished.
+
+- **12 billed shows, May 2002–Sep 2003** (one undated on the flyer, since dated 12 Jul 2002 by the past-shows page): Priority Music, Hanson (5 May 2002 free makeup/live-recording show; 4 Oct 2002 benefit); Jarrod's, Attleboro with Beat Soup (30 May 2002); Norwell Methodist Church (31 May 2002); Hanover Congregational Church (5 Jul 2002); Gallery Cafe, East Bridgewater (8 Jan, 15 Jan, 27 Mar, 9 Jul, 30 Sep 2003 — regular venue); The Living Room, Providence with The Toasters + Big D (8 Feb 2003, exact date/bill settled, Q30); Knights of Columbus, Braintree with Kicked in the Head (12 Jul 2002, Q47 answered by Wayback transcription).
+- **Corroborations:** the 5 May 2002 flyer confirms the Hanover Mall makeup show and a live recording that day (Q33 narrowed — two documented 2002 recording dates); the 4 Oct 2002 flyer confirms the Joe Richner benefit date/venue/price and adds the D Marotta Experience to the bill; claimed Beat Soup / Stray Bullets / Mass Hysteria / Kicked in the Head bills are now dated (Q17 answered in full by the Wayback transcription, ASOB included).
+- **Scene/venues:** 12 Cent and Jeepers H Crackers were recurring bill-mates; 2002 circuit ran through church halls (Norwell Methodist, Hanover Congregational). See [Scene](scene.md).
+- **Site URL history:** 2002–Feb 2003 flyers print `plan17.tripod.com`; Jul–Sep 2003 flyers print `www.plan17.net`. See [Online presence](online-presence.md).
+
+### Wayback Machine integration (2026-12-21)
+
+Source: Wayback Machine captures of `badlarryrec.tripod.com` / `myspace.com/plan17`, read 2026-12-21.
+
+- **Site structure:** plan17.net was only a redirector (10 redirect captures Jun 2003–Apr 2005); real site at `badlarryrec.tripod.com` via Brinkster splash (2003). History page = `bios.htm` (captures 2004-05-01/2004-08-24). `lyrics.htm` never archived. (The then-pending `newsarchives.htm`/`links.htm`/`pastshows.html` fetch completed later the same day — see Wayback transcription above.)
+- **Member towns:** Whitman, Hanson, Monponsett, Norwell, Hanover. Formation Dec 2000 with day-one instrument swap; basements/garages then $50/week Priority Studios.
+- **First show confirmed:** 23 Dec 2001, Art Center, Natick, with Up the Ante and Jaya the Cat (Q35 struck).
+- **Eras:** Jay+Matt trombone Oct 2001; Matt left for acting, Kim joined tenor sax a few months later; Gully tenor sax winter 2003; Matt trumpet summer 2003 (presumably Champney — inference, Q45); May 2004 eight-piece lineup; Jay Wolan/Ben Howe trombone change (timing refined by site news: Jay left May 2004, Ben joined June 2004 — see Wayback transcription above).
+- **Discography dated (as first read; corrected by the full transcription above):** *We Rock* (2001, unreleased), *Live @ Priority* (2002), *Laying Awake* EP (2003) — an initial partial read dated these 2002/2003/2004 respectively and is superseded. Merch May 2004 (EP pre-order $8 repress/restock, shirts $10, stickers/pins $1).
+- **Moontower recording 10–11 May 2003** documented in photo captions (Q27/Q44 narrowed/added).
+- **2004 news:** recording 3 new tracks (Feb), Norwell/Kingston shows, Jan 2004 NH van breakdown, 17 Jan 2004 Blue Bloods show (21+), street team free CD for flyering; Aug 2004 Ben's debut + CD release plans.
+- **MySpace:** captures Jan/Jul 2008 and Apr 2016; band active into 2008 (20 Jan 2008 Paradise Lounge upcoming show, last logins Jan/Jun 2008, 577 friends); blog titles only; 2016 *Don't Walk Away* durations.
+
+
+### Round 2 (later the same day)
+
+- **Skankin' Scott is Scott Cappellini** — early second lead vocalist/site builder/Lowlifes drummer, later drummer on *Don't Walk Away*; after Plan 17 he played in The Black Cheers and Stray Bullets (settling the Boston Groupie News personnel lead). See [Members](members.md), [Scene](scene.md).
+- **Matty (trombone, out Apr 2002) is not Matthew "Thew" Champney** — a different person; surname unrecorded.
+- **Hometown: Hanson, MA.**
+- **Name origin:** Plan 17 was a World War battle plan heard about in Mr. Meggs' history class, where Dan, Josh, and Moose first met; they wanted a band name with a number. See [Band](band.md).
+- **Josh wrote the news archive posts.**
+- **FHA 7" split did not happen.** Easton Punk comp "This is Massachusetts not MTV" may have happened — Josh doesn't remember (still open, Q26).
+- **Geoff of Jaya the Cat recorded on *Laying Awake*, vocals on 2 songs** (later identified by site news as "Another Day" and "System" — Q27 answered).
+- **Bad Larry Records was a made-up label.**
+- **Rhyging "The Pit (Featuring Plan 17)" is Josh and Moose guesting** — a confirmed collaboration, not a namesake. See [Discography](discography.md), [Ruled out](ruled-out.md).
+- **Streaming scope:** only *Don't Walk Away* is on Spotify/Apple etc., loaded by CD Baby, who also printed the CD; *Laying Awake* is not on streaming.
+- **Emergenza 2005 9th-place finish is official.** Josh has lots of photos he can provide access to later (pending asset).
+- **Feb 2003 Toasters + Big D Providence show happened**, at The Living Room, Providence.
+- **Madison Arts Barn is in Madison, CT** (show dates later supplied by the past-shows page — Q38 answered).
+- **Covers confirmed:** "Badfish" and "Date Rape" (Sublime), "Sink Florida Sink" (Against Me!) — rights caution applies. See [Songs](songs.md).
+- **Pending assets from Josh:** photos of the liner notes for both albums (*Laying Awake* and *Don't Walk Away*) — may settle credits and catalog details (Q9/Q10); Emergenza-era photos (Q15).
+
+### Round 1
+
+- **Roster:** Josh Kehoe (guitar), Steve "Moose" Moore (vocals), Chris Johnson (bass), Dan Marotta (drums), Scott Cappellini (drums), Kim McCabe (sax), Michael "Gully" Gully-Santiago (sax), Jay Wolan (trombone), Rich "Stach" Moore (sax), Matthew "Thew" Champney (trumpet); other horn players rotated on/off. Dan Marotta played drums on *Laying Awake*; Scott Cappellini on *Don't Walk Away*. See [Members](members.md).
+- **EP title:** "Laying Awake" (the "Lying Awake" collector-list spelling is wrong).
+- **Music library inventory (read 2026-12-21 with Josh's permission):** definitive track listings for *Laying Awake* (9 tracks, incl. "No Cause For Concern" as track 3), *Don't Walk Away* (12 tracks, closing with Clash cover "Revolution Rock" — AllMusic's "." is likely that track, inference), and the shelved *We Rock...We Roll...We're Out Of Control!*, which **survives in full** (12 tracks). Live recordings (Madison Arts Barn ×2, Middle East ×2, Priority), demos, rough mixes, and session material inventoried in [Discography](discography.md) (Archive holdings). Covers confirmed by Josh's filenames: "5446 (toots)," "Revolution Rock (the clash)," "Hedgecore (op ivy)." File dates are rip/import dates, not necessarily recording/release dates.
+- **Evil Plan** was the band's own imprint.
+- **"5446"** is a Toots & the Maytals cover; rights were purchased to print it on the CD only — not streaming/video/social. See [Songs](songs.md).
+- **Years active:** through around 2007/8, then on/off reunions for a few years.
+- **Spotify artist page** is Josh's; he controls it.
+- **News archive provided:** Josh supplied the band's plan17.net news posts (Dec 2000–Jan 2003) from his computer on 2026-12-21. Integrated across the wiki the same day: founding (first practice mid-Dec 2000, first song "Skankin' Scott," Josh/Chris guitar–bass swap), Priority Music Hanson practice base, South Shore towns, early member eras (Jay/Matt trombone Oct 2001, Adam trumpet Nov–Dec 2001, Kim joined Jan 2002 from Hanover, Matty out Apr 2002), shelved first album, early songs/covers, 2001–2003 shows including the Hanover Mall cancellation and Palladium ejection, manager Rick (Nov 2002). Raw archive preserved privately; era contact details not republished.
+
+---
+
+# Plan 17 — Ruled Out (Not This Band)
+
+Same-name acts and projects that are **not** the Boston ska-punk Plan 17. Check here before importing anything from search results, streaming services, or databases. See also: [Online presence](online-presence.md) · [Sources](sources.md)
+
+## Acts
+
+- **Banda Plan 17 / Plan Diecisiete (Jalisco, Mexico)** — regional Mexican banda, active 2024–2026 (releases incl. "Malabares," "La Mordidita"; Instagram @plandiecisiete). Owns most current search results and the 2026 Mexico dates polluting [Concert Archives](https://www.concertarchives.org/bands/plan-17)' Plan 17 page (Zapopan; San Francisco del Rincón). Distinguishing: country, genre, era. Sources: https://www.iheart.com/artist/banda-plan-17-43362602/ · https://www.last.fm/music/Banda+Plan+17/Malabares
+- **Plan 17 (Abhishek Mathur, Delhi, India)** — electronic/fusion solo project of Advaita guitarist Abhishek Mathur; single "Lost Futures" (30 May 2025, MGMH Groove), promoted with cyberpunk artwork. No Boston/ska fingerprint. Sources: https://www.sac.ac.in/faculties/abhishek-mathur/ · https://gaana.com/album/lost-futures-english · https://www.instagram.com/p/DKzhgsDIJZE/
+- **Plan 17 (Madison, WI, 1981)** — punk band that opened for Hüsker Dü with Bloody Mattresses at Tripp Commons, Madison, 8 Aug 1981. Two decades too early, wrong region. Source: https://www.sturgisantiques.com/items/husker-du-with-bloody-mattresses-and-plan-17-sat-aug-8th-1981-madison-wisconsin-tripp-commons
+- **Rhyging (the act)** — a different act from Plan 17, **but** their track "The Pit (Featuring Plan 17)" genuinely features **Josh Kehoe and Moose guesting** (verified by Josh Kehoe, 2026-12-21). So: Rhyging's own catalog is not Plan 17's, while "The Pit" is a real Plan 17 guest appearance — see [Discography](discography.md). Source: https://www.shazam.com/artist/rhyging/1036258384
+- **Vice Squad, *No Cause for Concern*** — UK punk album; unrelated to Plan 17's song of the same title (see [Songs](songs.md)).
+
+## Labels / studios / other projects
+
+- **Plan 17 (record label, 1990s emo/hardcore)** — co-released the Still Life / Resin split LP, 1997. This is why Discogs searches mislead; it is not the Boston band and not their label (the band formed ~2000; AllMusic renders their label as "Evil Plan"). Source: https://www.discogs.com/release/2600364-Still-Life-2-Resin-Still-Life-Resin
+- **Plan17 Recordings (Flensburg, Germany)** — recording-studio credit on the Kurhaus/Escapado split 7" (2006). Source: https://www.discogs.com/release/2684384-Kurhaus-Escapado-Split
+
+## People
+
+- **Australian Josh Kehoe** — Townsville/Brisbane jazz and school-music teacher (Belephwants saxophone quartet, Cranbrook State School). Different person from the band's Josh Kehoe. Sources: https://www.bandsintown.com/a/14257728-belephwants · http://jazztownsville.com/program.html
+
+## Search noise
+
+Heaven 17, Excuse 17, Station 17, at17, N17, Seventeen (K-pop), Link 80's "17 Reasons," French WWI "Plan XVII," and generic "Plan 17" documents/unit plans/insurance plans are all unrelated.
