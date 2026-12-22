@@ -16,9 +16,9 @@ The roster below was **verified by Josh Kehoe, 2026-12-21**, with Ben Howe added
 | Kim McCabe | Tenor saxophone | Former member; by winter 2006 at Connecticut College co-founding Great Skaught! ([Bandmine — Great Skaught!](https://www.bandmine.com/greatskaught)). Tenor sax per band history page (Wayback Machine capture of `badlarryrec.tripod.com/bios.htm`, 2004-05-01, read 2026-12-21) |
 | Michael "Gully" Gully-Santiago | Tenor saxophone | Joined winter 2003 (Wayback Machine capture of `badlarryrec.tripod.com/bios.htm`, 2004-05-01, read 2026-12-21) |
 | Jay Wolan | Trombone | Left May 2004 over creative differences; last shows at The Living Room and the Arts Barn; replaced by Ben Howe (site news 26 May 2004 — Wayback Machine capture of `badlarryrec.tripod.com/newsarchives.htm`, 2004-08-24, read 2026-12-21) |
-| Rick "Stache" Moore | Saxophone | |
+| Rick "Stache" Moore | Tenor saxophone | Tenor sax confirmed in print: listed in the six-piece lineup in The Midnight Shakedown CD-release program, 8 Sep 2006 (provided by Josh Kehoe, 2026-12-22; printed as "Rick Stache") |
 | Matthew "Thew" Champney | Trumpet | A Matt joined on trumpet in summer 2003 per the band history page — presumably Champney (inference) (Wayback Machine capture of `badlarryrec.tripod.com/bios.htm`, 2004-05-01, read 2026-12-21). See the Mike Grant note below |
-| Ben Howe | Trombone | Joined June 2004, replacing Jay Wolan; from western MA / BU, had already played Shrewsbury with the band, full-time from late July 2004 (site news 11 Jun 2004 — Wayback Machine capture of `badlarryrec.tripod.com/newsarchives.htm`, 2004-08-24, read 2026-12-21). Tenure after that undocumented — see [Verification](verification.md) |
+| Ben Howe | Trombone | Joined June 2004, replacing Jay Wolan; from western MA / BU, had already played Shrewsbury with the band, full-time from late July 2004 (site news 11 Jun 2004 — Wayback Machine capture of `badlarryrec.tripod.com/newsarchives.htm`, 2004-08-24, read 2026-12-21). Still in the lineup Sep 2006 (Midnight Shakedown program, provided 2026-12-22); tenure after that undocumented — see [Verification](verification.md) |
 
 Other horn players also rotated in and out of the band on/off; their names are not yet recorded (verified by Josh Kehoe, 2026-12-21). Some are documented in the band news archive — see era facts below.
 
@@ -50,7 +50,11 @@ From `bios.htm` on the band's Tripod site (Wayback Machine captures of `badlarry
 - **May 2004 lineup:** Moose, Josh Kehoe, Chris Johnson, Dan Marotta, Jay Wolan (trombone), Kim McCabe (tenor sax), Gully (tenor sax), Matt (trumpet) — eight members, Dan still on drums.
 - **Dan Marotta's departure (spring/summer 2004):** Dan played his last show with the band in spring/summer 2004 at Bridgewater State College, outside the DiNardo dorms; the exact date is unknown (verified by Josh Kehoe, 2026-12-21). Scott Cappellini's first show drumming for the band was the Middle East Emergenza first round, 12 Mar 2005 (verified by Josh Kehoe, 2026-12-21); who drummed the late-2004 shows between Dan's departure and Scott's debut is unknown.
 - **May–June 2004 trombone change:** **Jay Wolan left in May 2004** over creative differences (site news, 26 May 2004); his last shows were at The Living Room and the Arts Barn. **Ben Howe joined in June 2004** (site news, 11 Jun 2004) — from western MA / BU, he had already played Shrewsbury with the band and went full-time in late July 2004. (The history page's Aug 2004 update simply records Ben in the lineup.) Ben's tenure after 2004 is undocumented — see [Verification](verification.md).
-- Rick "Stache" Moore's tenure is still undocumented; he does not appear in the May 2004 lineup, suggesting he joined later or rotated in (inference).
+- Rick "Stache" Moore does not appear in the May 2004 lineup, suggesting he joined later or rotated in (inference); he is documented on **tenor sax** in the Sep 2006 six-piece lineup (below). His full tenure is still undocumented.
+
+## September 2006 lineup (printed program)
+
+The Midnight Shakedown CD-release program (8 Sep 2006; provided by Josh Kehoe, 2026-12-22, `files/flyers2/IMG_0443.jpg`, `IMG_0444.jpg`) lists Plan 17 as a **six-piece**: Josh Kehoe (guitar), Chris Johnson (bass), Scott Cappellini (drums), Ben Howe (trombone), **Rick Stache (tenor sax)** [printed without quotes], and Moose (vocals) — a two-horn section, with Kim McCabe, Gully, and Matthew "Thew" Champney absent. See [Shows](shows.md).
 
 ## Lineup shape (band-supplied)
 
@@ -67,8 +71,8 @@ From `bios.htm` on the band's Tripod site (Wayback Machine captures of `badlarry
 
 ## Unknowns (explicit gaps)
 
-- Member eras beyond the facts above: who drummed the late-2004 shows between Dan Marotta's last show (spring/summer 2004) and Scott Cappellini's first show drumming for the band (Middle East Emergenza first round, 12 Mar 2005); Stache Moore's tenure; Ben Howe's tenure after joining in June 2004; whether Mike Grant (trumpeter introduced Feb 2003) is Matthew "Thew" Champney or a separate short-tenure member; Kim McCabe's departure date (after May 2004, by winter 2006); full list of rotating horn players; Matty's surname.
-- Full recording credits for the EP and album beyond the drummer-by-release fact above (none found online; liner-note photos pending from Josh — see [Discography](discography.md)).
+- Member eras beyond the facts above: who drummed the late-2004 shows between Dan Marotta's last show (spring/summer 2004) and Scott Cappellini's first show drumming for the band (Middle East Emergenza first round, 12 Mar 2005); Stache Moore's tenure beyond Sep 2006; Ben Howe's tenure after Sep 2006; whether Mike Grant (trumpeter introduced Feb 2003) is Matthew "Thew" Champney or a separate short-tenure member; Kim McCabe's departure date (after May 2004, by winter 2006); full list of rotating horn players; Matty's surname.
+- Full recording credits for the album beyond the drummer-by-release fact above (EP credits documented from the booklet, 2026-12-22; *Don't Walk Away* back cover/tray provided 2026-12-22, booklet still pending from Josh — see [Discography](discography.md)).
 - Whether the Australian Josh Kehoe (Townsville/Brisbane jazz/school-music teacher) is a different person — he is; see [Ruled out](ruled-out.md).
 
 All of the above are consolidated in [Verification](verification.md).

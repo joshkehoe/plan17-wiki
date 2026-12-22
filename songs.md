@@ -52,7 +52,7 @@ Documented in Josh's Music library inventory, read 2026-12-21 with his permissio
 | Bombshell | *Live @ Priority* (2002) | **Operation Ivy cover — confirmed** by the band's discography page listing; crowd-on-stage moment at the Priority battle (news archive, 4/8/2002); posting-rights caution |
 | Shaws | Live @ Priority (rejects) | |
 | Junky Rap | Other Studio Stuff | Companion/variant of "Junky" presumed — unconfirmed |
-| Chorus Song | New Demos (2006) | Working title presumed — meaning unconfirmed |
+| Chorus Song | New Demos (2006); handwritten practice plan, 30 Nov 2005 ("lyrics + horns + structure on 'Chorus song'") | Working title, still being finished in late 2005; meaning/what it became unconfirmed |
 | Borrowed Time | Live @ The Middle East (2006) | |
 | Core-Us | RM rough mixes ("Core-Us FM1") | Title meaning unconfirmed |
 | 18 Beers | RM rough mixes ("18 beers FM1") | Possibly a mashup/working title — unconfirmed |
@@ -64,7 +64,13 @@ Documented in Josh's Music library inventory, read 2026-12-21 with his permissio
 | White Man In Hammersmith Palais | Live video: ["Plan 17 playing White Man In Hammersmith live at Banner Fest 2010"](https://youtube.com/watch?v=dMD-30-U5bE) (rhyginglive channel) | **Clash cover**; played at the Bannerfest reunion, Hanson, 14 Aug 2010; posting-rights caution |
 | Gangsters | Live video: ["Raunstock 2012 - Plan 17 / Rhyging - (The Specials - Gangsters)"](https://youtube.com/watch?v=P-6XVa4-nVE) (KindPowder channel) | **Specials cover**; joint Plan 17 / Rhyging reunion set, Raunstock, Jul 2012; posting-rights caution |
 | Convenience Store | Live video: ["Raunstock 2012 - Plan 17 / Rhyging - (Jaya the Cat - Convenience Store)"](https://youtube.com/watch?v=HEHkZsYRZWw) (KindPowder channel) | **Jaya the Cat cover**; joint Plan 17 / Rhyging reunion set, Raunstock, Jul 2012; posting-rights caution |
-| Devil in Boston | Live video title only: "Plan 17 @ Kingston KofC - Devil in Boston 7/22/05" on Josh's YouTube channel [@joshmk](https://www.youtube.com/@joshmk) (uploaded ~2015, read 2026-12-21) | **Unreleased original** (verified by Josh Kehoe, 2026-12-21); no release, library, or news-archive trace. Played live 22 Jul 2005, Kingston KofC tour kickoff |
+| Mr. Bobby | Printed two-set setlist (undated; provided by Josh Kehoe, 2026-12-22, `files/flyers2/IMG_0445.jpg`), Set 1 | No release/library trace; identity open — see [Verification](verification.md) Q66 |
+| Pub | Printed two-set setlist (undated, 2026-12-22), Set 1; also listed under "Covers" in handwritten rehearsal notes (`files/flyers2/IMG_0441.jpg`) | Apparently a cover (rehearsal-notes grouping); whose song is open — Q66 |
+| Journey | Handwritten rehearsal notes (2026-12-22), "Newer Shit" list, noted "(sloppy) ending" | Presumably a Journey cover — unconfirmed; posting-rights caution if so — Q66 |
+| Manu Chao | Handwritten rehearsal notes (2026-12-22), "Covers" list, crossed out | A Manu Chao cover, title unstated, apparently dropped — Q66 |
+| Bens Song / Josh Song / Chris Song | Handwritten rehearsal notes (2026-12-22), "New Songs" column | Working titles named for Ben Howe / Josh / Chris Johnson; what they became is open — Q66 |
+| Reggae Song | Handwritten practice plan, 30 Nov 2005 (`files/flyers2/IMG_0440.jpg`) | Working title; what it became is open — Q66 |
+| Devil in Boston | Live video title only: "Plan 17 @ Kingston KofC - Devil in Boston 7/22/05" on Josh's YouTube channel [@joshmk](https://www.youtube.com/@joshmk) (uploaded ~2015, read 2026-12-21) | **Unreleased original** (verified by Josh Kehoe, 2026-12-21); no release, library, or news-archive trace. Played live 22 Jul 2005, Kingston KofC tour kickoff; still in the rehearsal rotation in the undated handwritten notes ("vocals, speed" — provided 2026-12-22) |
 
 ## Early repertoire (band news archive, 2000–2002)
 
@@ -98,6 +104,7 @@ Early originals that survive on the shelved album (Josh's Music library): Skanki
 - **"Gangsters" is a Specials cover and "Convenience Store" is a Jaya the Cat cover** — played in the joint Plan 17 / Rhyging reunion set at Raunstock, Jul 2012 (KindPowder videos). Same caution.
 - **"Help" is a Beatles cover and "Bombshell" is an Operation Ivy cover** — confirmed by the band's own discography page listings ("Help (Beatles)," "Bombshell (Operation Ivy)") (Wayback Machine capture of `badlarryrec.tripod.com/music.htm`, 2004-08-24, read 2026-12-21). Same caution.
 - **"Bob Marley Jam" is the *Laying Awake* bonus track** (track 9, after the 8 listed tracks; verified by Josh Kehoe, 2026-12-22) — the closing Marley cover in *The Informer*'s 4 Mar 2004 review. Marley-derived; same posting-rights caution.
+- **"Pub" and a crossed-out Manu Chao cover** appear in the "Covers" column of Josh's handwritten rehearsal notes (provided 2026-12-22), alongside Op Ivy, "5446," "Date Rape," and "Rev Rock"; **"Journey"** in the same notes is presumably a Journey cover. Identities unconfirmed — see [Verification](verification.md) Q66. Same posting-rights caution.
 - **"Dylan," "Chester Copperpot," "18 Wheels of Justice"** — titles suggest possible references/covers; nothing confirms or denies. Still open.
 - Which titles are covers matters for YouTube/social posting rights — the caution applies to every cover above.
 
@@ -248,6 +255,17 @@ Steve and Jay who fuck shit up all the day;
 The mopo crew is comin after you, dont step with them what are ya new;
 So next time your in town you better watch out, cause Steve and Eric will fuck your ass without a doubt.
 
+
+## Setlist and rehearsal notes (provided by Josh Kehoe, 2026-12-22)
+
+**Printed two-set setlist** (undated, `files/flyers2/IMG_0445.jpg`) — a full-evening two-set format, presumably a headlining/bar set rather than a multi-band bill (inference; date/venue open, Q67):
+
+- **Set 1:** Just the Way, System, Mr. Bobby, Laying Awake, Pub, Kims Song, Rev Rock
+- **Set 2:** 5446, One Shot, Date Rape, Copperpot, Times, No Cause, Junky, 10 Beers
+
+**Handwritten rehearsal notes** (undated, `files/flyers2/IMG_0441.jpg`) sort the repertoire into **Laying Awake EP songs** (My 2 Cents crossed out, No Cause, System, Lessons, Laying Awake, Another Day, Mopo Mafia), **"Newer Shit"** (Kims Song, One Shot, Junkey [sic], Just the Way, 10 Beers, Journey, Devil in Boston, Copperpot), **Covers** (Op Ivy, 5446, Date Rape, Rev Rock, Manu Chao crossed out, Pub), and **New Songs** (Bens Song, Josh Song, Chris Song), with per-song work notes (vocals, endings, speed, tightening).
+
+**Practice plan, 30 Nov 2005** (`files/flyers2/IMG_0440.jpg`), headed "Practice 11/30 → 2006": jam with Eric; finish "Dylan"; lyrics/horns/structure on "Chorus Song"; work on "Reggae Song"; jam out new songs 2+3 from CD; work out old songs with Scott (Laying Awake, Just the Way); clean up Kims Song, One Shot, Junky, 10 Beers, Times; tighten covers for CD (5446, Rev Rock); write or cover an acoustic song. Next show noted: **Wed 7 Dec 2005, O'Brien's, Allston** — see [Shows](shows.md). This dates the *Don't Walk Away* writing/recording push to late 2005.
 
 ## Gaps
 

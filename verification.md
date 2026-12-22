@@ -109,6 +109,16 @@ Josh's personal YouTube channel [@joshmk](https://www.youtube.com/@joshmk) holds
 60. ~~**Laying Awake: 8 tracks or 10?**~~ — **answered 2026-12-22:** **8 listed tracks plus a 9th bonus track, "Bob Marley Jam"** (verified by Josh Kehoe) — the closing seven-minute Marley cover in *The Informer*'s 4 Mar 2004 review. The c.2004 press sheet's "10 song" count is off by one even counting the bonus track (press-kit puffery). See [Discography](discography.md), [Songs](songs.md).
 61. ~~**Was *We Rock, We Roll, We're Out of Control* released in 2002?**~~ — **answered 2026-12-22:** **not officially released** (verified by Josh Kehoe); the press bio one-sheet's "2002 LP" listing was press-kit puffery, and the news archive/discography-page account (finished Jan 2002, put to rest that April, unreleased) stands. See [Discography](discography.md).
 
+## From flyers/programs/notes batch (added 2026-12-22)
+
+62. **"Last Show EVER!!!" — 15 Apr 2005, Kingston K of C:** the flyer (with E-Guns) bills it as the band's last show, yet the band played the Emergenza semi two weeks later and for years after. Was a breakup planned then called off, was someone leaving, or was it pure billing hype? *Why:* a real turning point in the band's story either way. See [Shows](shows.md).
+63. ***Don't Walk Away* back cover lists 11 tracks — no "Revolution Rock":** was it an unlisted/bonus track on the CD (like "Bob Marley Jam" on *Laying Awake*), a late addition after printing, or a printing omission? *Why:* settles the album's canonical track listing. See [Discography](discography.md).
+64. **Glenburn, ME, 28 May 2006 venue:** flyer says Glenburn Fire House; your routing said West Glenburn Community Club. Same room, or did the show move? *Why:* tour record accuracy. See [Shows](shows.md).
+65. **20 Mar 2005:** Reserve flyer says Half Time Grille, Falmouth, MA (1–4 p.m., with The Emergency Guns); past-shows page says Sagamore, MA. Which town/venue, and did it happen as billed? See [Shows](shows.md).
+66. **Song identities from setlist/rehearsal notes:** What are "Mr. Bobby" and "Pub" (whose cover is Pub)? Is "Journey" a Journey cover, and which song? Which Manu Chao song was crossed out? What did Bens Song / Josh Song / Chris Song / Reggae Song become — album tracks, or dropped? *Why:* completes the song catalog and cover/rights list. See [Songs](songs.md).
+67. **Undated/venue-less items:** Where was the 29 May 2004 "Plan 17 Concert" ($8 tickets)? Did the 7 Dec 2005 O'Brien's show happen, and who else played? Which show is the printed two-set setlist from (date/venue)? See [Shows](shows.md), [Songs](songs.md).
+68. **Midnight Shakedown CD release, Sep 2006:** program says 8 Sep, your photos said 10 Sep — which is right? And where was it (the seafood-company sponsor list suggests a waterfront town)? See [Shows](shows.md).
+
 ## Answered by Josh Kehoe, 2026-12-21
 
 ### Wayback transcription (2026-12-21)

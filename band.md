@@ -79,6 +79,7 @@ Two photos of the band's merch table in 2006 — one outdoors (`files/merch/merc
 - **Shot glasses** with the band logo.
 - **Free demo CDs** ("gas money welcome" per the cardboard sign) and a **mailing-list signup sheet** on the table. (The sheet's handwritten email addresses are deliberately not republished.)
 - **Reserve merch** was sold from the same table (outdoor photo price sign), consistent with the two bands touring together in 2006 — see [Shows](shows.md), [Scene](scene.md).
+- **Merch price sign** (photo provided by Josh Kehoe, 2026-12-22, `files/flyers2/IMG_0439.jpg`): a hand-lettered board with **stickers $.50, patches $.50, pins $1.00**, *Laying Awake* $5, and a taped note "Reserve CD $5 / Plan 17 CD $5 / Both for $8" (the $8 scribbled over) — consistent with the 2006 merch-table prices above. Sticker designs visible include a flexing-figure "The Right to Bare Arms" plan17.net sticker and a car graphic; patches in the same black/white/purple logo variants.
 
 ## History timeline
 
