@@ -11,8 +11,8 @@ The roster below was **verified by Josh Kehoe, 2026-12-21**, with Ben Howe added
 | Josh Kehoe | Guitar | Also booking contact (`booking@plan17.net`) ([Bandmine](https://www.bandmine.com/plan17)) |
 | Steve "Moose" Moore | Vocals | |
 | Chris Johnson | Bass | |
-| Dan Marotta | Drums | Played drums on the *Laying Awake* EP |
-| Scott Cappellini | Drums | Played drums on *Don't Walk Away*. He is also "Skankin' Scott" from the early years — second lead vocalist, website builder, namesake of the band's first song (verified by Josh Kehoe, 2026-12-21; see era facts below). After Plan 17 he played in The Black Cheers and Stray Bullets (verified by Josh Kehoe, 2026-12-21) |
+| Dan Marotta | Drums | Played drums on the *Laying Awake* EP. His last show with the band was in spring/summer 2004 at Bridgewater State College, outside the DiNardo dorms; exact date unknown (**verified by Josh Kehoe, 2026-12-21**) |
+| Scott Cappellini | Drums | Played drums on *Don't Walk Away*; took over on drums after Dan Marotta's last show in spring/summer 2004 (verified by Josh Kehoe, 2026-12-21). He is also "Skankin' Scott" from the early years — second lead vocalist, website builder, namesake of the band's first song (verified by Josh Kehoe, 2026-12-21; see era facts below). After Plan 17 he played in The Black Cheers and Stray Bullets (verified by Josh Kehoe, 2026-12-21) |
 | Kim McCabe | Tenor saxophone | Former member; by winter 2006 at Connecticut College co-founding Great Skaught! ([Bandmine — Great Skaught!](https://www.bandmine.com/greatskaught)). Tenor sax per band history page (Wayback Machine capture of `badlarryrec.tripod.com/bios.htm`, 2004-05-01, read 2026-12-21) |
 | Michael "Gully" Gully-Santiago | Tenor saxophone | Joined winter 2003 (Wayback Machine capture of `badlarryrec.tripod.com/bios.htm`, 2004-05-01, read 2026-12-21) |
 | Jay Wolan | Trombone | Left May 2004 over creative differences; last shows at The Living Room and the Arts Barn; replaced by Ben Howe (site news 26 May 2004 — Wayback Machine capture of `badlarryrec.tripod.com/newsarchives.htm`, 2004-08-24, read 2026-12-21) |
@@ -22,7 +22,7 @@ The roster below was **verified by Josh Kehoe, 2026-12-21**, with Ben Howe added
 
 Other horn players also rotated in and out of the band on/off; their names are not yet recorded (verified by Josh Kehoe, 2026-12-21). Some are documented in the band news archive — see era facts below.
 
-Drummer-by-release is the only personnel-by-era fact established so far: Dan Marotta on the EP, Scott Cappellini on the album. Do not assume the full roster above played on either recording, or at any given show, without further confirmation.
+Drummer-by-release: Dan Marotta on the EP, Scott Cappellini on the album. The handover is now dated: Dan played his last show in spring/summer 2004 at Bridgewater State College, outside the DiNardo dorms (exact date unknown), and Scott took over on drums after that (verified by Josh Kehoe, 2026-12-21). Do not assume the full roster above played on either recording, or at any given show, without further confirmation.
 
 ## Era facts from the band news archive (2000–2003)
 
@@ -46,6 +46,7 @@ From `bios.htm` on the band's Tripod site (Wayback Machine captures of `badlarry
 - **Gully** joined on tenor sax in **winter 2003**.
 - **Mike Grant** — site news in **February 2003** introduced a new trumpeter, Mike Grant, 19, from Norwell. A Matt then joined on trumpet in **summer 2003** (history page) — presumably Matthew "Thew" Champney (inference) — and site news notes Matt was later sometimes introduced as "Mike" at shows. Whether Mike Grant and Matt/Champney are the same person, or Grant was a short-tenure trumpeter replaced by Champney, is **unresolved** — see [Verification](verification.md).
 - **May 2004 lineup:** Moose, Josh Kehoe, Chris Johnson, Dan Marotta, Jay Wolan (trombone), Kim McCabe (tenor sax), Gully (tenor sax), Matt (trumpet) — eight members, Dan still on drums.
+- **Dan Marotta's departure (spring/summer 2004):** Dan played his last show with the band in spring/summer 2004 at Bridgewater State College, outside the DiNardo dorms; the exact date is unknown. Scott Cappellini took over on drums after that (verified by Josh Kehoe, 2026-12-21).
 - **May–June 2004 trombone change:** **Jay Wolan left in May 2004** over creative differences (site news, 26 May 2004); his last shows were at The Living Room and the Arts Barn. **Ben Howe joined in June 2004** (site news, 11 Jun 2004) — from western MA / BU, he had already played Shrewsbury with the band and went full-time in late July 2004. (The history page's Aug 2004 update simply records Ben in the lineup.) Ben's tenure after 2004 is undocumented — see [Verification](verification.md).
 - Rich "Stach" Moore's tenure is still undocumented; he does not appear in the May 2004 lineup, suggesting he joined later or rotated in (inference).
 
@@ -64,7 +65,7 @@ From `bios.htm` on the band's Tripod site (Wayback Machine captures of `badlarry
 
 ## Unknowns (explicit gaps)
 
-- Member eras beyond the facts above: Stach Moore's tenure; Ben Howe's tenure after joining in June 2004; whether Mike Grant (trumpeter introduced Feb 2003) is Matthew "Thew" Champney or a separate short-tenure member; when Dan Marotta handed drums to Scott Cappellini (Dan was still drummer in May 2004); Kim McCabe's departure date (after May 2004, by winter 2006); full list of rotating horn players; Matty's surname.
+- Member eras beyond the facts above: Stach Moore's tenure; Ben Howe's tenure after joining in June 2004; whether Mike Grant (trumpeter introduced Feb 2003) is Matthew "Thew" Champney or a separate short-tenure member; Kim McCabe's departure date (after May 2004, by winter 2006); full list of rotating horn players; Matty's surname.
 - Full recording credits for the EP and album beyond the drummer-by-release fact above (none found online; liner-note photos pending from Josh — see [Discography](discography.md)).
 - Whether the Australian Josh Kehoe (Townsville/Brisbane jazz/school-music teacher) is a different person — he is; see [Ruled out](ruled-out.md).
 
