@@ -9,11 +9,11 @@ Song titles are documented online (table below), in the band's own news archive 
 | Title | Where documented | Duration | Notes |
 |---|---|---|---|
 | 10 Beers | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932); [OnlineRadioBox](https://Onlineradiobox.com/album/200893079-don't-walk-away) | 03:28 | |
-| 18 Wheels of Justice | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | 02:36 | Cover question open (see below) |
+| 18 Wheels of Justice | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | 02:36 | **Original** (verified by Josh Kehoe, 22 Dec 2026) |
 | 5446 | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | 03:50 | **Toots & the Maytals cover — confirmed** (verified by Josh Kehoe, 21 Dec 2026). Rights were purchased to print it on the CD only; that does **not** cover streaming/video/social posting (see below) |
-| Chester Copperpot | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | 03:26 | Cover question open |
+| Chester Copperpot | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | 03:26 | **Original** (verified by Josh Kehoe, 22 Dec 2026) |
 | Don't Walk Away | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932); [OnlineRadioBox](https://Onlineradiobox.com/album/200893079-don't-walk-away) | 04:37 | Album title track |
-| Dylan | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932); [OnlineRadioBox](https://Onlineradiobox.com/album/200893079-don't-walk-away) | 04:35 | Cover question open |
+| Dylan | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932); [OnlineRadioBox](https://Onlineradiobox.com/album/200893079-don't-walk-away) | 04:35 | **Original** (verified by Josh Kehoe, 22 Dec 2026); early working names "Chorus Song" and "Core-Us" (see below) |
 | Junky | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932); [OnlineRadioBox](https://Onlineradiobox.com/album/200893079-don't-walk-away) | 02:47 | Spelling as listed |
 | Just the Way | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | — | |
 | Kim's Song | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | — | Possibly about/for Kim McCabe — unproven; see [Members](members.md) |
@@ -37,10 +37,10 @@ Documented in Josh's Music library inventory, read 21 Dec 2026 with his permissi
 |---|---|---|
 | Intro | *Laying Awake* track 1 | Instrumental; noted in both Soundcheck's and *The Informer*'s *Laying Awake* reviews (press clippings provided by Josh Kehoe, 22 Dec 2026) |
 | My2Cents | *Laying Awake* track 2 | Spelling as in filename; singled out in Soundcheck magazine's *Laying Awake* review (Ari Weinkle, press clipping provided by Josh Kehoe, 22 Dec 2026) |
-| System | *Laying Awake* track 4 | **Geoff of Jaya the Cat guest vocals** (site news, 15 May 2003) |
+| System | *Laying Awake* track 4 | **Geoff of Jaya the Cat guest vocals** (site news, 15 May 2003; verified by Josh Kehoe, 22 Dec 2026) |
 | Lessons | *Laying Awake* track 5; also live sets | In live sets by Jan 2005 file dates |
 | Laying Awake | *Laying Awake* track 6 | EP title track |
-| Another Day | *Laying Awake* track 7; also live sets | **Geoff of Jaya the Cat guest vocals** (site news, 15 May 2003) |
+| Another Day | *Laying Awake* track 7; also live sets | **Geoff of Jaya the Cat guest vocals** (site news, 15 May 2003; verified by Josh Kehoe, 22 Dec 2026) |
 | Mopo Mafia | *Laying Awake* track 8; also *Live @ Priority* (2002) | Live clip from The Living Room was linked on the band's site (links dead when captured); described as a hometown-friends shout-out in *The Informer* (Univ. of Hartford), 4 Mar 2004 (press clipping provided by Josh Kehoe, 22 Dec 2026) |
 | Bob Marley Jam | *Laying Awake* bonus track 9 (verified by Josh Kehoe, 22 Dec 2026); Josh's library EP folder | **Bonus track after the 8 listed tracks** — the closing seven-minute Bob Marley cover described in *The Informer*'s 4 Mar 2004 review. Marley-derived jam/cover; posting-rights caution applies. The c.2004 press sheet's "10 song" count is off by one even with the bonus track — see [Verification](verification.md) Q60 (answered) |
 | Skippin' School | Shelved album track 5; also *Live @ Priority* (2002) | Also a shelved-album working title (news archive) |
@@ -52,9 +52,9 @@ Documented in Josh's Music library inventory, read 21 Dec 2026 with his permissi
 | Bombshell | *Live @ Priority* (2002) | **Operation Ivy cover — confirmed** by the band's discography page listing; crowd-on-stage moment at the Priority battle (news archive, 4/8/2002); posting-rights caution |
 | Shaws | Live @ Priority (rejects) | |
 | Junky Rap | Other Studio Stuff | Companion/variant of "Junky" presumed — unconfirmed |
-| Chorus Song | New Demos (2006); handwritten practice plan, 30 Nov 2005 ("lyrics + horns + structure on 'Chorus song'") | Working title, still being finished in late 2005; meaning/what it became unconfirmed |
+| Chorus Song | New Demos (2006); handwritten practice plan, 30 Nov 2005 ("lyrics + horns + structure on 'Chorus song'") | **Early working name for "Dylan"** (verified by Josh Kehoe, 22 Dec 2026); still being finished in late 2005 |
 | Borrowed Time | Live @ The Middle East (2006) | |
-| Core-Us | RM rough mixes ("Core-Us FM1") | Title meaning unconfirmed |
+| Core-Us | RM rough mixes ("Core-Us FM1") | **Early working name for "Dylan"** (verified by Josh Kehoe, 22 Dec 2026) |
 | 18 Beers | RM rough mixes ("18 beers FM1") | Possibly a mashup/working title — unconfirmed |
 | Hedgecore | Live at Madison Arts Barn | **Operation Ivy cover — confirmed** by Josh's filename "Hedgecore (op ivy)"; posting-rights caution |
 | Badfish | Live @ The Middle East (2006) | **Sublime cover — confirmed** (verified by Josh Kehoe, 21 Dec 2026); posting-rights caution |
@@ -102,7 +102,8 @@ Confirmed covers (detail in the tables above; **posting-rights caution applies t
 - **Operation Ivy:** "Hedgecore," "Bombshell," plus early covers "Yellin in My Ear" and "Knowledge" (news archive, 2000–2001) and a further Op Ivy cover worked up Nov 2001, title unstated.
 - **Sublime:** "Badfish," "Date Rape." **Against Me!:** "Sink Florida Sink." **The Beatles:** "Help." **Bob Marley:** "Bob Marley Jam" (*Laying Awake* bonus track 9).
 - **Darkbuster:** "Or" (live, 2003), "Pub" (live only). **Manu Chao:** "Mr. Bobby" (live only). **The Specials:** "Gangsters" (Raunstock 2012). **Jaya the Cat:** "Convenience Store" (Raunstock 2012).
-- **Unconfirmed:** "Journey" (rehearsal notes — presumably a Journey cover, which song open, Q66); "Dylan," "Chester Copperpot," and "18 Wheels of Justice" — titles suggest possible references/covers, nothing confirms or denies (Q11).
+- **Unconfirmed:** "Journey" (rehearsal notes — presumably a Journey cover, which song open, Q66).
+- **Originals, not covers:** "Dylan" (early working names "Chorus Song" / "Core-Us"), "Chester Copperpot," and "18 Wheels of Justice" are Plan 17 originals (verified by Josh Kehoe, 22 Dec 2026; Q11/Q39 answered).
 
 ## Lyrics — *Laying Awake* booklet (provided by Josh Kehoe, 22 Dec 2026)
 
@@ -261,7 +262,7 @@ So next time your in town you better watch out, cause Steve and Eric will fuck y
 
 **Handwritten rehearsal notes** (undated, `files/flyers2/IMG_0441.jpg`) sort the repertoire into **Laying Awake EP songs** (My 2 Cents crossed out, No Cause, System, Lessons, Laying Awake, Another Day, Mopo Mafia), **"Newer Shit"** (Kims Song, One Shot, Junkey [sic], Just the Way, 10 Beers, Journey, Devil in Boston, Copperpot), **Covers** (Op Ivy, 5446, Date Rape, Rev Rock, Manu Chao crossed out, Pub), and **New Songs** (Bens Song, Josh Song, Chris Song), with per-song work notes (vocals, endings, speed, tightening).
 
-**Practice plan, 30 Nov 2005** (`files/flyers2/IMG_0440.jpg`), headed "Practice 11/30 → 2006": jam with Eric; finish "Dylan"; lyrics/horns/structure on "Chorus Song"; work on "Reggae Song"; jam out new songs 2+3 from CD; work out old songs with Scott (Laying Awake, Just the Way); clean up Kims Song, One Shot, Junky, 10 Beers, Times; tighten covers for CD (5446, Rev Rock); write or cover an acoustic song. Next show noted: **Wed 7 Dec 2005, O'Brien's, Allston** — see [Shows](shows.md). This dates the *Don't Walk Away* writing/recording push to late 2005.
+**Practice plan, 30 Nov 2005** (`files/flyers2/IMG_0440.jpg`), headed "Practice 11/30 → 2006": jam with Eric; finish "Dylan"; lyrics/horns/structure on "Chorus Song" (an early working name for "Dylan" — verified by Josh Kehoe, 22 Dec 2026, as was "Core-Us"); work on "Reggae Song"; jam out new songs 2+3 from CD; work out old songs with Scott (Laying Awake, Just the Way); clean up Kims Song, One Shot, Junky, 10 Beers, Times; tighten covers for CD (5446, Rev Rock); write or cover an acoustic song. Next show noted: **Wed 7 Dec 2005, O'Brien's, Allston** — see [Shows](shows.md). This dates the *Don't Walk Away* writing/recording push to late 2005.
 
 ## Gaps
 
