@@ -60,6 +60,10 @@ Documented in Josh's Music library inventory, read 2026-12-21 with his permissio
 | Badfish | Live @ The Middle East (2006) | **Sublime cover — confirmed** (verified by Josh Kehoe, 2026-12-21); posting-rights caution |
 | Date Rape | Live at Madison Arts Barn 2; Live @ The Middle East (2006) | **Sublime cover — confirmed** (verified by Josh Kehoe, 2026-12-21); posting-rights caution |
 | Sink Florida Sink | Live @ The Middle East (2006) | **Against Me! cover — confirmed** (verified by Josh Kehoe, 2026-12-21); posting-rights caution |
+| The Fear | Live video: ["Plan 17: The Fear Live"](https://youtube.com/watch?v=-2i8o5MTBSI) (jonchowe channel), Paradise Lounge, Boston, Jan 2008 | Played live Jan 2008; no release or library trace found yet |
+| White Man In Hammersmith Palais | Live video: ["Plan 17 playing White Man In Hammersmith live at Banner Fest 2010"](https://youtube.com/watch?v=dMD-30-U5bE) (rhyginglive channel) | **Clash cover**; played at the Bannerfest reunion, Hanson, 14 Aug 2010; posting-rights caution |
+| Gangsters | Live video: ["Raunstock 2012 - Plan 17 / Rhyging - (The Specials - Gangsters)"](https://youtube.com/watch?v=P-6XVa4-nVE) (KindPowder channel) | **Specials cover**; joint Plan 17 / Rhyging reunion set, Raunstock, Jul 2012; posting-rights caution |
+| Convenience Store | Live video: ["Raunstock 2012 - Plan 17 / Rhyging - (Jaya the Cat - Convenience Store)"](https://youtube.com/watch?v=HEHkZsYRZWw) (KindPowder channel) | **Jaya the Cat cover**; joint Plan 17 / Rhyging reunion set, Raunstock, Jul 2012; posting-rights caution |
 | Devil in Boston | Live video title only: "Plan 17 @ Kingston KofC - Devil in Boston 7/22/05" on Josh's YouTube channel [@joshmk](https://www.youtube.com/@joshmk) (uploaded ~2015, read 2026-12-21) | **Unreleased original** (verified by Josh Kehoe, 2026-12-21); no release, library, or news-archive trace. Played live 22 Jul 2005, Kingston KofC tour kickoff |
 
 ## Early repertoire (band news archive, 2000–2002)
@@ -89,6 +93,8 @@ Early originals that survive on the shelved album (Josh's Music library): Skanki
 - **"Hedgecore" is an Operation Ivy cover** — confirmed by Josh's filename "Hedgecore (op ivy)" (live recording). Same caution.
 - **"Should I Stay Or Should I Go"** (Clash) is on the shelved album track listing. Same caution.
 - **"Badfish" and "Date Rape" are Sublime covers; "Sink Florida Sink" is an Against Me! cover** — confirmed (verified by Josh Kehoe, 2026-12-21). All appear in live recordings. Same posting-rights caution.
+- **"White Man In Hammersmith Palais" is a Clash cover** — played at the Bannerfest reunion, Hanson, 14 Aug 2010 (rhyginglive video). Same caution.
+- **"Gangsters" is a Specials cover and "Convenience Store" is a Jaya the Cat cover** — played in the joint Plan 17 / Rhyging reunion set at Raunstock, Jul 2012 (KindPowder videos). Same caution.
 - **"Help" is a Beatles cover and "Bombshell" is an Operation Ivy cover** — confirmed by the band's own discography page listings ("Help (Beatles)," "Bombshell (Operation Ivy)") (Wayback Machine capture of `badlarryrec.tripod.com/music.htm`, 2004-08-24, read 2026-12-21). Same caution.
 - **Title-suggested only, still unconfirmed:** "Bob Marley Jam" (in Josh's library EP folder but not on the EP listing). See [Verification](verification.md).
 - **"Dylan," "Chester Copperpot," "18 Wheels of Justice"** — titles suggest possible references/covers; nothing confirms or denies. Still open.
