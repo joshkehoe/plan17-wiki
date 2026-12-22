@@ -86,6 +86,14 @@ Consolidated, deduplicated from all four research passes (2026-12-21), updated t
 
 53. ~~**Emergenza Paradise semi-final date**~~ — **answered 2026-12-21:** Josh confirmed the semi was **1 May 2005**, as the past-shows page had it; the Emergenza recap's Week 2 framing (which suggested Sun 8 May) was the source of the doubt. Semi bill: Ginsko Method / Plan 17 / Inner Self Lost / Fleshpetal / Mars Hill / Suspect / Sin City Chainsaw / Skin. See [Shows](shows.md).
 
+## From YouTube findings (added 2026-12-21)
+
+Josh's personal YouTube channel [@joshmk](https://www.youtube.com/@joshmk) holds 3 Plan 17 live clips uploaded ~2015 (titles/views read 2026-12-21; individual URLs/descriptions not yet recovered — pending a live-browser check of the channel Videos tab, which should also confirm total video count and exact upload dates). A broad YouTube search found no other Plan 17 videos on other channels and no Topic channel, correcting this wiki's earlier "no YouTube presence" claim — see [Online presence](online-presence.md).
+
+54. ~~**"Devil in Boston" identity**~~ — **Answered 2026-12-21:** unreleased original (verified by Josh Kehoe). See [Songs](songs.md).
+55. ~~**Harpers Ferry clip year**~~ — **Answered 2026-12-21:** the clip is from 2005, the 31 Jul 2005 tour finale; title year is a typo (verified by Josh Kehoe). See [Shows](shows.md).
+56. **Instigators clips on Josh's channel:** [@joshmk](https://www.youtube.com/@joshmk) also holds "The Instigators Live on 95.9 WATD" and "The Instigators - Who Cares" (uploaded ~2019), plus "Kicked In The Head Reunion @ Great Scott - 2017." Are the Instigators clips Josh's own band (see Q4 — the Plymouth, MA Instigators (US) bassist listing)? *Why:* settles Q4 and whether a later project belongs in the wiki.
+
 ## Answered by Josh Kehoe, 2026-12-21
 
 ### Wayback transcription (2026-12-21)

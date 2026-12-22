@@ -40,5 +40,6 @@ Full source list for this wiki, researched 2026-12-21, plus the band news archiv
 | Bandmine — Seal Man Investigation | https://www.bandmine.com/sealmaninvestigation | Connections-list mention |
 | Moral Decline band page | https://to.punkrockdemo.com/bands/moraldecline/index.php | Shared-stage claim (Orlando, FL) |
 | JamBase — Plan 17 | https://www.jambase.com/band/plan-17 | Possible match only; identity unchecked |
+| YouTube — Josh Kehoe's channel @joshmk | https://www.youtube.com/@joshmk | 3 Plan 17 live clips uploaded ~2015 (titles/views read 2026-12-21; individual URLs/descriptions pending live-browser check): Kingston KofC 22 Jul 2005 "One Shot" + "Devil in Boston" (undocumented title) + Reserve same show; Harpers Ferry "Times" (title year 2015, evidently 2005 finale — inference). Also 2 Instigators clips, Kicked In The Head Reunion @ Great Scott 2017. Broad YouTube search same day: no other Plan 17 videos, no Topic channel |
 
 Sources for ruled-out same-name acts are listed on [Ruled out](ruled-out.md). Negative searches (platforms/press with no trace) are summarized on [Online presence](online-presence.md) and [Scene](scene.md).

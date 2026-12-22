@@ -60,6 +60,7 @@ Documented in Josh's Music library inventory, read 2026-12-21 with his permissio
 | Badfish | Live @ The Middle East (2006) | **Sublime cover — confirmed** (verified by Josh Kehoe, 2026-12-21); posting-rights caution |
 | Date Rape | Live at Madison Arts Barn 2; Live @ The Middle East (2006) | **Sublime cover — confirmed** (verified by Josh Kehoe, 2026-12-21); posting-rights caution |
 | Sink Florida Sink | Live @ The Middle East (2006) | **Against Me! cover — confirmed** (verified by Josh Kehoe, 2026-12-21); posting-rights caution |
+| Devil in Boston | Live video title only: "Plan 17 @ Kingston KofC - Devil in Boston 7/22/05" on Josh's YouTube channel [@joshmk](https://www.youtube.com/@joshmk) (uploaded ~2015, read 2026-12-21) | **Unreleased original** (verified by Josh Kehoe, 2026-12-21); no release, library, or news-archive trace. Played live 22 Jul 2005, Kingston KofC tour kickoff |
 
 ## Early repertoire (band news archive, 2000–2002)
 
