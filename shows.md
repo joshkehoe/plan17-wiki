@@ -2,9 +2,9 @@
 
 See also: [Band](band.md) · [Scene](scene.md) · [Verification](verification.md)
 
-The core show history below comes from the band's own **past-shows page** (`pastshows.html`, Wayback Machine capture 2005-11-26, read 2026-12-21), which lists shows from 23 Dec 2001 through 23 Nov 2005 — roughly 100 shows — supplemented by the band's news archive (plan17.net posts, provided by Josh Kehoe 2026-12-21), 14 show flyers Josh provided the same day (saved in `files/flyers/`, cited by filename), site news pages (Wayback Machine captures of `badlarryrec.tripod.com/newsarchives.htm`, `index2.htm`, and `shows.htm`, read 2026-12-21), and online listings. Anecdotes from the past-shows page are paraphrased. **Source date errors exist and are flagged, not silently corrected** — notably three different shows dated 15 Aug 2003, and Priority battle finals dated before the heats in April 2002.
+The core show history below comes from the band's own **past-shows page** (`pastshows.html`, Wayback Machine capture 2005-11-26, read 2026-12-21), which lists shows from 23 Dec 2001 through 23 Nov 2005 — roughly 100 shows — supplemented by the band's news archive (plan17.net posts, provided by Josh Kehoe 2026-12-21), 14 show flyers and one venue chalkboard photo Josh provided the same day (saved in `files/flyers/`, cited by filename), site news pages (Wayback Machine captures of `badlarryrec.tripod.com/newsarchives.htm`, `index2.htm`, and `shows.htm`, read 2026-12-21), and online listings. Anecdotes from the past-shows page are paraphrased. **Source date errors exist and are flagged, not silently corrected** — notably three different shows dated 15 Aug 2003, and Priority battle finals dated before the heats in April 2002.
 
-Conventions: posts announcing future shows are labeled **planned/booked**; posts and the past-shows page reporting past shows are labeled **played** (band-reported); flyers prove a show was **billed**, not that it took place as billed. Phone numbers printed on flyers are not republished here. Fan-database entries ([Concert Archives](https://www.concertarchives.org/bands/plan-17)) are leads; that page merges this band with a current Mexican banda of the same name — its 2026 Mexico dates are not Plan 17 (Boston); see [Ruled out](ruled-out.md).
+Conventions: posts announcing future shows are labeled **planned/booked**; posts and the past-shows page reporting past shows are labeled **played** (band-reported); flyers prove a show was **billed**, not that it took place as billed; a venue chalkboard photo likewise proves the night's billed lineup. Phone numbers printed on flyers are not republished here. Fan-database entries ([Concert Archives](https://www.concertarchives.org/bands/plan-17)) are leads; that page merges this band with a current Mexican banda of the same name — its 2026 Mexico dates are not Plan 17 (Boston); see [Ruled out](ruled-out.md).
 
 ## 2001–2002
 
@@ -117,11 +117,12 @@ The band's own after-the-fact past-shows page (capture 2005-11-26) lists a **dif
 
 ## 2006–2008 and after
 
-The past-shows page ends in Nov 2005; later shows rest on listings and MySpace:
+The past-shows page ends in Nov 2005; later shows rest on listings, MySpace, and one venue chalkboard photo Josh provided:
 
 | Date | Venue | City | Bill | Confidence / source |
 |---|---|---|---|---|
 | Summer 2006 | Second East Coast tour | East Coast | Routing undocumented | Band-supplied ([Bandmine](https://www.bandmine.com/plan17)) |
+| 29 Jul 2006 | Bill's Bar and Lounge | Boston, MA (likely — Bill's Bar was a Lansdowne St venue; inference) | Sweet Fist / Elephant House / Captain Cut Throat / Plan 17; 18+, $10 cover, per the venue chalkboard ("TONIGHT @ Bill's"). First dated show after the past-shows page ends (Nov 2005) documented by a primary source, and inside the active-through-2007/8 window. Sweet Fist also shared the 23 Nov 2005 Middle East Downstairs bill (as "Sweetfist" — see 2005 above) | Billed (photo `bills-bar-2006-07-29.jpg`, provided and dated by Josh Kehoe, 2026-12-21) |
 | 15 Dec 2006 | The Middle East | Cambridge, MA | Sweetfist / Plan 17 / Roots of Creation | Likely ([Concert Archives](https://www.concertarchives.org/bands/plan-17)) |
 | 18 Feb 2007 | Massasoit Elks Lodge No. 129 ("Hardcore Stadium") | Cambridge, MA | Darkbuster / The Pug Uglies / The Welch Boys / Plan 17 | **Likely:** latest dated show found; inside the active window (~2007/8, verified by Josh Kehoe, 2026-12-21) but resting on this fan-database listing alone |
 | 20 Jan 2008 | Paradise Lounge | Boston, MA | Upcoming show listed on MySpace; band still active into 2008 | Listed as upcoming (Wayback Machine capture of `myspace.com/plan17`, Jan 2008); whether it took place is unconfirmed |
@@ -154,7 +155,7 @@ The best-documented stretch of the band's career, now with exact dates from the 
 
 From the [Bandmine bio](https://www.bandmine.com/plan17), now largely corroborated by the past-shows page, flyers, and news archive:
 
-- **Venues:** local VFW shows early on; later The Middle East (upstairs and downstairs), The Paradise Rock Club, Harpers Ferry, Bills Bar, and The Avalon. Middle East, Paradise, Avalon, and Harpers Ferry (31 Jul 2005 tour stop) are all corroborated above; Bills Bar still rests on the bio alone. No evidence was found that Plan 17 played T.T. the Bear's Place or appeared on WFNX — do not claim either without a source.
+- **Venues:** local VFW shows early on; later The Middle East (upstairs and downstairs), The Paradise Rock Club, Harpers Ferry, Bills Bar, and The Avalon. Middle East, Paradise, Avalon, and Harpers Ferry (31 Jul 2005 tour stop) are all corroborated above; Bills Bar is now corroborated too, by the venue chalkboard photo dated 29 Jul 2006 (photo provided and dated by Josh Kehoe, 2026-12-21 — see 2006–2008 above). No evidence was found that Plan 17 played T.T. the Bear's Place or appeared on WFNX — do not claim either without a source.
 - **Shared stages claimed:** Catch 22, Big D and the Kids Table, The Toasters, Kicked in the Head, ASOB (Arrogant Sons of Bitches), The Stray Bullets, Mass Hysteria, Beat Soup. **All are now dated:** Beat Soup (Jarrod's, Attleboro, 30 May 2002), Kicked in the Head (Knights of Columbus, Braintree, 12 Jul 2002), Catch 22 (BSC, 11 Dec 2002), The Stray Bullets (Jarrod's 30 May 2002 and Gallery Cafe 15 Jan 2003), The Toasters + Big D (The Living Room, Providence, 8 Feb 2003; Toasters again 1 Aug 2003 and Pearl Street, Northampton, 13 Sep 2003), Mass Hysteria (Gallery Cafe, 9 Jul 2003), and ASOB (Hawks Nest, Hartford, CT, with Big D, Infamous Jake, and Sixteenth Floor — past-shows page dates it 15 Aug 2003, one of three shows carrying that date, so the exact date is a probable source error; bill and venue as listed).
 
 ## Tours
