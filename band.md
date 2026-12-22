@@ -68,6 +68,18 @@ Josh's press-kit folder (clippings saved in `files/press/`, paraphrased here) do
 - **The Informer** (University of Hartford student paper), 4 Mar 2004: "Plan 17 Does Boston Ska Right" by Jason Meiser, a *Laying Awake* review framing the band as DIY/independent-retailer distributed, with a Bosstones-meets-Catch-22 sound (`files/press/uha-informer-2004-03-04.jpg`) — see [Discography](discography.md).
 - No interviews or lyrics were found online (the site's lyrics page was never archived). See [Songs](songs.md) for title-level evidence only.
 
+## Merch (2006 merch-table photos, provided by Josh, 2026-12-22)
+
+Two photos of the band's merch table in 2006 — one outdoors (`files/merch/merch-table-2006-outdoor.jpg`), one indoors (`files/merch/merch-table-2006-indoor.jpg`) — document the 2006 merch lineup and prices:
+
+- **T-shirts, $10** — black shirt with a white horn-section design lettered "PLAN 17 / Boston Ma."; a second design with a group-photo-style band image (indoor photo signs it as the "group pic" shirt).
+- **Trucker hats, $8** — green-and-white mesh hats lettered "PLAN 17 — Down here its our time..." (the same slogan as the shirt Josh wore in the 1 Jun 2006 tour bar photo — see [Shows](shows.md)).
+- **Pins, $1**, and **patches** with the Plan 17 logo in black, white, and purple variants.
+- ***Laying Awake* CDs, $5 each or 2 for $8** (indoor photo sign) — see [Discography](discography.md).
+- **Shot glasses** with the band logo.
+- **Free demo CDs** ("gas money welcome" per the cardboard sign) and a **mailing-list signup sheet** on the table. (The sheet's handwritten email addresses are deliberately not republished.)
+- **Reserve merch** was sold from the same table (outdoor photo price sign), consistent with the two bands touring together in 2006 — see [Shows](shows.md), [Scene](scene.md).
+
 ## History timeline
 
 | When | What | Confidence / source |
