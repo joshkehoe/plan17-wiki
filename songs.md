@@ -101,6 +101,154 @@ Early originals that survive on the shelved album (Josh's Music library): Skanki
 - **"Dylan," "Chester Copperpot," "18 Wheels of Justice"** — titles suggest possible references/covers; nothing confirms or denies. Still open.
 - Which titles are covers matters for YouTube/social posting rights — the caution applies to every cover above.
 
+## Lyrics — *Laying Awake* booklet (provided by Josh Kehoe, 2026-12-22)
+
+Transcribed from Josh's photos of the CD booklet (`files/albums/laying-awake-lyrics-booklet.jpg`). Original spelling and punctuation preserved as printed, including typos; line breaks follow the booklet's semicolons. "Intro" (track 1, instrumental) and the bonus "Bob Marley Jam" (track 9) have no printed lyrics.
+
+### My2Cents
+
+Every time I open my mouth I say something dumb;
+I don't really care im just having lots of fun;
+When you tell me shut up I just say fuck you;
+I'll say what I want and theres nothing you can do
+
+### No Cause for Concern
+
+You see I've never cared much about anything;
+been put in jail for doing lots of stupid things;
+I slept to much in school but i still did good;
+I did much better, much better than i thought i would;
+No, Couse for Concern; A lesson, you will learn;
+No matter, what its about; It'll work itself out;
+I notice stressed out people i see them on the street;
+Like a thousand fighting ants who wont admit defeat;
+They say I'm to young and too naive;
+But I won't end up like them and thats what i believe;
+I don't know whats goin on...
+The only worry I have is what are we doing tonight;
+What are we doin chris? What eva feels right;
+We can go to the beach or to priority;
+Whatever it all sounds fine to me.
+
+### System
+
+It is really hard for others to see that the system works you and not just me;
+It works against you for everything you've got
+Shit that dont matter, shit like smokin pot;
+Livin in this world are we really free cause you cant open every door with a single key;
+So I sit and contimplate as i try to relate
+All these things that i hate so i try to escape;
+Once source! Full Force; We cant keep living on the same course;
+To Night! We'll Fight; Were all buring in the same light;
+So the actions in my mind make up a fraction of the time that it took to write this rhyme that kept me from going blind;
+So I sit here in the chair while I crack another beer cause when you just dont care is when the time will disapear;
+But the time for change has come recognize where your from you know what unity is but something must be done;
+If Unity is your goal take part and play the role were all different people with that buring in our soul;
+Theres nothing you can do when a cop in your face no matter how hard you try they'll always win the race.
+
+### Lessons
+
+i know its hard don't let things bother you;
+They get you confused and you don't know what to do;
+Just calm down, chillout, relax its all good;
+Listen to some music it'll put you in a better mood;
+I know that when I hit stuff it doesn't change a thing;
+But sometimes I gotta vent and I'll hit anything;
+You would think by now I would have learned my lesson
+But into the heat of the moment i can't control my aggression.
+Shits gonna get in the way but you got to learn to cope;
+When everythings against you keep searching for that hope;
+Life is like a radio wave full of its ups and downs;
+But when you listen to the signal it makes one complete sound;
+So listen up people to what we have to say;
+cause you you dont normally hear this shit every single day;
+Just tryin to show you that how I feel is real;
+It helps me get by everyday this is how I deal;
+Im bound to the surounding sound comin from the underground;
+I'll always stick around cause the impacts so profound;
+Keepin the roots intact you know thats where its found;
+The fact is drunk or sober my words never stumble around;
+Round up and down with these words I've been crowned;
+Unheard until now cause its never been allowed;
+So listen up people to what we have to say;
+Cause if you dont then the price is yours to pay.
+
+### Laying Awake
+
+This songs about...Trying to free your mind as you sit and unwind;
+Listening to the reggae music whats keepin ya from goin blind;
+I bet you know what I mean when you get all that clutter in your head;
+You probably wanna do the same and just go to bed;
+But you see Im different I gotta figure it out;
+Cause when its in my head I just wanna shout 234;
+Always over analyzing everything thats in sight;
+Like a helicopter of war in the middle of its flight;
+Looking down from above over this starlit cove;
+Seeing a totally different show in my eyes the picture grows;
+Walking through the house of mirrors do you see what I see;
+Or is it something different cause we all can be decieved;
+One or more ways and thats all there is to say;
+So will you sit at the game of chess or will you walk away;
+So choose for yourself don't let them make the choice;
+Stand up for yourself and speak your own voice;
+A disneyland spectacle full of neon lights;
+Hits you in the eyes and blinds you in the night;
+Flashy facade full of bright lies;
+With greedy hands that reach for the skys;
+Heavens owned by preachers of the fucking future;
+People on the streets won't hesitate ta shootcha;
+Armageddeon is slowly on its way;
+And ya know its gettin closer with every passing day;
+Fuck this shit I'm getting outta here;
+All the thoughts in my mind I wana make them disappear;
+Im gonna Leave town just gonna get up and go;
+The place I'm headed for no one else will know.
+
+### Another Day
+
+Same old shit just another fuckin day;
+it seems like everythings getting to be this way;
+When shits not workin out man I create these songs;
+This is my escape plan and nothing will go wrong;
+Hand on the pen just writing things down;
+This is what helps me to this fucking town;
+Clearing my mind taking me to a better place;
+Where everythings in unity and nothing gos to waste;
+Forget the norm go it alone;
+Your life is yours your mind is your own;
+Life sucks in the structure they provide;
+Got to find a whole in the structure so we can survive;
+Just another day and the same old shit;
+It seems like everythings being broken bit by bit;
+It seems like in my mind that theres nothing more to say;
+Besides the fact that I got laid off today;
+Not only that but a ticket on my windshield;
+Took it off got inside and then I turned the wheel;
+Now im headed home to deal with the insurance and the rent;
+But at least when im with my friends then my time is well spent;
+Same old shit just another fuckin day;
+It seems like everythings getting to be this way;
+The more I work the less I get paid;
+Between the boss and the taxes it all gets takin away;
+Not only that but a ticket on my windshield;
+Took it off got inside and then I turned the wheel;
+Now im headed home to deal with the insurance and the rent;
+But at least when im with my friends then my time is well spent.
+
+### Mopo Mafia
+
+Remember chillin playin in the hood, man those days we're so good;
+Livin in mopo was always fun, I remember those days me and the boys would run;
+Down the street hidin from the cops, playin basketball and they'd always stop;
+In the middle of the goddamn street, why the hell were they always stairing at me;
+Comin After you, Mopo Mafia! Whachya gonna do? Mopo Mafia!
+Drivin around in all black cars, me and my crew own all the bars;
+We got Banner and Wood gettin high in the hood,
+Steve and Jay who fuck shit up all the day;
+The mopo crew is comin after you, dont step with them what are ya new;
+So next time your in town you better watch out, cause Steve and Eric will fuck your ass without a doubt.
+
+
 ## Gaps
 
-Full track durations unknown; no lyrics found online — a lyrics page existed on the band's site (`lyrics.htm`) but was never archived by Wayback, so lyrics are unrecoverable from that source (an earlier lyrics page on plan17.net is mentioned in the band news archive, 2/2/2001). Live setlists are partially documented by the library's live recordings (see [Discography](discography.md)). Josh's hi8 archive and physical CDs remain likely better sources than the web for the rest.
+Full track durations unknown; *Laying Awake* lyrics are now transcribed from the CD booklet Josh provided 2026-12-22 (see Lyrics section above); no lyrics were found online — a lyrics page existed on the band's site (`lyrics.htm`) but was never archived by Wayback (an earlier lyrics page on plan17.net is mentioned in the band news archive, 2/2/2001), and lyrics for other releases/songs remain undocumented. Live setlists are partially documented by the library's live recordings (see [Discography](discography.md)). Josh's hi8 archive and physical CDs remain likely better sources than the web for the rest.

@@ -24,6 +24,8 @@ Other horn players also rotated in and out of the band on/off; their names are n
 
 Drummer-by-release: Dan Marotta on the EP, Scott Cappellini on the album. The handover is now dated at both ends: Dan played his last show in spring/summer 2004 at Bridgewater State College, outside the DiNardo dorms (exact date unknown), and Scott's first show drumming for the band was the Middle East Emergenza first round, 12 Mar 2005 (both verified by Josh Kehoe, 2026-12-21). Who drummed the late-2004 shows in between is unknown — see Unknowns below and [Verification](verification.md) Q57. Do not assume the full roster above played on either recording, or at any given show, without further confirmation.
 
+*Laying Awake* booklet credits (photos provided by Josh Kehoe, 2026-12-22) list a seven-piece recording lineup — Moose, Josh Kehoe, Chris Johnson, Dan Marotta, Kim McCabe, Jay Wolan, and Gully — with **no trumpet credited**, so Matthew "Thew" Champney does not play on the EP (consistent with a Matt joining on trumpet in summer 2003, after the 10–11 May 2003 sessions). Geoff of Jaya the Cat is credited with "Beer Drinking and Vocals" on tracks 3, 6, and 9; Josh also plays organ on tracks 5, 6, and 9, and Dan/Moose/Jay play hand drums on tracks 2 and 9. See [Discography](discography.md).
+
 ## Era facts from the band news archive (2000–2003)
 
 From the band's own plan17.net news posts (provided by Josh Kehoe 2026-12-21; years inferred from post sequence):
