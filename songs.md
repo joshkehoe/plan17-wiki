@@ -42,7 +42,7 @@ Documented in Josh's Music library inventory, read 2026-12-21 with his permissio
 | Laying Awake | *Laying Awake* track 6 | EP title track |
 | Another Day | *Laying Awake* track 7; also live sets | **Geoff of Jaya the Cat guest vocals** (site news, 15 May 2003) |
 | Mopo Mafia | *Laying Awake* track 8; also *Live @ Priority* (2002) | Live clip from The Living Room was linked on the band's site (links dead when captured); described as a hometown-friends shout-out in *The Informer* (Univ. of Hartford), 4 Mar 2004 (press clipping provided by Josh Kehoe, 2026-12-22) |
-| Bob Marley Jam | Josh's library *Laying Awake* folder, 9th track | **Not on the EP's 8-track listing** (band discography page) — origin undocumented; title suggests a Marley-derived jam/cover, unconfirmed; rights caution until Josh confirms. *The Informer*'s 4 Mar 2004 review describes *Laying Awake*'s last track as a seven-minute Bob Marley cover — possibly this track (inference); the c.2004 press sheet calls the CD 10 songs vs. the 8-track listing — see [Verification](verification.md) Q60 |
+| Bob Marley Jam | *Laying Awake* bonus track 9 (verified by Josh Kehoe, 2026-12-22); Josh's library EP folder | **Bonus track after the 8 listed tracks** — the closing seven-minute Bob Marley cover described in *The Informer*'s 4 Mar 2004 review. Marley-derived jam/cover; posting-rights caution applies. The c.2004 press sheet's "10 song" count is off by one even with the bonus track — see [Verification](verification.md) Q60 (answered) |
 | Skippin' School | Shelved album track 5; also *Live @ Priority* (2002) | Also a shelved-album working title (news archive) |
 | Help | Shelved album track 6; *When Ska Meets Rap Vol. 1* split; also Live @ Priority (rejects) | **Beatles cover — confirmed** by the band's discography page listing "Help (Beatles)"; posting-rights caution |
 | Fridaze | Shelved album track 7; split; *Live @ Priority* (2002) | Spelling as in filename |
@@ -97,7 +97,7 @@ Early originals that survive on the shelved album (Josh's Music library): Skanki
 - **"Or" is a Darkbuster cover** — played live closing BSC Band Night, Bridgewater State College, 5 Sep 2003 (*The Comment*, 18 Sep 2003; press clipping provided by Josh Kehoe, 2026-12-22). Same posting-rights caution.
 - **"Gangsters" is a Specials cover and "Convenience Store" is a Jaya the Cat cover** — played in the joint Plan 17 / Rhyging reunion set at Raunstock, Jul 2012 (KindPowder videos). Same caution.
 - **"Help" is a Beatles cover and "Bombshell" is an Operation Ivy cover** — confirmed by the band's own discography page listings ("Help (Beatles)," "Bombshell (Operation Ivy)") (Wayback Machine capture of `badlarryrec.tripod.com/music.htm`, 2004-08-24, read 2026-12-21). Same caution.
-- **Title-suggested only, still unconfirmed:** "Bob Marley Jam" (in Josh's library EP folder but not on the EP listing). See [Verification](verification.md).
+- **"Bob Marley Jam" is the *Laying Awake* bonus track** (track 9, after the 8 listed tracks; verified by Josh Kehoe, 2026-12-22) — the closing Marley cover in *The Informer*'s 4 Mar 2004 review. Marley-derived; same posting-rights caution.
 - **"Dylan," "Chester Copperpot," "18 Wheels of Justice"** — titles suggest possible references/covers; nothing confirms or denies. Still open.
 - Which titles are covers matters for YouTube/social posting rights — the caution applies to every cover above.
 
