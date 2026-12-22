@@ -22,6 +22,7 @@ The band's own account of its trajectory — South Shore basement/VFW shows to B
 | Pointless Security (Boston ska-rock, formed 2005) | Lists Plan 17 among bands it shared the stage with | [Bandmine](https://www.bandmine.com/pointlesssecurity) |
 | Lemon Lime Tennis Shoes (Warwick, RI punk/ska) | Lists Plan 17 among shared-stage acts | [Bandmine](https://www.bandmine.com/lemonlimetennisshoes) |
 | Seal Man Investigation (Bangor, ME punk/ska) | Connections list includes "PLAN 17" | [Bandmine](https://www.bandmine.com/sealmaninvestigation) |
+| Nothing From No One (Billerica, MA) | Lists Plan 17 among shared-stage acts (undated) | Band profile, found in 2026-12-21 show search |
 | Moral Decline (Orlando, FL punk) | Lists Plan 17 among bands it shared the stage with — plausibly a tour stop, given the claimed Maine-to-Florida touring | [punkrockdemo.com](https://to.punkrockdemo.com/bands/moraldecline/index.php) |
 
 **Dated bill-mates** (from [Shows](shows.md)): Tip the Van, The Flaming Tsunamis, Axis of Evil, Hub City Stompers, Skarmy Of Darkness, Sweetfist, Roots of Creation, Darkbuster, and the Emergenza 2005 field, among others ([Concert Archives](https://www.concertarchives.org/bands/plan-17); [Emergenza](https://www.emergenza.net/GB/en-gb/news/1674/10430/taking-avalon.aspx)).
