@@ -120,12 +120,13 @@ The band's own after-the-fact past-shows page (capture 2005-11-26) lists a **dif
 
 ## 2006–2008 and after
 
-The past-shows page ends in Nov 2005; later shows rest on listings, MySpace, and one venue chalkboard photo Josh provided:
+The past-shows page ends in Nov 2005; later shows rest on listings, MySpace, and Josh's photos:
 
 | Date | Venue | City | Bill | Confidence / source |
 |---|---|---|---|---|
+| 12 Mar 2006 | The Middle East (upstairs) | Cambridge, MA | Bill unknown. Exactly one year after the 12 Mar 2005 Emergenza first round at the same venue | Played (**verified by Josh Kehoe from his photos, 2026-12-21**); new show, not in any online listing found |
 | Summer 2006 | Second East Coast tour | East Coast | Routing undocumented | Band-supplied ([Bandmine](https://www.bandmine.com/plan17)) |
-| 29 Jul 2006 | Bill's Bar and Lounge | Boston, MA (likely — Bill's Bar was a Lansdowne St venue; inference) | Sweet Fist / Elephant House / Captain Cut Throat / Plan 17; 18+, $10 cover, per the venue chalkboard ("TONIGHT @ Bill's"). First dated show after the past-shows page ends (Nov 2005) documented by a primary source, and inside the active-through-2007/8 window. Sweet Fist also shared the 23 Nov 2005 Middle East Downstairs bill (as "Sweetfist" — see 2005 above) | Billed (photo `bills-bar-2006-07-29.jpg`, provided and dated by Josh Kehoe, 2026-12-21) |
+| 29 Jul 2006 | Bill's Bar and Lounge | Boston, MA (likely — Bill's Bar was a Lansdowne St venue; inference) | Sweet Fist / Elephant House / Captain Cut Throat / Plan 17; 18+, $10 cover, per the venue chalkboard ("TONIGHT @ Bill's"). Inside the active-through-2007/8 window. Sweet Fist also shared the 23 Nov 2005 Middle East Downstairs bill (as "Sweetfist" — see 2005 above) | Billed (photo `bills-bar-2006-07-29.jpg`, provided and dated by Josh Kehoe, 2026-12-21) |
 | 26 Aug 2006 | The Middle East (upstairs) | Cambridge, MA | Bill unknown. Likely the source of the "Live @ The Middle East" recordings in Josh's Music library (13 tracks, file dates 27–28 Aug 2006) | Played (**verified by Josh Kehoe from his photos, 2026-12-21**); new show, not in any online listing found |
 | 10 Sep 2006 | Venue unknown | Massachusetts | Plan 17 opened The Midnight Shakedown's CD release party | Played (**verified by Josh Kehoe from his photos, 2026-12-21**); new show, not in any online listing found |
 | 13 Sep 2006 | Bill's Bar | Boston, MA | Bill unknown. Second of four documented Bill's Bar shows (29 Jul 2006, 13 Sep 2006, 3 Jan 2007, 13 Jan 2007) | Played (**verified by Josh Kehoe from his photos, 2026-12-21**); new show, not in any online listing found |
