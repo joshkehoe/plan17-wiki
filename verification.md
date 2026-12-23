@@ -4,7 +4,7 @@ Open questions for Josh, numbered Q1–Q71 (numbers are stable — other pages c
 
 ## Identity / roster
 
-1. **Member eras and tenures (umbrella — see Q42, Q45/Q48, Q57 for specifics):** still undocumented are Kim McCabe's departure date (after May 2004, by winter 2006), Gully's and Matthew "Thew" Champney's departure dates, Rick "Stache" Moore's tenure beyond Sep 2006, the full list of rotating horn players, and Matty's surname. *Why:* credits/captions for every video and post; matching faces in hi8 footage to names and years.
+1. **Member eras and tenures (umbrella — see Q42, Q45/Q48, Q57 for specifics; partly answered):** Kim McCabe's departure is answered — she left in **February 2005**, after joining in January 2002 (verified by Josh Kehoe, 23 Dec 2026). Still undocumented are Gully's and Matthew "Thew" Champney's departure dates, Rick "Stache" Moore's tenure beyond Sep 2006, the full list of rotating horn players, and Matty's surname. *Why:* credits/captions for every video and post; matching faces in hi8 footage to names and years.
 2. **Is "Kim's Song" about/for Kim McCabe?** ([AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932)) *Why:* song story for social content.
 3. ~~**Which member of The Black Cheers was in Plan 17**~~ — **Answered 21 Dec 2026 (round 2): Scott Cappellini**, who played in The Black Cheers and Stray Bullets after Plan 17. See [Members](members.md).
 4. **Is the Instigators (US) bassist Josh Kehoe (Plymouth, MA) you?** ([Bandsintown](https://www.bandsintown.com/a/145391-instigators)) *Why:* if so, a later project belongs in the wiki.
