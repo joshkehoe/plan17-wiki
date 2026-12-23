@@ -100,8 +100,8 @@ Roughly 35 shows on the past-shows page (capture 26 Nov 2005), ranging across Ne
 | 12 Sep 2004 | The Living Room | Providence, RI | With The Avenjers, Skarmy Of Darkness, Axis of Evil | Fan listing ([Concert Archives](https://www.concertarchives.org/bands/plan-17)) |
 | 2 Oct 2004 | Madison Arts Barn | Madison, CT | Third documented Madison date | Played (past-shows page) |
 | 30 Oct 2004 | Boston University, Central GSU basement | Boston, MA | Halloween show | Played (past-shows page; Halloween-show detail **verified by Josh Kehoe from his photos, 21 Dec 2026**) |
+| 6 Nov 2004 | Clark University — "Hungerpalooza" | Worcester, MA | Lineup that night: Josh Kehoe, Chris Johnson, Moose, Dan Marotta (drums), Matthew "Thew" Champney, Michael "Gully" Gully-Santiago, Ben Howe (verified by Josh Kehoe, 23 Dec 2026). Kim McCabe absent that night only — she remained in the band until February 2005. Setlist (timestamps from a digitized hi8 video of the set that Josh has; confirmed by Josh Kehoe, 23 Dec 2026): 2:16 "Just the Way," 4:25 "Devil in Boston," 6:20 "Kim's Song," 9:50 "Lessons," 14:11 "5446," 18:20 "Chester Copperpot" | Played (past-shows page; date, lineup, and setlist verified by Josh Kehoe, 23 Dec 2026) |
 | 13 Nov 2004 | Marlborough American Legion — CT Ska Fest | Marlborough, CT | With Hub City Stompers, Tip the Van, The Nudist Beach Rejects, Skaliosis, Fortunado, Sickboy, Stealing from Peter, Too Short Notice, Bob and the Sagets, The Delegates, The Nice Ups, The Skatamatics. **Dan Marotta played drums at this show** (verified by Josh Kehoe, 23 Dec 2026) — see conflict note on the 29 May 2004 row / Q57 | Played (past-shows page; Dan on drums verified by Josh Kehoe, 23 Dec 2026; fan listing agrees, lineup varies slightly between pages — [Concert Archives](https://www.concertarchives.org/bands/plan-17)) |
-| Late 2004 | Clark University — "Hungerpalooza" | Worcester, MA | | Played (past-shows page) |
 
 ## 2005
 

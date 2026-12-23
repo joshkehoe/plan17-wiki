@@ -66,7 +66,7 @@ Everything not on the EP or album: early repertoire (band news archive, 2000–2
 | Shaws | Live recording | Live @ Priority (rejects) | |
 | Yellin in My Ear / Knowledge | Early covers | News archive, 2000–2001 | **Operation Ivy covers**; plus a further Op Ivy cover worked up Nov 2001, title unstated; posting-rights caution |
 | Or | Cover, live only | Live: BSC Band Night, 5 Sep 2003 (*The Comment*, 18 Sep 2003) | **Darkbuster cover**, played closing the set; live only as documented; posting-rights caution |
-| Devil in Boston | Unreleased original | Live video title only: "Plan 17 @ Kingston KofC - Devil in Boston 7/22/05" on Josh's YouTube channel [@joshmk](https://www.youtube.com/@joshmk) (uploaded ~2015, read 21 Dec 2026) | **Unreleased original** (verified by Josh Kehoe, 21 Dec 2026); no release, library, or news-archive trace. Played live 22 Jul 2005, Kingston KofC tour kickoff; still in the rehearsal rotation in the undated handwritten notes ("vocals, speed" — provided 22 Dec 2026) |
+| Devil in Boston | Unreleased original | Live video title only: "Plan 17 @ Kingston KofC - Devil in Boston 7/22/05" on Josh's YouTube channel [@joshmk](https://www.youtube.com/@joshmk) (uploaded ~2015, read 21 Dec 2026) | **Unreleased original** (verified by Josh Kehoe, 21 Dec 2026); no release, library, or news-archive trace. Played live 6 Nov 2004 at Clark University "Hungerpalooza" (setlist provided by Josh Kehoe, 23 Dec 2026) and 22 Jul 2005, Kingston KofC tour kickoff; still in the rehearsal rotation in the undated handwritten notes ("vocals, speed" — provided 22 Dec 2026) |
 | Hedgecore | Cover | Live at Madison Arts Barn | **Operation Ivy cover — confirmed** by Josh's filename "Hedgecore (op ivy)"; posting-rights caution |
 | Badfish | Cover | Live @ The Middle East (2006) | **Sublime cover — confirmed** (verified by Josh Kehoe, 21 Dec 2026); posting-rights caution |
 | Date Rape | Cover | Live at Madison Arts Barn 2; Live @ The Middle East (2006) | **Sublime cover — confirmed** (verified by Josh Kehoe, 21 Dec 2026); posting-rights caution |
@@ -256,6 +256,8 @@ So next time your in town you better watch out, cause Steve and Eric will fuck y
 
 - **Set 1:** Just the Way, System, Mr. Bobby, Laying Awake, Pub, Kims Song, Rev Rock
 - **Set 2:** 5446, One Shot, Date Rape, Copperpot, Times, No Cause, Junky, 10 Beers
+
+**Hungerpalooza setlist, 6 Nov 2004** (Clark University, Worcester, MA; provided by Josh Kehoe, 23 Dec 2026; timestamps from a digitized hi8 video of the set that Josh has, confirmed 23 Dec 2026): 2:16 "Just the Way," 4:25 "Devil in Boston," 6:20 "Kim's Song," 9:50 "Lessons," 14:11 "5446," 18:20 "Chester Copperpot." Lineup: Josh, Chris, Moose, Dan (drums), Thew, Gully, Ben; Kim McCabe absent that night only. See [Shows](shows.md).
 
 **Handwritten rehearsal notes** (undated, `files/flyers2/IMG_0441.jpg`) sort the repertoire into **Laying Awake EP songs** (My 2 Cents crossed out, No Cause, System, Lessons, Laying Awake, Another Day, Mopo Mafia), **"Newer Shit"** (Kims Song, One Shot, Junkey [sic], Just the Way, 10 Beers, Journey, Devil in Boston, Copperpot), **Covers** (Op Ivy, 5446, Date Rape, Rev Rock, Manu Chao crossed out, Pub), and **New Songs** (Bens Song, Josh Song, Chris Song), with per-song work notes (vocals, endings, speed, tightening).
 
