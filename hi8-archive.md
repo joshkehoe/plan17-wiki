@@ -246,47 +246,47 @@ For folding into the other pages. Each item: the claim, its evidence, the page o
 1. Date the "Late 2004" Clark University "Hungerpalooza" row as **Sat 6 Nov 2004**, and note the show is on video.  
    *Evidence:* Hi8 Tape 6 pt 3, 13:37 ("Clark University"); date/event verified by Josh Kehoe, 23 Dec 2026; supported by the 6 Nov 2004 date stamp on Tape 6 pt 1 (inferred).  
    *Touches:* Shows — 2004  
-   *Status:* to do
+   *Status:* applied (already in the wiki 23 Dec 2026; verified present)
 2. Add a second documented Nov 2004 show with **Dan Marotta on drums**: Clark University, 6 Nov 2004 (one week before CT Ska Fest). Full lineup: Josh Kehoe (guitar), Dan Marotta (drums), Chris Johnson (bass), Steve "Moose" Moore (vocals), Ben Howe (trombone), Michael "Gully" Gully-Santiago (tenor sax), Matthew "Thew" Champney (trumpet).  
    *Evidence:* verified by Josh Kehoe, 23 Dec 2026; Dan named among the members on Hi8 Tape 6 pt 1, 0:26–4:19.  
    *Touches:* Members — drummer handover; Verification Q57  
-   *Status:* to do
+   *Status:* applied (already in the wiki 23 Dec 2026; verified present)
 3. Gully (tenor sax) was still in the band on 6 Nov 2004 but is not in the July 2005 tour lineup — his departure falls between Nov 2004 and Jul 2005 (inferred).  
    *Evidence:* Lineups verified by Josh Kehoe, 23 Dec 2026.  
    *Touches:* Members — roster (Gully); Verification Q1  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 23 Dec 2026)
 4. 2005 summer-tour lineup: Steve "Moose" Moore (vocals), Josh Kehoe (guitar), Chris Johnson (bass), Scott Cappellini (drums), Matthew "Thew" Champney (trumpet), Ben Howe (trombone) — a six-piece with no saxophone. Chris Johnson also played with Reserve on that tour; Reserve's other members on the tour were Jake (singer/guitarist) and Jesse (drums).  
    *Evidence:* verified by Josh Kehoe, 23 Dec 2026; "Chris Johnson, ladies and gentlemen!" during Reserve's set (Hi8 Tape 4 pt 1, 4:10).  
    *Touches:* Members — lineup eras; Scene — Reserve  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 23 Dec 2026)
 5. Occasional guests at some 2005 shows: Eddie Flanagan and Ross Kehoe (Josh's brother).  
    *Evidence:* verified by Josh Kehoe, 23 Dec 2026.  
    *Touches:* Members — rotating players  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 23 Dec 2026)
 6. Chris Johnson was **possibly** briefly in The Emergency Guns (the band on the 20 Mar 2005 and 15 Apr 2005 bills). Keep as "possible".  
    *Evidence:* Per Josh Kehoe, 23 Dec 2026 ("may have been briefly"); a friend's mention on Hi8 Tape 6 pt 1 that Chris Johnson was drumming in another band (inferred link).  
    *Touches:* Members — possible personnel leads; Shows — 20 Mar / 15 Apr 2005  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 23 Dec 2026)
 7. **"Just the Way" was written by Jay Wolan** (trombone).  
    *Evidence:* Introduced that way from the stage, Hi8 Tape 4 pt 1, 47:34; verified by Josh Kehoe, 23 Dec 2026.  
    *Touches:* Songs — Just the Way; Members — Jay Wolan  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 23 Dec 2026)
 8. Add **"Lessons" played live** (Clark University, 6 Nov 2004) and **"Devil in Boston" played live in 2004** (Clark, 6 Nov 2004 — earlier than the 22 Jul 2005 Kingston clip the wiki cites).  
    *Evidence:* Set list verified by Josh Kehoe, 23 Dec 2026; Hi8 Tape 6 pt 3, 9:50 and 4:25.  
    *Touches:* Songs — Laying Awake / Additional songs (Devil in Boston)  
-   *Status:* to do
+   *Status:* applied (already in the wiki 23 Dec 2026; verified present)
 9. Add **"I Hate The Unseen" (Darkbuster cover)**, played live 11 Jun 2006, Sarasota — "a song we haven't played in probably six months". Posting-rights caution.  
    *Evidence:* Hi8 Tape 3, 37:20–37:35; title verified by Josh Kehoe, 23 Dec 2026.  
    *Touches:* Songs — Additional songs; Cover songs (Darkbuster)  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 23 Dec 2026)
 10. Live versions on video: Mopo Mafia, No Cause for Concern, Another Day, Times and Junky (22 Jul 2005 Kingston); Pub (Darkbuster) on 10 Jun 2006 — now on video, not only on the printed setlist; Badfish and Date Rape (Sublime), 5446 (Toots) and Revolution Rock (Clash) in the 2005–2006 sets. Posting-rights caution for all covers.  
    *Evidence:* See the set lists below (Hi8 Tapes 1–5).  
    *Touches:* Songs — tables and Cover songs  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 23 Dec 2026)
 11. **"Riding With The Animals" is not a song.** Chris used it as a joke name when announcing songs on the 2005 tour (Plan 17 on 28 Jul for Junky; Reserve on 31 Jul). Don't add it as a title.  
    *Evidence:* Hi8 Tape 5 pt 1, 38:36; Tape 5 pt 2, 12:48; verified by Josh Kehoe, 23 Dec 2026.  
    *Touches:* Songs — guard note  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 23 Dec 2026)
 12. **"Live at Madison Arts Barn 2" is the 23 Jul 2005 show** (same eight songs in the same order as the video). The 29 Aug 2005 in the library table is the file date only.  
    *Evidence:* Hi8 Tape 4 pt 3; verified by Josh Kehoe, 23 Dec 2026.  
    *Touches:* Discography — archive holdings; Shows — recording-documented; Verification Q38  
@@ -302,31 +302,31 @@ For folding into the other pages. Each item: the claim, its evidence, the page o
 15. Add 2005 tour show details: Kingston 22 Jul (Reserve first); Madison 23 Jul (Plan 17 before Reserve); Circleville 28 Jul (afternoon all-ages, Reserve first, 33 West lent a guitar head); Nashua 29 Jul ("day seven", Reserve after); Harpers Ferry 31 Jul (Reserve's set on video). Set lists below.  
    *Evidence:* Hi8 Tapes 4–5 (see entries below).  
    *Touches:* Shows — 2005 table; Scene — shared bills (33 West)  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 23 Dec 2026)
 16. Add 2006 tour show details and set lists: The Pit, Jacksonville 9 Jun (Saskatones; a St. Petersburg horn band closed); Cafe Da Vinci, DeLand 10 Jun (late-afternoon outdoor set); Sarasota 11 Jun (full set; last band heard as "Shoulda Been Swallowed").  
    *Evidence:* Hi8 Tapes 1–3 (see entries below).  
    *Touches:* Shows — 2006 table; Scene — shared bills  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 23 Dec 2026)
 17. **Thew's last show as an official member: 11 Jun 2006, Sarasota** ("might not be his very last show"). Fits the Sep 2006 six-piece with no trumpet.  
    *Evidence:* Hi8 Tape 3, 45:28.  
    *Touches:* Members — Matthew "Thew" Champney; Verification Q1  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 23 Dec 2026)
 18. **Rick "Stache" Moore was in the lineup by the June 2006 tour** (earlier than the Sep 2006 program). Full 2006 tour lineup: Josh Kehoe (guitar), Scott Cappellini (drums), Chris Johnson (bass), Steve "Moose" Moore (vocals), Matthew "Thew" Champney (trumpet), Rick "Stache" Moore (tenor sax), Ben Howe (trombone).  
    *Evidence:* verified by Josh Kehoe, 22 Dec 2026 (lineup) and verified by Josh Kehoe, 23 Dec 2026 (Stache); on video Hi8 Tapes 1–3.  
    *Touches:* Members — Rick "Stache" Moore; Verification Q1  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 23 Dec 2026)
 19. *Don't Walk Away* timing: on 9 Jun 2006 the new CD was sold as a burnt copy "because we didn't get the real ones in time"; on 10–11 Jun it is introduced as the title track of the new CD.  
    *Evidence:* Hi8 Tape 2, 24:28; Tape 1 pt 1, 15:02; Tape 3, 19:01.  
    *Touches:* Discography — Don't Walk Away  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 23 Dec 2026)
 20. Merch and prices from the stage: Nov 2004 CDs $5; Jul 2005 CDs $5 (or Plan 17 + Reserve CDs for $8), shirts and zip-up hoodies; Jun 2006 two CDs ($5 each, $8 both), shirts, hats, shot glasses.  
    *Evidence:* Hi8 Tape 6 pt 3, 21:36; Tape 5 pt 1, 38:08; Tape 4 pt 3, 15:53; Tape 2, 24:28; Tape 1 pt 1, 30:33.  
    *Touches:* Band — Merch  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 23 Dec 2026)
 21. Add the Hi8 archive as a source: Josh's digitized Hi8 tapes (2004–2006), cited as "Hi8 Tape N pt M, mm:ss", with "on tape" / "verified by Josh Kehoe" / "inferred" labels. Link this page from the Pages list.  
    *Evidence:* This page.  
    *Touches:* README — Pages and Confidence key; Sources  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 23 Dec 2026)
 
 ## Conflicts with the current wiki
 
@@ -339,6 +339,8 @@ For folding into the other pages. Each item: the claim, its evidence, the page o
 | Dan Marotta's late-2004 shows | Already updated 23 Dec 2026: Dan drummed 13 Nov 2004 (CT Ska Fest); last show unknown (Q57). | Consistent: Dan also drummed 6 Nov 2004 at Clark (verified by Josh Kehoe, 23 Dec 2026). Not a conflict any more — adds a second date. |  |
 
 ## Open questions from the tapes
+
+Copied into [Verification](verification.md) as Q72–Q78 (23 Dec 2026).
 
 - **Sarasota, 11 Jun 2006:** venue name (Josh doesn't remember), and the last band's real name (heard as "Shoulda Been Swallowed").
 - **The Pit, 9 Jun 2006:** name of the closing horn band from St. Petersburg, FL (heard as "Cam Jordan").

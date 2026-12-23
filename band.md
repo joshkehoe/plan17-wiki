@@ -68,6 +68,8 @@ Two photos of the band's merch table in 2006 — one outdoors (`files/merch/merc
 - **Reserve merch** was sold from the same table (outdoor photo price sign), consistent with the two bands touring together in 2006 — see [Shows](shows.md), [Scene](scene.md).
 - **Merch price sign** (photo provided by Josh Kehoe, 22 Dec 2026, `files/flyers2/IMG_0439.jpg`): a hand-lettered board with **stickers $.50, patches $.50, pins $1.00**, *Laying Awake* $5, and a taped note "Reserve CD $5 / Plan 17 CD $5 / Both for $8" (the $8 scribbled over) — consistent with the 2006 merch-table prices above. Sticker designs visible include a flexing-figure "The Right to Bare Arms" plan17.net sticker and a car graphic; patches in the same black/white/purple logo variants.
 
+**Merch and prices from the stage (Hi8 archive, 2004–2006):** Nov 2004 CDs $5 (on tape, Hi8 Tape 6 pt 3, 21:36); Jul 2005 CDs $5, or Plan 17 + Reserve CDs together for $8 (on tape, Hi8 Tape 5 pt 1, 38:08–38:11), plus shirts and zip-up hoodies (Hi8 Tape 4 pt 3, 15:53); Jun 2006 two CDs ($5 each, $8 both; on tape, Hi8 Tape 2, 24:28), shirts, hats, and shot glasses (on tape, Hi8 Tape 1 pt 1, 30:33) — consistent with the 2006 merch-table photos above. See [Hi8 archive](hi8-archive.md).
+
 ## History timeline
 
 Milestones only — full dated show list in [Shows](shows.md), releases in [Discography](discography.md), lineup changes in [Members](members.md).

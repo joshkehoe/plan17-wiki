@@ -14,12 +14,12 @@ Eight listed tracks plus a bonus track 9. Track order from the CD back cover and
 |---|---|---|---|
 | 1 | Intro | — | Instrumental; noted in both Soundcheck's and *The Informer*'s *Laying Awake* reviews (press clippings provided by Josh Kehoe, 22 Dec 2026) |
 | 2 | My2Cents | — | Spelling as in filename/booklet; singled out in Soundcheck magazine's *Laying Awake* review (Ari Weinkle, press clipping provided by Josh Kehoe, 22 Dec 2026). Lyrics below |
-| 3 | No Cause for Concern | — | Also appears in a user-made Art of the Mix mix, "Skank for Life," described by its maker as containing "a lot of local-ish New England ska," sequenced near Bim Skala Bim and Catch 22's "Dear Sergio" ([Art of the Mix](https://www.artofthemix.org/mix/91214/)) — consistent with EP circulation in New England. It does not appear in AllMusic's album list. Not to be confused with Vice Squad's album of the same name ([Ruled out](ruled-out.md)). Lyrics below |
+| 3 | No Cause for Concern | — | Live version on video, 22 Jul 2005 Kingston (likely — inferred, strong sound match; Hi8 Tape 4 pt 1, 50:01; [Hi8 archive](hi8-archive.md)). Also appears in a user-made Art of the Mix mix, "Skank for Life," described by its maker as containing "a lot of local-ish New England ska," sequenced near Bim Skala Bim and Catch 22's "Dear Sergio" ([Art of the Mix](https://www.artofthemix.org/mix/91214/)) — consistent with EP circulation in New England. It does not appear in AllMusic's album list. Not to be confused with Vice Squad's album of the same name ([Ruled out](ruled-out.md)). Lyrics below |
 | 4 | System | — | **Geoff of Jaya the Cat guest vocals** (site news, 15 May 2003; verified by Josh Kehoe, 22 Dec 2026). Lyrics below |
-| 5 | Lessons | — | Also in live sets by Jan 2005 file dates. Lyrics below |
+| 5 | Lessons | — | Played live 6 Nov 2004, Clark University "Hungerpalooza" (Hi8 Tape 6 pt 3, 9:50; verified by Josh Kehoe, 23 Dec 2026; [Hi8 archive](hi8-archive.md)); also in live sets by Jan 2005 file dates. Lyrics below |
 | 6 | Laying Awake | — | EP title track. Lyrics below |
-| 7 | Another Day | — | **Geoff of Jaya the Cat guest vocals** (site news, 15 May 2003; verified by Josh Kehoe, 22 Dec 2026); also in live sets. Lyrics below |
-| 8 | Mopo Mafia | — | Also on *Live @ Priority* (2002). A live clip from The Living Room was linked on the band's site (links dead when captured); described as a hometown-friends shout-out in *The Informer* (Univ. of Hartford), 4 Mar 2004 (press clipping provided by Josh Kehoe, 22 Dec 2026). Lyrics below |
+| 7 | Another Day | — | **Geoff of Jaya the Cat guest vocals** (site news, 15 May 2003; verified by Josh Kehoe, 22 Dec 2026); also in live sets — live version on video, 22 Jul 2005 Kingston (on tape, Hi8 Tape 4 pt 1, 63:00; [Hi8 archive](hi8-archive.md)). Lyrics below |
+| 8 | Mopo Mafia | — | Live version on video, 22 Jul 2005 Kingston (Hi8 Tape 4 pt 1, 71:02; verified by Josh Kehoe, 23 Dec 2026; [Hi8 archive](hi8-archive.md)). Also on *Live @ Priority* (2002). A live clip from The Living Room was linked on the band's site (links dead when captured); described as a hometown-friends shout-out in *The Informer* (Univ. of Hartford), 4 Mar 2004 (press clipping provided by Josh Kehoe, 22 Dec 2026). Lyrics below |
 | 9 (bonus) | Bob Marley Jam | — | **Bonus track after the 8 listed tracks** (verified by Josh Kehoe, 22 Dec 2026; Josh's library EP folder) — the closing seven-minute Bob Marley cover described in *The Informer*'s 4 Mar 2004 review. Marley-derived jam/cover; posting-rights caution applies. The c.2004 press sheet's "10 song" count is off by one even with the bonus track — see [Verification](verification.md) Q60 (answered) |
 
 ## *Don't Walk Away* (album, 2006)
@@ -29,17 +29,17 @@ Eleven listed tracks plus hidden track 12. Track order from Josh's Music library
 | # | Title | Duration | Where documented | Notes |
 |---|---|---|---|---|
 | 1 | Dylan | 04:35 | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932); [OnlineRadioBox](https://Onlineradiobox.com/album/200893079-don't-walk-away) (duration OnlineRadioBox only) | **Original** (verified by Josh Kehoe, 22 Dec 2026); early working names "Chorus Song" and "Core-Us" (see Additional songs) |
-| 2 | Just the Way | — | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | |
+| 2 | Just the Way | — | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | **Written by Jay Wolan** (trombone) — introduced that way from the stage, Hi8 Tape 4 pt 1, 47:34; verified by Josh Kehoe, 23 Dec 2026 ([Hi8 archive](hi8-archive.md)) |
 | 3 | Kim's Song | — | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | Possibly about/for Kim McCabe — unproven; see [Members](members.md) |
 | 4 | One Shot | — | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | |
-| 5 | 5446 | 03:50 | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | **Toots & the Maytals cover — confirmed** (verified by Josh Kehoe, 21 Dec 2026). Rights were purchased to print it on the CD only; that does **not** cover streaming/video/social posting (see Cover songs) |
-| 6 | Times | 03:00 | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | |
+| 5 | 5446 | 03:50 | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | **Toots & the Maytals cover — confirmed** (verified by Josh Kehoe, 21 Dec 2026). Rights were purchased to print it on the CD only; that does **not** cover streaming/video/social posting (see Cover songs). Live versions on video in the 2005–2006 sets (on tape, e.g. Hi8 Tape 4 pt 1, 77:13; Hi8 Tape 3, 28:18; [Hi8 archive](hi8-archive.md)) |
+| 6 | Times | 03:00 | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | Live version on video, 22 Jul 2005 Kingston (likely — inferred, strong sound match; Hi8 Tape 4 pt 1, 61:04; [Hi8 archive](hi8-archive.md)) |
 | 7 | Don't Walk Away | 04:37 | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932); [OnlineRadioBox](https://Onlineradiobox.com/album/200893079-don't-walk-away) | Album title track |
-| 8 | Junky | 02:47 | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932); [OnlineRadioBox](https://Onlineradiobox.com/album/200893079-don't-walk-away) | Spelling as listed |
+| 8 | Junky | 02:47 | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932); [OnlineRadioBox](https://Onlineradiobox.com/album/200893079-don't-walk-away) | Spelling as listed. Live version on video, 22 Jul 2005 Kingston (likely — inferred; Hi8 Tape 4 pt 1, 58:31; [Hi8 archive](hi8-archive.md)) |
 | 9 | 18 Wheels of Justice | 02:36 | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | **Original** (verified by Josh Kehoe, 22 Dec 2026) |
 | 10 | 10 Beers | 03:28 | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932); [OnlineRadioBox](https://Onlineradiobox.com/album/200893079-don't-walk-away) | |
 | 11 | Chester Copperpot | 03:26 | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | **Original** (verified by Josh Kehoe, 22 Dec 2026) |
-| 12 (hidden) | Revolution Rock | 04:07 | **Hidden track 12**, unlisted on the CD back cover (verified by Josh Kehoe, 22 Dec 2026; also Josh's Music library inventory, read 21 Dec 2026) | **Clash cover — confirmed** by Josh's filename "Revolution Rock (the clash)" on a live recording and verified by Josh, 22 Dec 2026; posting-rights caution applies. AllMusic/OnlineRadioBox list a track titled literally "." (04:07) — **likely their rendering of "Revolution Rock"**, the one album track they do not name (inference, not confirmed) |
+| 12 (hidden) | Revolution Rock | 04:07 | **Hidden track 12**, unlisted on the CD back cover (verified by Josh Kehoe, 22 Dec 2026; also Josh's Music library inventory, read 21 Dec 2026) | **Clash cover — confirmed** by Josh's filename "Revolution Rock (the clash)" on a live recording and verified by Josh, 22 Dec 2026; posting-rights caution applies. Live versions on video in the 2005–2006 sets (e.g. Hi8 Tape 4 pt 3, 19:22, on tape; [Hi8 archive](hi8-archive.md)). AllMusic/OnlineRadioBox list a track titled literally "." (04:07) — **likely their rendering of "Revolution Rock"**, the one album track they do not name (inference, not confirmed) |
 
 ## Additional songs
 
@@ -68,8 +68,8 @@ Everything not on the EP or album: early repertoire (band news archive, 2000–2
 | Or | Cover, live only | Live: BSC Band Night, 5 Sep 2003 (*The Comment*, 18 Sep 2003) | **Darkbuster cover**, played closing the set; live only as documented; posting-rights caution |
 | Devil in Boston | Unreleased original | Live video title only: "Plan 17 @ Kingston KofC - Devil in Boston 7/22/05" on Josh's YouTube channel [@joshmk](https://www.youtube.com/@joshmk) (uploaded ~2015, read 21 Dec 2026) | **Unreleased original** (verified by Josh Kehoe, 21 Dec 2026); no release, library, or news-archive trace. Played live 6 Nov 2004 at Clark University "Hungerpalooza" (setlist provided by Josh Kehoe, 23 Dec 2026) and 22 Jul 2005, Kingston KofC tour kickoff; still in the rehearsal rotation in the undated handwritten notes ("vocals, speed" — provided 22 Dec 2026) |
 | Hedgecore | Cover | Live at Madison Arts Barn | **Operation Ivy cover — confirmed** by Josh's filename "Hedgecore (op ivy)"; posting-rights caution |
-| Badfish | Cover | Live @ The Middle East (2006) | **Sublime cover — confirmed** (verified by Josh Kehoe, 21 Dec 2026); posting-rights caution |
-| Date Rape | Cover | Live at Madison Arts Barn 2; Live @ The Middle East (2006) | **Sublime cover — confirmed** (verified by Josh Kehoe, 21 Dec 2026); posting-rights caution |
+| Badfish | Cover | Live @ The Middle East (2006); live on video 9 Jun 2006, The Pit, Jacksonville (Hi8 Tape 2, 17:28; verified by Josh Kehoe, 22 Dec 2026; [Hi8 archive](hi8-archive.md)) | **Sublime cover — confirmed** (verified by Josh Kehoe, 21 Dec 2026); posting-rights caution |
+| Date Rape | Cover | Live at Madison Arts Barn 2; Live @ The Middle East (2006); live on video in the 2005–2006 sets (e.g. Hi8 Tape 2, 20:17, verified by Josh Kehoe, 22 Dec 2026; [Hi8 archive](hi8-archive.md)) | **Sublime cover — confirmed** (verified by Josh Kehoe, 21 Dec 2026); posting-rights caution |
 | Sink Florida Sink | Cover | Live @ The Middle East (2006) | **Against Me! cover — confirmed** (verified by Josh Kehoe, 21 Dec 2026); posting-rights caution |
 | Borrowed Time | Live recording | Live @ The Middle East (2006) | |
 | Junky Rap | Studio outtake | Other Studio Stuff | Companion/variant of "Junky" presumed — unconfirmed |
@@ -77,7 +77,8 @@ Everything not on the EP or album: early repertoire (band news archive, 2000–2
 | Core-Us | Working title | RM rough mixes ("Core-Us FM1") | **Early working name for "Dylan"** (verified by Josh Kehoe, 22 Dec 2026) |
 | 18 Beers | Rough mix | RM rough mixes ("18 beers FM1") | Possibly a mashup/working title — unconfirmed |
 | Mr. Bobby | Cover, live only | Printed two-set setlist (undated; provided by Josh Kehoe, 22 Dec 2026, `files/flyers2/IMG_0445.jpg`), Set 1 | **Manu Chao cover, live only** (**verified by Josh Kehoe, 22 Dec 2026**); no release/library trace. See [Verification](verification.md) Q66 |
-| Pub | Cover, live only | Printed two-set setlist (undated, 22 Dec 2026), Set 1; also listed under "Covers" in handwritten rehearsal notes (`files/flyers2/IMG_0441.jpg`) | **Darkbuster cover, live only** (**verified by Josh Kehoe, 22 Dec 2026**). See [Verification](verification.md) Q66 |
+| Pub | Cover, live only | Printed two-set setlist (undated, 22 Dec 2026), Set 1; handwritten rehearsal notes (`files/flyers2/IMG_0441.jpg`); **live on video 10 Jun 2006, Cafe Da Vinci, DeLand, FL** (on tape, Hi8 Tape 1 pt 1, 18:40; [Hi8 archive](hi8-archive.md)) | **Darkbuster cover, live only** (**verified by Josh Kehoe, 22 Dec 2026**) — now on video, not only on the printed setlist. See [Verification](verification.md) Q66 |
+| I Hate The Unseen | Cover, live only | Live on video 11 Jun 2006, Sarasota, FL (Hi8 Tape 3, 37:35; title verified by Josh Kehoe, 23 Dec 2026; [Hi8 archive](hi8-archive.md)) | **Darkbuster cover**, introduced as "a song that we haven't played in probably six months" (on tape, Hi8 Tape 3, 37:20); posting-rights caution |
 | Journey | Working title / cover? | Handwritten rehearsal notes (22 Dec 2026), "Newer Shit" list, noted "(sloppy) ending" | Presumably a Journey cover — unconfirmed; posting-rights caution if so — Q66 |
 | Manu Chao | Rehearsal entry | Handwritten rehearsal notes (22 Dec 2026), "Covers" list, crossed out | The band's Manu Chao cover was **"Mr. Bobby"** (verified by Josh Kehoe, 22 Dec 2026), played live only; the crossed-out entry suggests it was dropped at that rehearsal stage, though it appears on the printed setlist — Q66 |
 | Bens Song / Josh Song / Chris Song | Working titles | Handwritten rehearsal notes (22 Dec 2026), "New Songs" column | Working titles named for Ben Howe / Josh / Chris Johnson; what they became is open — Q66 |
@@ -97,7 +98,7 @@ Confirmed covers (detail in the tables above; **posting-rights caution applies t
 - **The Clash:** "Revolution Rock" (hidden track 12), "Should I Stay Or Should I Go" (shelved album), "White Man In Hammersmith Palais" (live, Bannerfest 2010).
 - **Operation Ivy:** "Hedgecore," "Bombshell," plus early covers "Yellin in My Ear" and "Knowledge" (news archive, 2000–2001) and a further Op Ivy cover worked up Nov 2001, title unstated.
 - **Sublime:** "Badfish," "Date Rape." **Against Me!:** "Sink Florida Sink." **The Beatles:** "Help." **Bob Marley:** "Bob Marley Jam" (*Laying Awake* bonus track 9).
-- **Darkbuster:** "Or" (live, 2003), "Pub" (live only). **Manu Chao:** "Mr. Bobby" (live only). **The Specials:** "Gangsters" (Raunstock 2012). **Jaya the Cat:** "Convenience Store" (Raunstock 2012).
+- **Darkbuster:** "Or" (live, 2003), "Pub" (live only; on video 10 Jun 2006), "I Hate The Unseen" (live, 11 Jun 2006 Sarasota — [Hi8 archive](hi8-archive.md)). **Manu Chao:** "Mr. Bobby" (live only). **The Specials:** "Gangsters" (Raunstock 2012). **Jaya the Cat:** "Convenience Store" (Raunstock 2012).
 - **Unconfirmed:** "Journey" (rehearsal notes — presumably a Journey cover, which song open, Q66).
 - **Originals, not covers:** "Dylan" (early working names "Chorus Song" / "Core-Us"), "Chester Copperpot," and "18 Wheels of Justice" are Plan 17 originals (verified by Josh Kehoe, 22 Dec 2026; Q11/Q39 answered).
 
@@ -256,6 +257,10 @@ So next time your in town you better watch out, cause Steve and Eric will fuck y
 
 - **Set 1:** Just the Way, System, Mr. Bobby, Laying Awake, Pub, Kims Song, Rev Rock
 - **Set 2:** 5446, One Shot, Date Rape, Copperpot, Times, No Cause, Junky, 10 Beers
+
+**Guard note — "Riding With The Animals" is not a song.** Chris Johnson used it as a joke name when announcing songs on the 2005 tour (Plan 17 on 28 Jul 2005 for "Junky," Hi8 Tape 5 pt 1, 38:36; Reserve on 31 Jul 2005, Hi8 Tape 5 pt 2, 12:48; verified by Josh Kehoe, 23 Dec 2026; [Hi8 archive](hi8-archive.md)). Do not add it as a title.
+
+**Hi8 tour set lists (2005–2006):** full timestamped set lists for Kingston 22 Jul 2005, Madison 23 Jul 2005, Circleville 28 Jul 2005, Nashua 29 Jul 2005, Jacksonville 9 Jun 2006, DeLand 10 Jun 2006, and Sarasota 11 Jun 2006 are on the [Hi8 archive](hi8-archive.md) page (evidence labels per song: verified by Josh Kehoe / on tape / inferred).
 
 **Hungerpalooza setlist, 6 Nov 2004** (Clark University, Worcester, MA; provided by Josh Kehoe, 23 Dec 2026; timestamps from a digitized hi8 video of the set that Josh has, confirmed 23 Dec 2026): 2:16 "Just the Way," 4:25 "Devil in Boston," 6:20 "Kim's Song," 9:50 "Lessons," 14:11 "5446," 18:20 "Chester Copperpot." Lineup: Josh, Chris, Moose, Dan (drums), Thew, Gully, Ben; Kim McCabe absent that night only. See [Shows](shows.md).
 

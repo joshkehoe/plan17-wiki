@@ -1,10 +1,10 @@
 # Plan 17 — Verification Questions for Josh
 
-Open questions for Josh, numbered Q1–Q71 (numbers are stable — other pages cite them). Answered questions are struck through with the answer; partly answered ones say what remains. Nothing here should be published as fact until answered. See also: [Members](members.md) · [Discography](discography.md) · [Shows](shows.md) · [Online presence](online-presence.md)
+Open questions for Josh, numbered Q1–Q78 (numbers are stable — other pages cite them). Answered questions are struck through with the answer; partly answered ones say what remains. Nothing here should be published as fact until answered. See also: [Members](members.md) · [Discography](discography.md) · [Shows](shows.md) · [Online presence](online-presence.md)
 
 ## Identity / roster
 
-1. **Member eras and tenures (umbrella — see Q42, Q45/Q48, Q57 for specifics; partly answered):** Kim McCabe's departure is answered — she left in **February 2005**, after joining in January 2002 (verified by Josh Kehoe, 23 Dec 2026). Still undocumented are Gully's and Matthew "Thew" Champney's departure dates, Rick "Stache" Moore's tenure beyond Sep 2006, the full list of rotating horn players, and Matty's surname. *Why:* credits/captions for every video and post; matching faces in hi8 footage to names and years.
+1. **Member eras and tenures (umbrella — see Q42, Q45/Q48, Q57 for specifics; partly answered):** Kim McCabe's departure is answered — she left in **February 2005**, after joining in January 2002 (verified by Josh Kehoe, 23 Dec 2026). Gully's departure is narrowed — still in the band 6 Nov 2004, not in the July 2005 tour lineup, so **likely** between Nov 2004 and Jul 2005 (inferred from lineups verified by Josh Kehoe, 23 Dec 2026; [Hi8 archive](hi8-archive.md)); Matthew "Thew" Champney's last show as an official member was 11 Jun 2006, Sarasota (on tape, Hi8 Tape 3, 45:28); Rick "Stache" Moore was in the lineup by the June 2006 tour (verified by Josh Kehoe, 23 Dec 2026), tenure beyond Sep 2006 still undocumented. Still undocumented are Gully's exact departure date, the full list of rotating horn players, and Matty's surname. *Why:* credits/captions for every video and post; matching faces in hi8 footage to names and years.
 2. **Is "Kim's Song" about/for Kim McCabe?** ([AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932)) *Why:* song story for social content.
 3. ~~**Which member of The Black Cheers was in Plan 17**~~ — **Answered 21 Dec 2026 (round 2): Scott Cappellini**, who played in The Black Cheers and Stray Bullets after Plan 17. See [Members](members.md).
 4. **Is the Instigators (US) bassist Josh Kehoe (Plymouth, MA) you?** ([Bandsintown](https://www.bandsintown.com/a/145391-instigators)) *Why:* if so, a later project belongs in the wiki.
@@ -124,6 +124,16 @@ Josh's personal YouTube channel [@joshmk](https://www.youtube.com/@joshmk) holds
 69. ~~**Geoff's guest-vocal tracks conflict**~~ — **answered 22 Dec 2026: Geoff sings on "System" and "Another Day"** (verified by Josh Kehoe, as site news reported 15 May 2003). The *Laying Awake* booklet's "Beer Drinking and Vocals" credit on tracks 3, 6, and 9 evidently covers additional contributions (track 9, the bonus Marley jam, presumably beer/vocals too). See [Discography](discography.md).
 70. **Bannerfest details:** 19 Aug 2013 was a Monday — is that the show date or a photo date? Who hosted Bannerfest (2010/2013), where in Hanson, and who else played? *Why:* reunion record; no online trace exists. See [Shows](shows.md).
 71. **Club 58, Quincy** (video uploaded 15 Oct 2006): exact show date and bill? Also bills/lineups for the photo-verified shows with unknown bills (Bill's Bar 13 Sep 2006 / 3 Jan 2007 / 13 Jan 2007 — the 29 Jul 2006 chalkboard bill and the 9 Jul 2007 Gang Green bill are documented; Middle East 2006–2007, Baseball Tavern 2007, Harpers Ferry FHA reunion) if flyers/photos surface. *Why:* completes late-period show record.
+
+## From the Hi8 tapes (added 23 Dec 2026)
+
+72. **Sarasota, 11 Jun 2006:** venue name (Josh doesn't remember it — verified by Josh Kehoe, 23 Dec 2026), and the last band's real name (heard on tape as "Shoulda Been Swallowed," Hi8 Tape 3, 90:01). *Why:* completes the 2006 tour record. See [Shows](shows.md), [Hi8 archive](hi8-archive.md).
+73. **The Pit, Jacksonville, 9 Jun 2006:** name of the closing horn band from St. Petersburg, FL (heard on tape as "Cam Jordan," Hi8 Tape 2, 48:44). *Why:* bill-mates record. See [Shows](shows.md), [Scene](scene.md).
+74. **Cafe Da Vinci, DeLand, 10 Jun 2006:** name of the punk band on the porch stage before Plan 17 (on tape, Hi8 Tape 2, 55:55). *Why:* bill-mates record. See [Shows](shows.md).
+75. **27 Jul 2005 Delaware venue / 26 Jul Norfolk:** which Delaware venue did the band play on 27 Jul 2005 (East End Cafe, Newark, per the past-shows page?), and was the 26 Jul 2005 Norfolk, VA show (The Taphouse) played? (Held with the 2005 routing conflict — see [Hi8 archive](hi8-archive.md) Conflicts; Q16/Q52.) *Why:* settles the 2005 tour routing.
+76. **"Chorus Song":** early working name for "Dylan" (verified by Josh Kehoe, 22 Dec 2026; Q39), but on 9 Jun 2006 Moose starts to call "Chorus Song" and the band plays "Don't Walk Away" (Hi8 Tape 2, 31:25) — Dylan, "Don't Walk Away," or both at different times? *Why:* song-catalog accuracy. See [Songs](songs.md), [Hi8 archive](hi8-archive.md) Conflicts.
+77. **Clark University "Hungerpalooza," 6 Nov 2004:** Kim McCabe was a member until Feb 2005 but isn't in the lineup Josh gave for this show — was she there? Who else was on the Hungerpalooza bill? *Why:* lineup/bill record. See [Shows](shows.md), [Members](members.md).
+78. **31 Jul 2005, Harpers Ferry:** Plan 17's own set isn't on Hi8 Tapes 1–6 (Reserve's set is, Hi8 Tape 5 pt 2) — is Plan 17's set on another tape? *Why:* archive completeness / edit priorities. See [Hi8 archive](hi8-archive.md).
 
 ## Answered by Josh Kehoe, 21 Dec 2026 (log)
 
