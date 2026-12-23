@@ -264,7 +264,7 @@ For folding into the other pages. Each item: the claim, its evidence, the page o
    *Touches:* Members — rotating players  
    *Status:* applied (folded into the wiki 23 Dec 2026)
 6. Chris Johnson was **possibly** briefly in The Emergency Guns (the band on the 20 Mar 2005 and 15 Apr 2005 bills). Keep as "possible".  
-   *Evidence:* Per Josh Kehoe, 23 Dec 2026 ("may have been briefly"); a friend's mention on Hi8 Tape 6 pt 1 that Chris Johnson was drumming in another band (inferred link).  
+   *Evidence:* Josh Kehoe, 23 Dec 2026 ("may have been briefly"); a friend's mention on Hi8 Tape 6 pt 1 that Chris Johnson was drumming in another band (inferred link).  
    *Touches:* Members — possible personnel leads; Shows — 20 Mar / 15 Apr 2005  
    *Status:* applied (folded into the wiki 23 Dec 2026)
 7. **"Just the Way" was written by Jay Wolan** (trombone).  
@@ -312,7 +312,7 @@ For folding into the other pages. Each item: the claim, its evidence, the page o
    *Touches:* Members — Matthew "Thew" Champney; Verification Q1  
    *Status:* applied (folded into the wiki 23 Dec 2026)
 18. **Rick "Stache" Moore was in the lineup by the June 2006 tour** (earlier than the Sep 2006 program). Full 2006 tour lineup: Josh Kehoe (guitar), Scott Cappellini (drums), Chris Johnson (bass), Steve "Moose" Moore (vocals), Matthew "Thew" Champney (trumpet), Rick "Stache" Moore (tenor sax), Ben Howe (trombone).  
-   *Evidence:* verified by Josh Kehoe, 22 Dec 2026 (lineup) and verified by Josh Kehoe, 23 Dec 2026 (Stache); on video Hi8 Tapes 1–3.  
+   *Evidence:* verified by Josh Kehoe, 22 Dec 2026 (lineup) and verified by Josh Kehoe, 23 Dec 2026 (Stache); on tape, Hi8 Tapes 1–3.  
    *Touches:* Members — Rick "Stache" Moore; Verification Q1  
    *Status:* applied (folded into the wiki 23 Dec 2026)
 19. *Don't Walk Away* timing: on 9 Jun 2006 the new CD was sold as a burnt copy "because we didn't get the real ones in time"; on 10–11 Jun it is introduced as the title track of the new CD.  
