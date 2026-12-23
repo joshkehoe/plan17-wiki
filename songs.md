@@ -28,13 +28,13 @@ Eleven listed tracks plus hidden track 12. Track order from Josh's Music library
 
 | # | Title | Duration | Where documented | Notes |
 |---|---|---|---|---|
-| 1 | Dylan | 04:35 | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932); [OnlineRadioBox](https://Onlineradiobox.com/album/200893079-don't-walk-away) (duration OnlineRadioBox only) | **Original** (verified by Josh Kehoe, 22 Dec 2026); early working names "Chorus Song" and "Core-Us" (see Additional songs) |
+| 1 | Dylan | 04:35 | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932); [OnlineRadioBox](https://Onlineradiobox.com/album/200893079-don't-walk-away) (duration OnlineRadioBox only) | **Original** (verified by Josh Kehoe, 22 Dec 2026); early working name "Core-Us" (see Additional songs) |
 | 2 | Just the Way | — | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | **Written by Jay Wolan** (trombone) — introduced that way from the stage, Hi8 Tape 4 pt 1, 47:34; verified by Josh Kehoe, 23 Dec 2026 ([Hi8 archive](hi8-archive.md)) |
 | 3 | Kim's Song | — | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | Possibly about/for Kim McCabe — unproven; see [Members](members.md) |
 | 4 | One Shot | — | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | |
 | 5 | 5446 | 03:50 | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | **Toots & the Maytals cover — confirmed** (verified by Josh Kehoe, 21 Dec 2026). Rights were purchased to print it on the CD only; that does **not** cover streaming/video/social posting (see Cover songs). Live versions on video in the 2005–2006 sets (on tape, e.g. Hi8 Tape 4 pt 1, 77:13; Hi8 Tape 3, 28:18; [Hi8 archive](hi8-archive.md)) |
 | 6 | Times | 03:00 | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | Live version on video, 22 Jul 2005 Kingston (likely — inferred, strong sound match; Hi8 Tape 4 pt 1, 61:04; [Hi8 archive](hi8-archive.md)) |
-| 7 | Don't Walk Away | 04:37 | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932); [OnlineRadioBox](https://Onlineradiobox.com/album/200893079-don't-walk-away) | Album title track |
+| 7 | Don't Walk Away | 04:37 | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932); [OnlineRadioBox](https://Onlineradiobox.com/album/200893079-don't-walk-away) | Album title track; early working name **"Chorus Song"** (verified by Josh Kehoe, 23 Dec 2026, correcting his 22 Dec 2026 answer that it was an early name for "Dylan" — see Additional songs) |
 | 8 | Junky | 02:47 | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932); [OnlineRadioBox](https://Onlineradiobox.com/album/200893079-don't-walk-away) | Spelling as listed. Live version on video, 22 Jul 2005 Kingston (likely — inferred; Hi8 Tape 4 pt 1, 58:31; [Hi8 archive](hi8-archive.md)) |
 | 9 | 18 Wheels of Justice | 02:36 | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932) | **Original** (verified by Josh Kehoe, 22 Dec 2026) |
 | 10 | 10 Beers | 03:28 | [AllMusic](https://www.allmusic.com/artist/plan-17-mn0002081932); [OnlineRadioBox](https://Onlineradiobox.com/album/200893079-don't-walk-away) | |
@@ -73,7 +73,7 @@ Everything not on the EP or album: early repertoire (band news archive, 2000–2
 | Sink Florida Sink | Cover | Live @ The Middle East (2006) | **Against Me! cover — confirmed** (verified by Josh Kehoe, 21 Dec 2026); posting-rights caution |
 | Borrowed Time | Live recording | Live @ The Middle East (2006) | |
 | Junky Rap | Studio outtake | Other Studio Stuff | Companion/variant of "Junky" presumed — unconfirmed |
-| Chorus Song | Working title | New Demos (2006); handwritten practice plan, 30 Nov 2005 ("lyrics + horns + structure on 'Chorus song'") | **Early working name for "Dylan"** (verified by Josh Kehoe, 22 Dec 2026); still being finished in late 2005 |
+| Chorus Song | Working title | New Demos (2006); handwritten practice plan, 30 Nov 2005 ("lyrics + horns + structure on 'Chorus song'") | **Early working name for "Don't Walk Away"** (verified by Josh Kehoe, 23 Dec 2026, correcting his 22 Dec 2026 answer; consistent with Moose starting to call "Chorus Song" before "Don't Walk Away" on 9 Jun 2006, on tape, Hi8 Tape 2, 31:25 — [Hi8 archive](hi8-archive.md)); still being finished in late 2005 |
 | Core-Us | Working title | RM rough mixes ("Core-Us FM1") | **Early working name for "Dylan"** (verified by Josh Kehoe, 22 Dec 2026) |
 | 18 Beers | Rough mix | RM rough mixes ("18 beers FM1") | Possibly a mashup/working title — unconfirmed |
 | Mr. Bobby | Cover, live only | Printed two-set setlist (undated; provided by Josh Kehoe, 22 Dec 2026, `files/flyers2/IMG_0445.jpg`), Set 1 | **Manu Chao cover, live only** (**verified by Josh Kehoe, 22 Dec 2026**); no release/library trace. See [Verification](verification.md) Q66 |
@@ -100,7 +100,7 @@ Confirmed covers (detail in the tables above; **posting-rights caution applies t
 - **Sublime:** "Badfish," "Date Rape." **Against Me!:** "Sink Florida Sink." **The Beatles:** "Help." **Bob Marley:** "Bob Marley Jam" (*Laying Awake* bonus track 9).
 - **Darkbuster:** "Or" (live, 2003), "Pub" (live only; on video 10 Jun 2006), "I Hate The Unseen" (live, 11 Jun 2006 Sarasota — [Hi8 archive](hi8-archive.md)). **Manu Chao:** "Mr. Bobby" (live only). **The Specials:** "Gangsters" (Raunstock 2012). **Jaya the Cat:** "Convenience Store" (Raunstock 2012).
 - **Unconfirmed:** "Journey" (rehearsal notes — presumably a Journey cover, which song open, Q66).
-- **Originals, not covers:** "Dylan" (early working names "Chorus Song" / "Core-Us"), "Chester Copperpot," and "18 Wheels of Justice" are Plan 17 originals (verified by Josh Kehoe, 22 Dec 2026; Q11/Q39 answered).
+- **Originals, not covers:** "Dylan" (early working name "Core-Us"), "Don't Walk Away" (early working name "Chorus Song," verified by Josh Kehoe, 23 Dec 2026), "Chester Copperpot," and "18 Wheels of Justice" are Plan 17 originals (verified by Josh Kehoe, 22–23 Dec 2026; Q11/Q39/Q76 answered).
 
 
 ## Lyrics — *Laying Awake* booklet (provided by Josh Kehoe, 22 Dec 2026)
@@ -266,7 +266,7 @@ So next time your in town you better watch out, cause Steve and Eric will fuck y
 
 **Handwritten rehearsal notes** (undated, `files/flyers2/IMG_0441.jpg`) sort the repertoire into **Laying Awake EP songs** (My 2 Cents crossed out, No Cause, System, Lessons, Laying Awake, Another Day, Mopo Mafia), **"Newer Shit"** (Kims Song, One Shot, Junkey [sic], Just the Way, 10 Beers, Journey, Devil in Boston, Copperpot), **Covers** (Op Ivy, 5446, Date Rape, Rev Rock, Manu Chao crossed out, Pub), and **New Songs** (Bens Song, Josh Song, Chris Song), with per-song work notes (vocals, endings, speed, tightening).
 
-**Practice plan, 30 Nov 2005** (`files/flyers2/IMG_0440.jpg`), headed "Practice 11/30 → 2006": jam with Eric; finish "Dylan"; lyrics/horns/structure on "Chorus Song" (an early working name for "Dylan" — verified by Josh Kehoe, 22 Dec 2026, as was "Core-Us"); work on "Reggae Song"; jam out new songs 2+3 from CD; work out old songs with Scott (Laying Awake, Just the Way); clean up Kims Song, One Shot, Junky, 10 Beers, Times; tighten covers for CD (5446, Rev Rock); write or cover an acoustic song. Next show noted: **Wed 7 Dec 2005, O'Brien's, Allston** — see [Shows](shows.md). This dates the *Don't Walk Away* writing/recording push to late 2005.
+**Practice plan, 30 Nov 2005** (`files/flyers2/IMG_0440.jpg`), headed "Practice 11/30 → 2006": jam with Eric; finish "Dylan"; lyrics/horns/structure on "Chorus Song" (an early working name for "Don't Walk Away" — verified by Josh Kehoe, 23 Dec 2026, correcting his 22 Dec 2026 answer; "Core-Us" was an early working name for "Dylan"); work on "Reggae Song"; jam out new songs 2+3 from CD; work out old songs with Scott (Laying Awake, Just the Way); clean up Kims Song, One Shot, Junky, 10 Beers, Times; tighten covers for CD (5446, Rev Rock); write or cover an acoustic song. Next show noted: **Wed 7 Dec 2005, O'Brien's, Allston** — see [Shows](shows.md). This dates the *Don't Walk Away* writing/recording push to late 2005.
 
 ## Gaps
 

@@ -184,7 +184,7 @@ Plan 17 set lists are in the order played, as far as the recording goes; a camer
 
 - **Notable moments:**
   - Merch: two CDs, the old one and the new one — "the new CD is a burnt copy because we didn't get the real ones in time" ($8 for both, $5 each) (on tape, Hi8 Tape 2, 24:28). Inferred: the new CD is *Don't Walk Away*, so finished copies weren't ready by 9 Jun 2006.
-  - Moose starts to call "Chorus Song" before Don't Walk Away (on tape, Hi8 Tape 2, 31:25; song verified by Josh Kehoe, 22 Dec 2026) — see the Chorus Song conflict below.
+  - Moose starts to call "Chorus Song" before Don't Walk Away (on tape, Hi8 Tape 2, 31:25; song verified by Josh Kehoe, 22 Dec 2026) — conflict resolved 23 Dec 2026: "Chorus Song" was an early working name for Don't Walk Away (verified by Josh Kehoe; see Conflicts below).
   - Devil in Boston was not played at this show (verified by Josh Kehoe, 22 Dec 2026).
 
 ### Sat 10 Jun 2006 — Cafe Da Vinci — 2006 tour, DeLand, FL
@@ -290,15 +290,15 @@ For folding into the other pages. Each item: the claim, its evidence, the page o
 12. **"Live at Madison Arts Barn 2" is the 23 Jul 2005 show** (same eight songs in the same order as the video). The 29 Aug 2005 in the library table is the file date only.  
    *Evidence:* Hi8 Tape 4 pt 3; verified by Josh Kehoe, 23 Dec 2026.  
    *Touches:* Discography — archive holdings; Shows — recording-documented; Verification Q38  
-   *Status:* to do
-13. **27 Jul 2005: the Norfolk, VA gig was cancelled and the band played Delaware instead.** Matches the past-shows page's middle leg (27 Jul East End Cafe, Newark, DE) rather than the flyer's 27 Jul Blueplate, Norfolk. Which Delaware venue is still to confirm.  
+   *Status:* applied (folded into the wiki 23 Dec 2026; confirmed by Josh Kehoe)
+13. **27 Jul 2005: the Norfolk, VA gig was cancelled and the band played Delaware instead — the venue was Kahunaville** (verified by Josh Kehoe, 23 Dec 2026; Plan 17 never ended up playing in Norfolk, so the 26 Jul Taphouse date was also not played). Which night (26 or 27 Jul) Kahunaville fell on, and whether East End Cafe, Newark, DE (past-shows page, 27 Jul) was also played, remain open (Verification Q75).  
    *Evidence:* verified by Josh Kehoe, 23 Dec 2026; "last night in Delaware" said on 28 Jul (Hi8 Tape 5 pt 1, 26:23).  
    *Touches:* Shows — 2005 table (27 Jul row) and routing note; Verification Q16  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 23 Dec 2026; Kahunaville / Norfolk never played verified by Josh Kehoe)
 14. The past-shows page's middle leg (25 Jul World Live Cafe, Philadelphia; Delaware dates) may be what was actually played: Reserve thank Philadelphia, "the World [Live] Cafe" and Delaware from the stage on 31 Jul 2005 (inferred).  
    *Evidence:* Hi8 Tape 5 pt 2, about 27:00.  
    *Touches:* Band — history timeline note; Shows — 2005 routing note  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 23 Dec 2026 as likely/inferred; Josh Kehoe agreed)
 15. Add 2005 tour show details: Kingston 22 Jul (Reserve first); Madison 23 Jul (Plan 17 before Reserve); Circleville 28 Jul (afternoon all-ages, Reserve first, 33 West lent a guitar head); Nashua 29 Jul ("day seven", Reserve after); Harpers Ferry 31 Jul (Reserve's set on video). Set lists below.  
    *Evidence:* Hi8 Tapes 4–5 (see entries below).  
    *Touches:* Shows — 2005 table; Scene — shared bills (33 West)  
@@ -332,11 +332,11 @@ For folding into the other pages. Each item: the claim, its evidence, the page o
 
 | Topic | Wiki now says | The tapes show | Note |
 |---|---|---|---|
-| "Chorus Song" | Early working name for "Dylan" (verified by Josh Kehoe, 22 Dec 2026; Q39). | On 9 Jun 2006 Moose starts to call "Chorus Song" and the band plays Don't Walk Away (Hi8 Tape 2, 31:25; song verified by Josh Kehoe, 22 Dec 2026, who thinks Chorus Song = Don't Walk Away). Dylan was played earlier the same night (10:20). | Either the name moved between songs, or both were called that at different times. Needs Josh. |
-| 27 Jul 2005 — Norfolk, VA | 27 Jul 2005, The Blueplate, Norfolk, VA: "Played per flyer routing" (verified by Josh Kehoe, 22 Dec 2026). | The Norfolk gig was cancelled and the band played Delaware instead (verified by Josh Kehoe, 23 Dec 2026); "last night in Delaware" said on 28 Jul (Hi8 Tape 5 pt 1, 26:23). | Also check 26 Jul (The Taphouse, Norfolk): played, or replaced too? |
-| 2005 tour routing (flyer vs past-shows page) | Flyer routing confirmed as the tour dates; the past-shows page's middle leg (World Live Cafe, Kahunaville, East End Cafe) flagged as a discrepancy. | The Delaware night (above) and Reserve thanking Philadelphia and "the World [Live] Cafe" on 31 Jul (Hi8 Tape 5 pt 2, about 27:00) support the past-shows middle leg (inferred). |  |
-| "Live at Madison Arts Barn 2" date | Listed with 29 Aug 2005 (library file date); which Madison date it is was open (Q38). | It is the 23 Jul 2005 show (verified by Josh Kehoe, 23 Dec 2026; matches the Hi8 Tape 4 pt 3 set song for song). |  |
-| Dan Marotta's late-2004 shows | Already updated 23 Dec 2026: Dan drummed 13 Nov 2004 (CT Ska Fest); last show unknown (Q57). | Consistent: Dan also drummed 6 Nov 2004 at Clark (verified by Josh Kehoe, 23 Dec 2026). Not a conflict any more — adds a second date. |  |
+| "Chorus Song" | Early working name for "Dylan" (verified by Josh Kehoe, 22 Dec 2026; Q39). | On 9 Jun 2006 Moose starts to call "Chorus Song" and the band plays Don't Walk Away (Hi8 Tape 2, 31:25). Dylan was played earlier the same night (10:20). | **Resolved 23 Dec 2026:** "Chorus Song" was an early working name for "Don't Walk Away" — Josh Kehoe corrected his 22 Dec 2026 answer. Wiki fixed throughout ([Songs](songs.md); Verification Q39/Q76 answered). |
+| 27 Jul 2005 — Norfolk, VA | 27 Jul 2005, The Blueplate, Norfolk, VA: "Played per flyer routing" (verified by Josh Kehoe, 22 Dec 2026). | The Norfolk gig was cancelled and the band played Delaware instead; "last night in Delaware" said on 28 Jul (Hi8 Tape 5 pt 1, 26:23). | **Resolved 23 Dec 2026:** tape version correct — Plan 17 never ended up playing in Norfolk (26 Jul Taphouse also not played); the Delaware venue was **Kahunaville** (verified by Josh Kehoe). Exact night assignment / East End Cafe remain open (Verification Q75). Item 13 applied. |
+| 2005 tour routing (flyer vs past-shows page) | Flyer routing confirmed as the tour dates; the past-shows page's middle leg (World Live Cafe, Kahunaville, East End Cafe) flagged as a discrepancy. | The Delaware night (above) and Reserve thanking Philadelphia and "the World [Live] Cafe" on 31 Jul (Hi8 Tape 5 pt 2, about 27:00) support the past-shows middle leg (inferred). | **Resolved 23 Dec 2026:** Josh Kehoe agreed — past-shows middle leg likely played, flyer = planned routing (likely/inferred labels kept). Item 14 applied. |
+| "Live at Madison Arts Barn 2" date | Listed with 29 Aug 2005 (library file date); which Madison date it is was open (Q38). | It is the 23 Jul 2005 show (matches the Hi8 Tape 4 pt 3 set song for song). | **Resolved 23 Dec 2026:** confirmed by Josh Kehoe. Item 12 applied ([Discography](discography.md), [Shows](shows.md); Verification Q38). |
+| Dan Marotta's late-2004 shows | Already updated 23 Dec 2026: Dan drummed 13 Nov 2004 (CT Ska Fest); last show unknown (Q57). | Consistent: Dan also drummed 6 Nov 2004 at Clark (verified by Josh Kehoe, 23 Dec 2026). | **Closed 23 Dec 2026:** not a conflict — adds a second date; Josh Kehoe confirmed ok. |
 
 ## Open questions from the tapes
 
@@ -345,8 +345,8 @@ Copied into [Verification](verification.md) as Q72–Q78 (23 Dec 2026).
 - **Sarasota, 11 Jun 2006:** venue name (Josh doesn't remember), and the last band's real name (heard as "Shoulda Been Swallowed").
 - **The Pit, 9 Jun 2006:** name of the closing horn band from St. Petersburg, FL (heard as "Cam Jordan").
 - **DeLand, 10 Jun 2006:** name of the punk band on the porch stage before Plan 17.
-- **27 Jul 2005:** which Delaware venue (East End Cafe, Newark, per the past-shows page?) — and was 26 Jul in Norfolk played?
-- **"Chorus Song":** Dylan, Don't Walk Away, or both at different times? (see conflicts)
+- **27 Jul 2005:** ~~which Delaware venue — and was 26 Jul in Norfolk played?~~ Answered 23 Dec 2026: venue was Kahunaville; Norfolk never played. Still open: which night Kahunaville fell on and whether East End Cafe was also played (Verification Q75).
+- **"Chorus Song":** ~~Dylan, Don't Walk Away, or both at different times?~~ Answered 23 Dec 2026: early working name for "Don't Walk Away" (verified by Josh Kehoe; see Conflicts).
 - **Clark, 6 Nov 2004:** Kim McCabe was a member until Feb 2005 but isn't in the lineup Josh gave for this show — was she there? Who else was on the Hungerpalooza bill?
 - **31 Jul 2005, Harpers Ferry:** Plan 17's own set isn't on these tapes — is it on another tape?
 

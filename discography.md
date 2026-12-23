@@ -128,7 +128,7 @@ Beyond the releases and the shelved album, Josh's Music library holds live recor
 | 6_28_05 Session | 30 Jun 2005 | 3 untitled tracks |
 | Live @ Priority | 3 Aug 2005 | 6 tracks: Moose Ballad, Skippin' School, Bombshell, Fridaze, Bus Driver Cal, Mopo Mafia — matches the *Live @ Priority* (2002) release listing exactly |
 | Live @ Priority (rejects) | 3 Aug 2005 | 6 tracks: Skankin' Scott, Astro Pizza, Shaws, Mr. Belvedere, Help, Joyride |
-| Live at Madison Arts Barn 2 | 29 Aug 2005 | 8 tracks: One Shot, Times, Kims Song, Date Rape, Junky, Revolution Rock, Copperpot, 10 Beers |
+| Live at Madison Arts Barn 2 | 29 Aug 2005 (file date) | 8 tracks: One Shot, Times, Kims Song, Date Rape, Junky, Revolution Rock, Copperpot, 10 Beers. **This is the 23 Jul 2005 Madison Arts Barn show** — same eight songs in the same order as the Hi8 video (Hi8 Tape 4 pt 3; verified by Josh Kehoe, 23 Dec 2026; [Hi8 archive](hi8-archive.md)); 29 Aug 2005 is the file date only |
 | Feb 18 06 | 20 Feb 2006 | Junky, Kims Song |
 | New Demos | 8 Mar 2006 | 11 tracks: 18 Wheels of Justice, 5446, Chester Copperpot, Chorus Song, Dylan, Just the Way, Junky, Kims Song, One Shot, Times, 10 Beers |
 | RM (rough mixes) | 25 Apr 2006 | 10 Beers RM2, 18 beers FM1, 5446 RM 1, Copperpot FM1, Core-Us FM1 |
