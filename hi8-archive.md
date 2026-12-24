@@ -2,11 +2,11 @@
 
 See also: [Shows](shows.md) · [Songs](songs.md) · [Members](members.md) · [Verification](verification.md)
 
-**Last updated:** 23 Dec 2026 — 6 tapes digitized so far (14 recordings), 8 Plan 17 sets with set lists. Generated from the tape index; Proposed wiki changes below are for folding into the other pages.
+**Last updated:** 24 Dec 2026 — 12 tapes digitized so far (42 recordings), 15 Plan 17 sets with set lists. Generated from the tape index; Proposed wiki changes below are for folding into the other pages.
 
 ## About the Hi8 archive
 
-Josh Kehoe's Hi8 camcorder tapes of Plan 17 (about 10–20 tapes, roughly 2004–2006), digitized in Dec 2026. Each tape was played on the original camera and captured with sound; the capture splits a tape at blank stretches, so one tape can become several recordings ("parts"). Each recording was indexed into scenes and song chapters, with the camera's own date/time stamp read from the picture where it was switched on. The video itself is not published here.
+Josh Kehoe's Hi8 camcorder tapes of Plan 17 (about 10–20 tapes, roughly 2003–2006), digitized in Dec 2026. Each tape was played on the original camera and captured with sound; the capture splits a tape at blank stretches, so one tape can become several recordings ("parts"). Each recording was indexed into scenes and song chapters, with the camera's own date/time stamp read from the picture where it was switched on. The video itself is not published here.
 
 **How to cite:** "Hi8 Tape N pt M, mm:ss" — the time is from the start of that recording (tapes with a single recording are cited as "Hi8 Tape N, mm:ss").
 
@@ -28,16 +28,222 @@ Josh Kehoe's Hi8 camcorder tapes of Plan 17 (about 10–20 tapes, roughly 2004�
 | Hi8 Tape 4 pt 2 | 23 Jul 2005 | Green room at the Madison Arts Barn before the show | 1:32 |
 | Hi8 Tape 4 pt 3 | 23 Jul 2005 | Plan 17's set at the Madison Arts Barn, Madison, CT | 29:53 |
 | Hi8 Tape 5 pt 1 | 28 Jul 2005–29 Jul 2005 | Townley Hall, Circleville, NY: Reserve, then Plan 17; next night Club Drifters, Nashua, NH: part of Plan 17's set, then Reserve | 91:25 |
-| Hi8 Tape 5 pt 2 | 31 Jul 2005 | Reserve's set at Harpers Ferry, tour finale (Plan 17's set that night is not on the tape) | 31:05 |
+| Hi8 Tape 5 pt 2 | 31 Jul 2005 | Reserve's set at Harpers Ferry, tour finale (Plan 17's set that night is on Hi8 Tape 12 pt 2) | 31:05 |
 | Hi8 Tape 6 pt 1 | 6 Nov 2004 | Chris Banner, a longtime friend of the band, records a tribute to Plan 17 the night before the Clark show | 4:34 |
 | Hi8 Tape 6 pt 2 | 6 Nov 2004 | Under a minute in the van, probably on the way to the Clark show | 0:54 |
 | Hi8 Tape 6 pt 3 | 6 Nov 2004 | Plan 17's set at Clark University (Hungerpalooza), Worcester, MA | 21:51 |
 | Hi8 Tape 6 pt 4 | New Year's Eve, probably 31 Dec 2004 (no date stamp) | New Year's Eve with friends (probably 2004); no performance | 3:11 |
 | Hi8 Tape 6 pt 5 | 25 Jun 2005 | In the van on the day of the Emergenza National Final at the Avalon | 2:12 |
+| Hi8 Tape 7 pt 1 | 17 Jul 2004 | Madison Arts Barn, Madison, CT: the drive there and Plan 17's set, 17 Jul 2004 | 52:37 |
+| Hi8 Tape 7 pt 2 | 23 Aug 2004 | A few minutes of black footage (camera running, 23 Aug 2004); nothing usable | 2:47 |
+| Hi8 Tape 7 pt 3 | 2 Oct 2004 | Madison Arts Barn, Madison, CT: Plan 17's set, 2 Oct 2004 (no date stamp) | 29:37 |
+| Hi8 Tape 8 pt 1 | undated | Practice at Priority Music, Hanson, MA, with a tour of the building (no date stamp; early 2004) | 26:41 |
+| Hi8 Tape 8 pt 2 | undated | The same practice, continued (no date stamp) | 43:04 |
+| Hi8 Tape 8 pt 3 | 11 Feb 2004 | Studio session at the Art Institute of Boston, night of 10–11 Feb 2004: setup, roll call, tracking Junky and One Shot | 28:15 |
+| Hi8 Tape 8 pt 4 | 11 Feb 2004 | Studio session, 3–4 a.m. on 11 Feb 2004: horn overdubs, wrapping up | 17:04 |
+| Hi8 Tape 8 pt 5 | 24 Feb 2004 | Under a minute in the van, 24 Feb 2004 | 0:43 |
+| Hi8 Tape 8 pt 6 | 24 Feb 2004 | A second studio night, 24 Feb 2004 (under 3 minutes) | 2:47 |
+| Hi8 Tape 9 pt 1 | 26 Feb 2004 | Plan 17's set at the Hawks Nest, University of Hartford, CT, 26 Feb 2004, then part of Badfish's set | 42:35 |
+| Hi8 Tape 9 pt 2 | 28 Feb 2004 | A night with friends; no performance | 10:09 |
+| Hi8 Tape 9 pt 3 | 7 Mar 2004 | Thew flies Moose, Dan and a friend in a small plane; then friends' freestyle rap (not band) | 29:58 |
+| Hi8 Tape 9 pt 4 | 17 Mar 2004 | St. Patrick's Day at The Drop Zone, Cumberland, RI: van before the show, another band, Plan 17's set | 35:51 |
+| Hi8 Tape 10 pt 1 | 11 Feb 2006 | A party with friends; no performance | 36:01 |
+| Hi8 Tape 10 pt 2 | 17 Feb 2006 | Don't Walk Away recording session at Priority, day 1: Junky take and playback | 21:20 |
+| Hi8 Tape 10 pt 3 | 18 Feb 2006 | Session, day 2: Joe Coombs records a rap track; Junky overdubs | 28:25 |
+| Hi8 Tape 10 pt 4 | 18 Feb 2006 | Playback of Joe Coombs's rap track from the session | 4:30 |
+| Hi8 Tape 10 pt 5 | 25 Feb 2006 | A party with friends; no performance | 11:31 |
+| Hi8 Tape 10 pt 6 | 21 Apr 2006 | A camping trip with friends; no performance | 8:38 |
+| Hi8 Tape 10 pt 7 | 22 Apr 2006 | The camping trip, next day; no performance | 11:41 |
+| Hi8 Tape 11 pt 1 | 27 Sep 2003–30 Dec 2003 | Van ride to the Hawks Nest, Hartford, CT (27 Sep 2003) with a clip of the show; band "van meeting" at Priority (30 Dec 2003); a short clip with friends; TV recorded over the end | 40:34 |
+| Hi8 Tape 11 pt 2 | 23 Jan 2004 | Friends on a frozen pond; no band content | 46:14 |
+| Hi8 Tape 11 pt 3 | 24 Jan 2004 | Friends on a frozen pond; no band content | 9:54 |
+| Hi8 Tape 11 pt 4 | 24 Jan 2004 | Friends on a frozen pond; no band content | 16:57 |
+| Hi8 Tape 11 pt 5 | 24 Jan 2004 | Friends on a frozen pond; no band content | 2:01 |
+| Hi8 Tape 12 pt 1 | 27 Jul 2005 | 2005 tour: Plan 17's set at East End Cafe, Newark, DE, then Reserve's set | 74:38 |
+| Hi8 Tape 12 pt 2 | 31 Jul 2005 | 2005 tour finale: Plan 17's set at Harpers Ferry, Allston (the set missing from Tape 5) | 37:31 |
+| Hi8 Tape 12 pt 3 | 8 Oct 2005 | Two minutes with friends at a party; no band content | 2:13 |
 
 ## Shows and days on tape
 
 Plan 17 set lists are in the order played, as far as the recording goes; a camera stop can hide songs.
+
+### Sat 27 Sep 2003 — Hawks Nest, University of Hartford, Hartford, CT
+
+- **Recordings:** Hi8 Tape 11 pt 1
+- **Date and place:** "This ends the van ride to Connecticut; today's date is the 27th of September in the year 2003" (on tape, Hi8 Tape 11 pt 1, 9:43). Venue and date verified by Josh Kehoe, 24 Dec 2026. The van and show clips have no date stamp; on the tape they sit between clips stamped 29 and 30 Dec 2003 (older footage left between later recordings, inferred).
+- **Bill:** Not recorded on tape.
+- **Plan 17 lineup:** Steve "Moose" Moore (vocals), Josh Kehoe (guitar), Chris Johnson (bass), Dan Marotta (drums), Michael "Gully" Gully-Santiago (tenor sax), Kim McCabe (tenor sax), Jay Wolan (trombone) — introduced one by one in the van by Jay Wolan (on tape, Hi8 Tape 11 pt 1, 1:57–4:56; verified by Josh Kehoe, 24 Dec 2026). Thew joined soon after (per Josh).
+- **Set list:**
+
+   1. **One Shot** — Hi8 Tape 11 pt 1, 10:58 (inferred — likely)
+
+- **Notable moments:**
+  - Jay Wolan "hosts" the van ride and introduces the band: "on vocals and van driving, Moose", Josh on guitar, Gully on tenor sax ("no longer the new kid"), Dan on drums with a new mohawk, Chris Johnson on bass, Kim McCabe on tenor sax, and "your host, Jay Wolan, trombone player at large" (on tape, Hi8 Tape 11 pt 1, 1:57–4:56).
+  - Only a short, dark clip of the show survives (on tape, Hi8 Tape 11 pt 1, 10:30–13:30).
+
+### Tue 30 Dec 2003 — Band "van meeting" at Priority, Hanson, MA
+
+- **Recordings:** Hi8 Tape 11 pt 1
+- **Date and place:** Camera date stamp 30 Dec 2003 (on tape). Outside Priority Music.
+- **Plan 17 lineup:** Moose, Josh, Chris and Jay Wolan are heard; others present (on tape).
+- **Notable moments:**
+  - "This is the van meeting" (on tape, Hi8 Tape 11 pt 1, 16:10): plans for shirts with Plan 17 big and the Mopo Mafia design, to be silk-screened (14:40–15:00); praise for a new song "we all put into" (15:38).
+  - Jay Wolan on the effort it will take "to make this East Coast tour work and escalate it so that we can be playing, hopefully eventually, every weekend" (on tape, Hi8 Tape 11 pt 1, 16:35).
+  - Press kits: about 20–23 made so far, with photos for 8×10s (on tape, Hi8 Tape 11 pt 1, 19:57–22:18).
+  - The band can't practice — locked out of the practice room over unpaid rent (on tape, Hi8 Tape 11 pt 1, 24:42).
+
+### Early 2004 — Practice at Priority Music, Hanson, MA
+
+- **Recordings:** Hi8 Tape 8 pt 1, Hi8 Tape 8 pt 2
+- **Date and place:** No date stamp. Before the 10–11 Feb 2004 studio session later on the same tape, and "that was last winter" of an earlier practice room (on tape, Hi8 Tape 8 pt 1, 5:15) — early 2004 (verified by Josh Kehoe, 23 Dec 2026). Place: "our humble abode called Priority" (0:24).
+- **Plan 17 lineup:** Practice; presumably the same eight-piece lineup as the Feb 2004 studio session (inferred). Jay Wolan is there (on tape).
+- **Set list:**
+
+   1. **Junky** — Hi8 Tape 8 pt 1, 19:25 (inferred — likely)
+   2. **Devil in Boston** — Hi8 Tape 8 pt 1, 25:00 (verified by Josh Kehoe, 23 Dec 2026)
+   3. **Devil in Boston** — Hi8 Tape 8 pt 1, 26:13 (verified by Josh Kehoe, 23 Dec 2026)
+   4. **Devil in Boston** — Hi8 Tape 8 pt 2, 0:00 (verified by Josh Kehoe, 23 Dec 2026)
+   5. **System** — Hi8 Tape 8 pt 2, 5:32 (verified by Josh Kehoe, 23 Dec 2026)
+   6. **Lessons** — Hi8 Tape 8 pt 2, 8:36 (inferred — likely)
+   7. **My2Cents** — Hi8 Tape 8 pt 2, 12:39 (verified by Josh Kehoe, 23 Dec 2026)
+   8. **One Shot** — Hi8 Tape 8 pt 2, 15:05 (inferred — likely)
+   9. **No Cause for Concern** — Hi8 Tape 8 pt 2, 19:59 (verified by Josh Kehoe, 23 Dec 2026)
+   10. **Mr. Bobby** — Hi8 Tape 8 pt 2, 28:25 (verified by Josh Kehoe, 23 Dec 2026)
+   11. **Shaws** — Hi8 Tape 8 pt 2, 34:10 (verified by Josh Kehoe, 23 Dec 2026)
+   12. **10 Beers** — Hi8 Tape 8 pt 2, 38:17 (on tape)
+
+- **Notable moments:**
+  - A tour of the Priority Music building: the hallway of metal bands, the pool table, the candy machine where "D6 once was" (D-6 is thanked in the *Laying Awake* booklet), an R2-D2 the band admits breaking, and the band's earlier room 208 (on tape, Hi8 Tape 8 pt 1, 0:24–5:30).
+  - "We are the only ska band in here" (on tape, Hi8 Tape 8 pt 1, 5:40).
+  - Moose suggests a call-and-response arrangement for Devil in Boston, with the horns answering each sung line; they try it and go back to the regular way (on tape, Hi8 Tape 8 pt 1, 23:41–26:13; song verified by Josh Kehoe, 23 Dec 2026).
+  - "What's your new song called? The newest one?" — "Ah Dude" (on tape, Hi8 Tape 8 pt 2, 24:05).
+  - "We already played System… we gotta go back to Ten Beers" (on tape, Hi8 Tape 8 pt 2, 37:58).
+
+### Tue–Wed 10–11 Feb 2004 — Studio session, Art Institute of Boston, Boston, MA
+
+- **Recordings:** Hi8 Tape 8 pt 3, Hi8 Tape 8 pt 4, Hi8 Tape 8 pt 6
+- **Date and place:** Studio: the Art Institute of Boston (verified by Josh Kehoe, 23 Dec 2026); engineer named on tape as Ryan Donnelly (on tape, Hi8 Tape 8 pt 3, 11:53). Camera date stamp 11 Feb 2004 (on tape, Hi8 Tape 8 pt 4); "we open live here at 3:09 in the morning… February 11th" (4:53); "it's Wednesday now" (Hi8 Tape 8 pt 3, 25:08). A second night at the same studio is stamped 24 Feb 2004 (Hi8 Tape 8 pt 6).
+- **Plan 17 lineup:** Steve "Moose" Moore (vocals), Josh Kehoe (guitar), Chris Johnson (bass), Dan Marotta (drums), Kim McCabe (tenor sax), Michael "Gully" Gully-Santiago (tenor sax), Jay Wolan (trombone), Matt — Matthew "Thew" Champney (trumpet; verified by Josh Kehoe, 23 Dec 2026), named in a roll call (on tape, Hi8 Tape 8 pt 3, 2:03–2:33).
+- **Set list:**
+
+   1. **One Shot** — Hi8 Tape 8 pt 3, 19:10 (verified by Josh Kehoe, 23 Dec 2026)
+   2. **Junky** — Hi8 Tape 8 pt 4, 1:30 (verified by Josh Kehoe, 23 Dec 2026)
+   3. **10 Beers** — Hi8 Tape 8 pt 4, 7:35 (verified by Josh Kehoe, 23 Dec 2026)
+
+- **Notable moments:**
+  - "We have free recording… we should be paying like $150 an hour for this" (on tape, Hi8 Tape 8 pt 3, 26:49–26:55).
+  - "We definitely got to edit this down to a DVD someday. Hello, future fans" (on tape, Hi8 Tape 8 pt 3, 26:36–26:42).
+  - "Almost four o'clock in the morning, and we're wrapping it up" (on tape, Hi8 Tape 8 pt 4, 16:30) — matching the site news about the Feb 2004 session finishing at 4 a.m.
+  - 24 Feb 2004: back at the same studio, setting up to record bass and guitar first (on tape, Hi8 Tape 8 pt 6).
+
+### Thu 26 Feb 2004 — Hawks Nest, University of Hartford (with Badfish), Hartford, CT
+
+- **Recordings:** Hi8 Tape 9 pt 1
+- **Date and place:** Camera date stamp 26 Feb 2004 (on tape); show verified by Josh Kehoe, 24 Dec 2026. Matches the past-shows page (26 Feb 2004, Hawks Nest, with Badfish).
+- **Bill:** Badfish (Sublime tribute) headlined; part of their set follows on the tape (on tape, Hi8 Tape 9 pt 1, 26:12 to the end).
+- **Plan 17 lineup:** Not recorded in full. Jay Wolan is on trombone ("You ready, Jay?" before the 10 Beers count-in, on tape, Hi8 Tape 9 pt 1, 23:18; Jay Wolan verified by Josh Kehoe, 24 Dec 2026).
+- **Set list:**
+
+   1. **Junky** — Hi8 Tape 9 pt 1, 0:25 (on tape)
+   2. **System** — Hi8 Tape 9 pt 1, 3:30 (on tape)
+   3. **Lessons** — Hi8 Tape 9 pt 1, 6:47 (verified by Josh Kehoe, 24 Dec 2026)
+   4. **One Shot** — Hi8 Tape 9 pt 1, 9:50 (on tape)
+   5. **No Cause for Concern** — Hi8 Tape 9 pt 1, 15:30 (verified by Josh Kehoe, 24 Dec 2026)
+   6. **Shaws** — Hi8 Tape 9 pt 1, 18:09 (verified by Josh Kehoe, 24 Dec 2026)
+   7. **Laying Awake** — Hi8 Tape 9 pt 1, 20:49 (verified by Josh Kehoe, 24 Dec 2026)
+   8. **10 Beers** — Hi8 Tape 9 pt 1, 23:23 (verified by Josh Kehoe, 24 Dec 2026)
+
+- **Notable moments:**
+  - "Hey everyone, we're Plan 17 from Boston, Massachusetts. This one's called Junky" (on tape, Hi8 Tape 9 pt 1, 0:17).
+  - System plugged as "on our CD… for sale for $6" (on tape, Hi8 Tape 9 pt 1, 3:24).
+  - Closing plug: "we're playing again April 3rd, Madison Arts Barn, Madison, Connecticut" (on tape, Hi8 Tape 9 pt 1, 26:02).
+
+### Sun 7 Mar 2004 — Thew flies the band, A small airfield (not named)
+
+- **Recordings:** Hi8 Tape 9 pt 3
+- **Date and place:** Camera date stamp 7 Mar 2004 (on tape).
+- **Plan 17 lineup:** Thew, a pilot, flies Moose, Dan and a friend (verified by Josh Kehoe, 24 Dec 2026).
+- **Notable moments:**
+  - "Flying Lessons 101" (on tape, Hi8 Tape 9 pt 3, 7:51): a flight in a small plane, a Skyhawk (18:06), with nerves about the short runway (6:30) (on tape, Hi8 Tape 9 pt 3, 4:40–18:30).
+
+### Wed 17 Mar 2004 — The Drop Zone — St. Patrick's Day, Cumberland, RI
+
+- **Recordings:** Hi8 Tape 9 pt 4
+- **Date and place:** Camera date stamp 17 Mar 2004 (on tape); "Happy St. Patrick's Day" from the stage (10:43). Venue verified by Josh Kehoe, 24 Dec 2026; matches the flyer ("The Return of Steelshed").
+- **Bill:** Another band plays before Plan 17 (on tape, Hi8 Tape 9 pt 4, 4:40–10:00); its name isn't heard and Josh doesn't know it.
+- **Plan 17 lineup:** Josh Kehoe (guitar), Chris Johnson (bass), Steve "Moose" Moore (vocals), Dan Marotta (drums), Jay Wolan (trombone), Kim McCabe (tenor sax), Michael "Gully" Gully-Santiago (tenor sax) (verified by Josh Kehoe, 24 Dec 2026).
+- **Set list:**
+
+   1. **Devil in Boston** — Hi8 Tape 9 pt 4, 10:43 (on tape)
+   2. **Revolution Rock** — Hi8 Tape 9 pt 4, 13:25 (on tape)
+   3. **Junky** — Hi8 Tape 9 pt 4, 17:28 (verified by Josh Kehoe, 24 Dec 2026)
+   4. **Shaws** — Hi8 Tape 9 pt 4, 20:24 (verified by Josh Kehoe, 24 Dec 2026)
+   5. **One Shot** — Hi8 Tape 9 pt 4, 23:05 (on tape)
+   6. **Just the Way** — Hi8 Tape 9 pt 4, 27:13 (on tape)
+   7. **No Cause for Concern** — Hi8 Tape 9 pt 4, 29:34 (verified by Josh Kehoe, 24 Dec 2026)
+   8. **Journey** — Hi8 Tape 9 pt 4, 32:24 (verified by Josh Kehoe, 24 Dec 2026)
+   9. **Pub** — Hi8 Tape 9 pt 4, 35:24 (on tape)
+
+- **Notable moments:**
+  - Set time from the van: "We have from 8:50 to 9:50" (on tape, Hi8 Tape 9 pt 4, 1:02).
+  - Revolution Rock introduced as "a Clash song" (on tape, Hi8 Tape 9 pt 4, 13:15).
+  - The crowd is asked to choose "No Cause or Just the Way"; the band plays Just the Way ("a new one") and then No Cause (on tape, Hi8 Tape 9 pt 4, 26:53–27:15).
+  - "This song is called Journey… it's about being with your friends" (on tape, Hi8 Tape 9 pt 4, 31:53) — a Plan 17 original that was never recorded (verified by Josh Kehoe, 24 Dec 2026).
+  - Pub introduced as a Darkbuster cover; the tape ends mid-song (on tape, Hi8 Tape 9 pt 4, 35:13–35:51).
+
+### Sat 17 Jul 2004 — Madison Arts Barn, Madison, CT
+
+- **Recordings:** Hi8 Tape 7 pt 1
+- **Date and place:** Camera date stamp 17 Jul 2004; "Plan 17, July 17th… Madison Arts Barn! We're on our way" in the van (on tape, Hi8 Tape 7 pt 1, 0:23–0:31); "Hello Madison!" from the stage (3:35). Set from 7:45 PM by the camera clock, filmed from the back of the hall.
+- **Bill:** Other bands not identified ("come in and watch the next band that's playing", on tape, Hi8 Tape 7 pt 1, 2:35).
+- **Plan 17 lineup:** Josh Kehoe (guitar), Chris Johnson (bass), Steve "Moose" Moore (vocals), Dan Marotta (drums), Michael "Gully" Gully-Santiago (tenor sax), Kim McCabe (tenor sax), Ben Howe (trombone) — no trumpet (verified by Josh Kehoe, 23 Dec 2026).
+- **Set list:**
+
+   1. **Just the Way** — Hi8 Tape 7 pt 1, 3:40 (verified by Josh Kehoe, 23 Dec 2026)
+   2. **Kim's Song** — Hi8 Tape 7 pt 1, 6:08 (on tape)
+   3. **Lessons** — Hi8 Tape 7 pt 1, 9:51 (verified by Josh Kehoe, 23 Dec 2026)
+   4. **Revolution Rock** — Hi8 Tape 7 pt 1, 17:57 (verified by Josh Kehoe, 23 Dec 2026)
+   5. **My2Cents** — Hi8 Tape 7 pt 1, 22:48 (on tape, announced)
+   6. **Chester Copperpot** — Hi8 Tape 7 pt 1, 25:56 (on tape, announced)
+   7. **Devil in Boston** — Hi8 Tape 7 pt 1, 29:46 (on tape, announced)
+   8. **Date Rape** — Hi8 Tape 7 pt 1, 32:48 (on tape, announced)
+   9. **No Cause for Concern** — Hi8 Tape 7 pt 1, 37:35 (on tape, announced)
+   10. **Junky** — Hi8 Tape 7 pt 1, 40:36 (on tape, announced)
+   11. **10 Beers** — Hi8 Tape 7 pt 1, 43:30 (on tape, announced)
+   12. **Hedgecore** — Hi8 Tape 7 pt 1, 46:40 (on tape, announced)
+
+- **Notable moments:**
+  - On the drive the van's gas cap was lost in the rain, and later the van backed into a tree on the way out — both told again from the stage (on tape, Hi8 Tape 7 pt 1, 0:35–2:27 and 17:08).
+  - Merch: "t-shirts over there for sale, $12, they're new" (on tape, Hi8 Tape 7 pt 1, 16:54); the EP "for sale for $6" (37:12).
+  - The long solo around 20:25 is part of Revolution Rock (verified by Josh Kehoe, 23 Dec 2026).
+  - Monitor trouble, then thanks to the Madison Arts Barn staff (on tape, Hi8 Tape 7 pt 1, 22:11–22:36).
+  - Devil in Boston announced as "Devil in Madison" (on tape, Hi8 Tape 7 pt 1, 29:43).
+  - A free-t-shirt trivia question for the crowd (on tape, Hi8 Tape 7 pt 1, 31:34).
+  - Date Rape introduced with "we haven't played it yet" — its first time live (on tape, Hi8 Tape 7 pt 1, 32:45; verified by Josh Kehoe, 23 Dec 2026).
+  - The crowd is taught the 10 Beers chorus (on tape, Hi8 Tape 7 pt 1, 43:27); "Thank you very much, Madison", then Hedgecore as the encore (46:14–46:42).
+
+### Sat 2 Oct 2004 — Madison Arts Barn, Madison, CT
+
+- **Recordings:** Hi8 Tape 7 pt 3
+- **Date and place:** No date stamp on this set (camera clock 6:05–6:34 PM). The audio is the same performance as the "Live at Madison Arts Barn" recording in Josh's library, track for track (inferred from an audio match), and the set comes after footage stamped 23 Aug 2004 on the tape; venue and date verified by Josh Kehoe, 23 Dec 2026.
+- **Bill:** Not recorded on tape.
+- **Plan 17 lineup:** Josh Kehoe (guitar), Dan Marotta (drums), Steve "Moose" Moore (vocals), Chris Johnson (bass), Michael "Gully" Gully-Santiago (tenor sax), Matthew "Thew" Champney (trumpet), Ben Howe (trombone) (verified by Josh Kehoe, 23 Dec 2026). "Gully on the saxophone… Ben Howe on the trombone" (on tape, Hi8 Tape 7 pt 3, 15:03–15:16).
+- **Set list:**
+
+   1. **Just the Way** — Hi8 Tape 7 pt 3, 0:05 (on tape, announced)
+   2. **Kim's Song** — Hi8 Tape 7 pt 3, 2:02 (inferred — strong sound match to other tapes)
+   3. **One Shot** — Hi8 Tape 7 pt 3, 5:32 (inferred — strong sound match to other tapes)
+   4. **Lessons** — Hi8 Tape 7 pt 3, 8:48 (on tape, announced)
+   5. **Revolution Rock** — Hi8 Tape 7 pt 3, 12:29 (on tape, announced)
+   6. **Junky** — Hi8 Tape 7 pt 3, 16:39 (inferred — strong sound match to other tapes)
+   7. **5446** — Hi8 Tape 7 pt 3, 19:06 (on tape, announced)
+   8. **Chester Copperpot** — Hi8 Tape 7 pt 3, 23:29 (on tape, announced)
+   9. **Hedgecore** — Hi8 Tape 7 pt 3, 27:27 (on tape, announced)
+
+- **Notable moments:**
+  - Lessons introduced as "off our CD… only six bucks" (on tape, Hi8 Tape 7 pt 3, 8:53).
+  - Junky introduced as "the fastest song" (on tape, Hi8 Tape 7 pt 3, 16:39); Chester Copperpot as "from a movie called The Goonies" (23:22).
+  - Last song Hedgecore: "Will you dance to an Operation Ivy cover?" (on tape, Hi8 Tape 7 pt 3, 26:43–27:06).
 
 ### Sat 6 Nov 2004 — Clark University — "Hungerpalooza", Worcester, MA
 
@@ -117,6 +323,31 @@ Plan 17 set lists are in the order played, as far as the recording goes; a camer
   - Chester Copperpot introduced as the Goonies character (on tape, Hi8 Tape 4 pt 3, 23:08).
   - This set is the recording "Live at Madison Arts Barn 2" in Josh's library: same eight songs in the same order (verified by Josh Kehoe, 23 Dec 2026).
 
+### Wed 27 Jul 2005 — East End Cafe — 2005 tour, Newark, DE
+
+- **Recordings:** Hi8 Tape 12 pt 1
+- **Date and place:** Camera date stamp 27 Jul 2005; "It's great to be in Newark, Delaware" (on tape, Hi8 Tape 12 pt 1, 4:11); "it's a Wednesday night… in Delaware… day six of the tour" (31:05). Venue verified by Josh Kehoe, 24 Dec 2026.
+- **Bill:** Plan 17, Substatic ("playing up next after us", on tape, Hi8 Tape 12 pt 1, 18:22) and Reserve, whose set follows on the tape (35:45 to the end; "We're Reserve, we're from Boston", 1:12:24) (verified by Josh Kehoe, 24 Dec 2026).
+- **Plan 17 lineup:** Steve "Moose" Moore (vocals), Josh Kehoe (guitar), Chris Johnson (bass), Scott Cappellini (drums), Matthew "Thew" Champney (trumpet), Ben Howe (trombone) — a six-piece with no saxophone (verified by Josh Kehoe, 23 Dec 2026, for the 2005 tour).
+- **Set list:**
+
+   1. **Dylan** — Hi8 Tape 12 pt 1, 0:21 (verified by Josh Kehoe, 24 Dec 2026)
+   2. **Kim's Song** — Hi8 Tape 12 pt 1, 4:30 (verified by Josh Kehoe, 24 Dec 2026)
+   3. **One Shot** — Hi8 Tape 12 pt 1, 8:00 (verified by Josh Kehoe, 24 Dec 2026)
+   4. **Just the Way** — Hi8 Tape 12 pt 1, 12:23 (verified by Josh Kehoe, 24 Dec 2026)
+   5. **Chester Copperpot** — Hi8 Tape 12 pt 1, 14:50 (verified by Josh Kehoe, 24 Dec 2026)
+   6. **Pub** — Hi8 Tape 12 pt 1, 19:11 (verified by Josh Kehoe, 24 Dec 2026)
+   7. **Times** — Hi8 Tape 12 pt 1, 21:05 (verified by Josh Kehoe, 24 Dec 2026)
+   8. **Junky** — Hi8 Tape 12 pt 1, 24:00 (verified by Josh Kehoe, 24 Dec 2026)
+   9. **Revolution Rock** — Hi8 Tape 12 pt 1, 27:05 (verified by Josh Kehoe, 24 Dec 2026)
+   10. **5446** — Hi8 Tape 12 pt 1, 31:37 (verified by Josh Kehoe, 24 Dec 2026)
+
+- **Notable moments:**
+  - "Times" introduced as "a brand new song" (on tape, Hi8 Tape 12 pt 1, 21:09; title verified by Josh Kehoe, 24 Dec 2026).
+  - 5446 introduced under the running joke title "Riding with the Animals" (on tape, Hi8 Tape 12 pt 1, 31:37).
+  - A small Wednesday crowd: Reserve give their CDs away to the few who stayed — "this is the best Wednesday we've had in a while" (on tape, Hi8 Tape 12 pt 1, 45:11 and 50:09).
+  - During Reserve's set someone is thanked as "Ed" (on tape, Hi8 Tape 12 pt 1, 1:06:25) — likely Eddie Flanagan (verified by Josh Kehoe, 24 Dec 2026); whether he sat in is possible only.
+
 ### Thu 28 Jul 2005 — Townley Hall — 2005 tour, Circleville, NY
 
 - **Recordings:** Hi8 Tape 5 pt 1
@@ -159,11 +390,47 @@ Plan 17 set lists are in the order played, as far as the recording goes; a camer
 
 ### Sun 31 Jul 2005 — Harpers Ferry — 2005 tour finale, Allston (Boston), MA
 
-- **Recordings:** Hi8 Tape 5 pt 2
-- **Date and place:** Camera date stamp 31 Jul 2005; clock 9:56–10:27 PM (on tape).
-- **Bill:** Reserve's set only; Plan 17's set that night is not on the tape.
+- **Recordings:** Hi8 Tape 12 pt 2, Hi8 Tape 5 pt 2
+- **Date and place:** Camera date stamp 31 Jul 2005 on both tapes; Reserve's set 9:56–10:27 PM by the camera clock (Hi8 Tape 5 pt 2). "We just got back from tour" (on tape, Hi8 Tape 12 pt 2, 0:11). Plan 17's set verified by Josh Kehoe, 24 Dec 2026.
+- **Bill:** Plan 17, Ricky Rocksteady and Reserve (verified by Josh Kehoe, 24 Dec 2026). "Reserve's next" after Plan 17 (on tape, Hi8 Tape 12 pt 2, 37:26); Reserve's set is Hi8 Tape 5 pt 2.
+- **Plan 17 lineup:** Steve "Moose" Moore (vocals), Josh Kehoe (guitar), Chris Johnson (bass), Scott Cappellini (drums), Matthew "Thew" Champney (trumpet), Ben Howe (trombone) — a six-piece with no saxophone, plus Michael "Gully" Gully-Santiago on sax ("it looks like Gully is on sax", verified by Josh Kehoe, 24 Dec 2026).
+- **Set list:**
+
+   1. **Kim's Song** — Hi8 Tape 12 pt 2, 0:18 (inferred — strong sound match to other tapes)
+   2. **Date Rape** — Hi8 Tape 12 pt 2, 3:48 (verified by Josh Kehoe, 24 Dec 2026)
+   3. **One Shot** — Hi8 Tape 12 pt 2, 7:10 (inferred — strong sound match to other tapes)
+   4. **Revolution Rock** — Hi8 Tape 12 pt 2, 11:30 (on tape)
+   5. **Times** — Hi8 Tape 12 pt 2, 15:45 (verified by Josh Kehoe, 24 Dec 2026)
+   6. **Another Day** — Hi8 Tape 12 pt 2, 19:25 (on tape)
+   7. **Junky** — Hi8 Tape 12 pt 2, 22:50 (on tape)
+   8. **Chester Copperpot** — Hi8 Tape 12 pt 2, 25:55 (on tape)
+   9. **5446** — Hi8 Tape 12 pt 2, 30:02 (inferred — strong sound match to other tapes)
+   10. **10 Beers** — Hi8 Tape 12 pt 2, 34:40 (on tape)
+
 - **Notable moments:**
-  - From the stage Reserve thank the cities and rooms of the tour, including Philadelphia, "the World [Live] Cafe" and Delaware (on tape, Hi8 Tape 5 pt 2, about 27:00) — see the routing conflict below.
+  - Plug: "Check us out at myspace.com/plan17" (on tape, Hi8 Tape 12 pt 2, 11:16).
+  - Times introduced as a song "about what we did this past week" on tour (on tape, Hi8 Tape 12 pt 2, 15:33).
+  - Merch: Plan 17 CD $5, or with a Reserve CD $8 (on tape, Hi8 Tape 12 pt 2, 19:03–19:10); CDs and shirts for sale (37:17).
+  - "Give it up for Ricky Rocksteady!" (on tape, Hi8 Tape 12 pt 2, 29:46).
+  - From the stage Reserve thank the cities and rooms of the tour, including Philadelphia, "the World [Live] Cafe" and Delaware (on tape, Hi8 Tape 5 pt 2, about 27:00).
+
+### Fri–Sat 17–18 Feb 2006 — Don't Walk Away recording session, Priority, Hanson, MA
+
+- **Recordings:** Hi8 Tape 10 pt 2, Hi8 Tape 10 pt 3, Hi8 Tape 10 pt 4
+- **Date and place:** Camera date stamps 17 and 18 Feb 2006 (on tape); the session verified by Josh Kehoe, 24 Dec 2026.
+- **Plan 17 lineup:** Engineering on the video: Luke Vail and Thew (verified by Josh Kehoe, 24 Dec 2026). Steve Foote, the album's credited engineer, isn't in the video.
+- **Set list:**
+
+   1. **Junky** — Hi8 Tape 10 pt 2, 6:33 (inferred — strong sound match to other tapes)
+   2. **Junky** — Hi8 Tape 10 pt 2, 12:00 (inferred — strong sound match to other tapes)
+   3. **Junky** — Hi8 Tape 10 pt 3, 14:18 (inferred — strong sound match to other tapes)
+   4. **Junky** — Hi8 Tape 10 pt 3, 22:00 (inferred — strong sound match to other tapes)
+   5. **Junky** — Hi8 Tape 10 pt 3, 27:20 (inferred — strong sound match to other tapes)
+
+- **Notable moments:**
+  - After listening back to Junky: "No more horns. One take, just like Rancid" (on tape, Hi8 Tape 10 pt 2, 13:36).
+  - Kim's Song, Dylan and Chester Copperpot are called out as songs to do next (on tape, Hi8 Tape 10 pt 2, 17:06–18:01).
+  - Joe Coombs, a friend of the band, records vocals for his rap track "Gangsta Party" during the session (on tape, Hi8 Tape 10 pt 3, 5:01–10:02; name verified by Josh Kehoe, 24 Dec 2026); it's played back that night (Hi8 Tape 10 pt 4).
 
 ### Fri 9 Jun 2006 — The Pit — 2006 tour, Jacksonville, FL
 
@@ -327,6 +594,122 @@ For folding into the other pages. Each item: the claim, its evidence, the page o
    *Evidence:* This page.  
    *Touches:* README — Pages and Confidence key; Sources  
    *Status:* applied (folded into the wiki 23 Dec 2026)
+22. Add the **17 Jul 2004 Madison Arts Barn** show on video, with its lineup (Josh Kehoe (guitar), Chris Johnson (bass), Steve "Moose" Moore (vocals), Dan Marotta (drums), Michael "Gully" Gully-Santiago (tenor sax), Kim McCabe (tenor sax), Ben Howe (trombone) — no trumpet) and set list: Just the Way; Kim's Song; Lessons; Revolution Rock; My2Cents; Chester Copperpot; Devil in Boston; Date Rape; No Cause for Concern; Junky; 10 Beers; encore Hedgecore.  
+   *Evidence:* Hi8 Tape 7 pt 1, 3:16–52:36 (date stamp; songs announced or verified by Josh Kehoe, 23 Dec 2026).  
+   *Touches:* Shows — 2004 (17 Jul Madison row); Members — lineup eras  
+   *Status:* to do
+23. **"Live at Madison Arts Barn" (9 tracks) is the 2 Oct 2004 Madison Arts Barn show.** Lineup: Josh, Dan Marotta, Moose, Chris Johnson, Gully, Thew, Ben Howe.  
+   *Evidence:* Audio match to Hi8 Tape 7 pt 3, track for track (inferred); date verified by Josh Kehoe, 23 Dec 2026.  
+   *Touches:* Discography — archive holdings; Shows — 2 Oct 2004 row and recording-documented; Members — drummer handover (Dan Marotta drummed 2 Oct 2004, partly answering Verification Q57)  
+   *Status:* to do
+24. **Date Rape (Sublime) was first played live on 17 Jul 2004** at the Madison Arts Barn ("we haven't played it yet").  
+   *Evidence:* Hi8 Tape 7 pt 1, 32:45; verified by Josh Kehoe, 23 Dec 2026.  
+   *Touches:* Songs — Date Rape  
+   *Status:* to do
+25. Live in 2004 on video: My2Cents (17 Jul), No Cause for Concern (17 Jul), Hedgecore (17 Jul encore and 2 Oct closer), Revolution Rock and Lessons (both dates), 5446 (2 Oct). Posting-rights caution for the covers.  
+   *Evidence:* Hi8 Tape 7 pt 1 and pt 3 set lists.  
+   *Touches:* Songs — Laying Awake / Additional songs / Cover songs  
+   *Status:* to do
+26. Horn lineups in 2004 varied by show: 17 Jul — Gully and Kim McCabe on sax, Ben Howe on trombone, no trumpet; 2 Oct and 6 Nov — Gully, Thew and Ben, without Kim (although she was a member until Feb 2005). Ben Howe was already the trombonist by 17 Jul 2004 (the May 2004 lineup lists Jay Wolan on trombone).  
+   *Evidence:* verified by Josh Kehoe, 23 Dec 2026 (lineups for each show).  
+   *Touches:* Members — lineup eras; Verification Q1  
+   *Status:* to do
+27. Merch prices 17 Jul 2004: new t-shirts $12, the EP $6; 2 Oct 2004: CD "six bucks".  
+   *Evidence:* Hi8 Tape 7 pt 1, 16:54 and 37:12; Hi8 Tape 7 pt 3, 8:53.  
+   *Touches:* Band — Merch  
+   *Status:* to do
+28. **The Feb 2004 recording session is on video: at the Art Institute of Boston (verified by Josh Kehoe, 23 Dec 2026), engineered by Ryan Donnelly (name as heard on tape), night of 10–11 Feb 2004, ending about 4 a.m.,** tracking Junky, One Shot and 10 Beers (the "3 new tracks" of the site news). A second night followed on 24 Feb 2004. The band says on tape the studio time was free.  
+   *Evidence:* Hi8 Tape 8 pts 3–4 (date stamp 11 Feb 2004; "almost four o'clock in the morning, and we're wrapping it up", pt 4, 16:30); songs by sound and verified by Josh Kehoe, 23 Dec 2026; engineer named at the boards, pt 3, 11:53; Hi8 Tape 8 pt 6 (24 Feb 2004).  
+   *Touches:* Discography — early sessions (Feb 2004); Band — timeline  
+   *Status:* to do
+29. The **"AI studio, Boston"** where "Kim's Song" and "Just the Way" were recorded in July 2004 is presumably the same Art Institute of Boston studio (inference).  
+   *Evidence:* Feb 2004 session at the Art Institute of Boston (verified by Josh Kehoe, 23 Dec 2026); site news, Jul 2004, "AI studio".  
+   *Touches:* Discography — early sessions  
+   *Status:* to do
+30. **The library folder "plan 17 - 3 songs - rough mix" (Junky, One Shot, 10 Beers) is from the Feb 2004 Art Institute of Boston session.**  
+   *Evidence:* verified by Josh Kehoe, 23 Dec 2026; the studio takes on Hi8 Tape 8 pts 3–4 also match those rough mixes by sound, better than any other version.  
+   *Touches:* Discography — archive holdings  
+   *Status:* to do
+31. **Feb 2004 lineup (eight-piece), named on tape:** Steve "Moose" Moore (vocals), Josh Kehoe (guitar), Chris Johnson (bass), Dan Marotta (drums), Kim McCabe (tenor sax), Michael "Gully" Gully-Santiago (tenor sax), Jay Wolan (trombone), Matt — Matthew "Thew" Champney (trumpet; verified by Josh Kehoe, 23 Dec 2026). Confirms Jay Wolan still on trombone and Thew on trumpet in Feb 2004.  
+   *Evidence:* Roll call, Hi8 Tape 8 pt 3, 2:03–2:33 (on tape).  
+   *Touches:* Members — lineup eras (May 2004 lineup)  
+   *Status:* to do
+32. Played at an early-2004 practice (Hi8 Tape 8 pts 1–2, songs verified by Josh Kehoe, 23 Dec 2026): System, My2Cents, No Cause for Concern, Mr. Bobby (Manu Chao cover), Shaws, Devil in Boston and 10 Beers; Junky, Lessons and One Shot by sound (inferred). Posting-rights caution for the cover.  
+   *Evidence:* Hi8 Tape 8 pt 1, 19:25–26:41; pt 2, 0:00–39:34.  
+   *Touches:* Songs — Shaws, Mr. Bobby (cover), Laying Awake songs  
+   *Status:* to do
+33. **"Ah Dude"** was the name of the band's newest song in early 2004 (presumably a working title).  
+   *Evidence:* Hi8 Tape 8 pt 2, 24:05 (on tape).  
+   *Touches:* Songs — working titles  
+   *Status:* to do
+34. Priority Music practice room, early 2004: the band had earlier used room 208 ("last winter") and was "the only ska band" practicing there.  
+   *Evidence:* Hi8 Tape 8 pt 1, 5:12 and 5:40 (on tape).  
+   *Touches:* Band — practice base  
+   *Status:* to do
+35. **Add a show: Sat 27 Sep 2003, Hawks Nest, University of Hartford, Hartford, CT.** Lineup: Steve "Moose" Moore (vocals), Josh Kehoe (guitar), Chris Johnson (bass), Dan Marotta (drums), Michael "Gully" Gully-Santiago (tenor sax), Kim McCabe (tenor sax), Jay Wolan (trombone) — no trumpet; Thew joined soon after.  
+   *Evidence:* Hi8 Tape 11 pt 1: date said on tape at the end of the van ride (9:43); lineup introduced on tape by Jay Wolan (1:57–4:56); venue, date and lineup verified by Josh Kehoe, 24 Dec 2026.  
+   *Touches:* Shows — 2003; Members — lineup eras  
+   *Status:* to do
+36. **Check the trumpet timeline:** the wiki has a Matt joining on trumpet in summer 2003, but there's no trumpet in the 27 Sep 2003 lineup, and Josh says it was likely just before Thew joined. Thew is in the Feb 2004 studio roll call (Hi8 Tape 8 pt 3) but not in the 17 Mar 2004 Drop Zone lineup Josh gave.  
+   *Evidence:* Hi8 Tape 11 pt 1, 1:57–4:56; Hi8 Tape 9 pt 4 lineup verified by Josh Kehoe, 24 Dec 2026; Hi8 Tape 8 pt 3, 2:03.  
+   *Touches:* Members — Matthew "Thew" Champney; Verification  
+   *Status:* to do
+37. **26 Feb 2004, Hawks Nest (with Badfish) is on video,** with an eight-song set: Junky, System, Lessons, One Shot, No Cause for Concern, Shaws, Laying Awake, 10 Beers. Jay Wolan on trombone.  
+   *Evidence:* Hi8 Tape 9 pt 1 (date stamp 26 Feb 2004; songs named from the stage or verified by Josh Kehoe, 24 Dec 2026).  
+   *Touches:* Shows — 2004  
+   *Status:* to do
+38. **17 Mar 2004, The Drop Zone, Cumberland, RI is on video:** set 8:50–9:50 PM; nine songs — Devil in Boston, Revolution Rock (Clash cover), Junky, Shaws, One Shot, Just the Way ("a new one"), No Cause for Concern, Journey, Pub (Darkbuster cover). Lineup: Josh Kehoe (guitar), Chris Johnson (bass), Steve "Moose" Moore (vocals), Dan Marotta (drums), Jay Wolan (trombone), Kim McCabe (tenor sax), Michael "Gully" Gully-Santiago (tenor sax). Posting-rights caution for the covers.  
+   *Evidence:* Hi8 Tape 9 pt 4 (date stamp 17 Mar 2004; set times 1:02; lineup and songs verified by Josh Kehoe, 24 Dec 2026 or named from the stage).  
+   *Touches:* Shows — 2004  
+   *Status:* to do
+39. **Add a song entry: "Journey" — a Plan 17 original that was never recorded** (not a Journey cover). Played live 17 Mar 2004 at The Drop Zone, introduced from the stage as "a song called Journey… about being with your friends". Answers Q66; the posting-rights caution can be dropped.  
+   *Evidence:* Hi8 Tape 9 pt 4, 31:53 (on tape); original and never recorded verified by Josh Kehoe, 24 Dec 2026.  
+   *Touches:* Songs — Journey (new entry); Verification Q66  
+   *Status:* to do
+40. **"Shaws" was written by Jay Wolan.**  
+   *Evidence:* verified by Josh Kehoe, 24 Dec 2026; played live 26 Feb and 17 Mar 2004 (Hi8 Tape 9 pts 1 and 4).  
+   *Touches:* Songs — Shaws  
+   *Status:* to do
+41. Thew was a pilot: on 7 Mar 2004 he flew Moose, Dan and a friend in a small plane (a Skyhawk).  
+   *Evidence:* Hi8 Tape 9 pt 3, 4:40–18:30; pilot and passengers verified by Josh Kehoe, 24 Dec 2026.  
+   *Touches:* Members — Matthew "Thew" Champney  
+   *Status:* to do
+42. **The Don't Walk Away session is on video, 17–18 Feb 2006, at Priority:** Junky takes, playback and overdubs. Luke Vail and Thew were engineering on the video (Steve Foote isn't in it). The library folder "Feb 18 06" (Junky, Kim's Song) is presumably from this session (inferred: folder date and a sound match to the Junky takes).  
+   *Evidence:* Hi8 Tape 10 pts 2–4 (date stamps 17–18 Feb 2006); session and engineers verified by Josh Kehoe, 24 Dec 2026; Junky takes match "Feb 18 06" by sound (0.56–0.72).  
+   *Touches:* Discography — Don't Walk Away; archive holdings  
+   *Status:* to do
+43. Joe Coombs, a friend of the band, recorded a rap track, "Gangsta Party", at Priority during the Feb 2006 session.  
+   *Evidence:* Hi8 Tape 10 pts 3–4 (on tape; name verified by Josh Kehoe, 24 Dec 2026).  
+   *Touches:* Scene — friends and collaborators  
+   *Status:* to do
+44. **30 Dec 2003 "van meeting":** the band planned Plan 17 / Mopo Mafia shirts and press kits (about 20–23 made), aimed to play every weekend and make an East Coast tour work, and was locked out of its practice room over unpaid rent.  
+   *Evidence:* Hi8 Tape 11 pt 1, 13:30–25:00 (on tape; OK for the wiki verified by Josh Kehoe, 24 Dec 2026).  
+   *Touches:* Band — timeline (late 2003); Merch  
+   *Status:* to do
+45. "Just the Way" was introduced live as "a new one" on 17 Mar 2004 (before its July 2004 studio recording).  
+   *Evidence:* Hi8 Tape 9 pt 4, 27:15 (on tape).  
+   *Touches:* Songs — Just the Way  
+   *Status:* to do
+46. **27 Jul 2005, East End Cafe, Newark, DE is on video** — Plan 17's full set (Dylan, Kim's Song, One Shot, Just the Way, Chester Copperpot, Pub, Times, Junky, Revolution Rock, 5446), with **Substatic** and Reserve on the bill. Confirms the 27 Jul row (East End Cafe played).  
+   *Evidence:* Hi8 Tape 12 pt 1 (date stamp 27 Jul 2005; "Newark, Delaware", 4:11; "Wednesday… day six of the tour", 31:05); venue, bill and songs verified by Josh Kehoe, 24 Dec 2026.  
+   *Touches:* Shows — 2005 table (27 Jul row); Scene — shared bills (Substatic); Verification Q75  
+   *Status:* to do
+47. **31 Jul 2005, Harpers Ferry: Plan 17's own set is on video** (Hi8 Tape 12 pt 2): Kim's Song, Date Rape (Sublime cover), One Shot, Revolution Rock (Clash cover), Times, Another Day, Junky, Chester Copperpot, 5446, 10 Beers. Also on the bill: **Ricky Rocksteady**. Gully appears to be on sax that night.  
+   *Evidence:* Hi8 Tape 12 pt 2 (date stamp 31 Jul 2005; "we just got back from tour", 0:11); venue, Date Rape, bill and Gully verified by Josh Kehoe, 24 Dec 2026; other songs named from the stage or by sound.  
+   *Touches:* Shows — 2005 table (31 Jul row); Scene — shared bills  
+   *Status:* to do
+48. **Gully still played at least one show after Nov 2004:** he appears on sax at the 31 Jul 2005 Harpers Ferry tour finale (not on the tour itself). His departure window should allow for this (guest or still a member — unknown).  
+   *Evidence:* Hi8 Tape 12 pt 2 (verified by Josh Kehoe, 24 Dec 2026: "it looks like Gully is on sax at Harpers Ferry").  
+   *Touches:* Members — roster (Gully); Verification Q1  
+   *Status:* to do
+49. **"Times" was played live on the 2005 tour** and introduced as "a brand new song" (27 Jul 2005) and as a song "about what we did this past week" (31 Jul 2005) — before its release on *Don't Walk Away* (2006).  
+   *Evidence:* Hi8 Tape 12 pt 1, 21:09; pt 2, 15:33 (on tape; title verified by Josh Kehoe, 24 Dec 2026).  
+   *Touches:* Songs — Times; Discography — Don't Walk Away  
+   *Status:* to do
+50. "Riding with the Animals" was also used as a joke title for 5446 (27 Jul 2005) and Another Day (31 Jul 2005), adding to the guard note.  
+   *Evidence:* Hi8 Tape 12 pt 1, 31:37; pt 2, 19:25 (on tape).  
+   *Touches:* Songs — guard note  
+   *Status:* to do
 
 ## Conflicts with the current wiki
 
@@ -345,10 +728,18 @@ Copied into [Verification](verification.md) as Q72–Q78 (23 Dec 2026).
 - **Sarasota, 11 Jun 2006:** venue name (Josh doesn't remember), and the last band's real name (heard as "Shoulda Been Swallowed").
 - **The Pit, 9 Jun 2006:** ~~name of the closing horn band from St. Petersburg, FL (heard as "Cam Jordan")~~ — largely answered 24 Dec 2026: full bill in [Can't Do It's past-shows archive](https://cantdoit.joshcomics.com/); closing band likely Can't Do It (inferred).
 - **DeLand, 10 Jun 2006:** name of the punk band on the porch stage before Plan 17.
-- **27 Jul 2005:** ~~which Delaware venue — and was 26 Jul in Norfolk played?~~ Answered 23–24 Dec 2026: Norfolk never played; **Kahunaville played 26 Jul 2005, East End Cafe, Newark, DE played 27 Jul 2005; The Taphouse, Ghent (billed) cancelled; Painters (24 Jul) cancelled, day off** (**verified by Josh Kehoe, 24 Dec 2026**; Verification Q75 answered).
+- **27 Jul 2005:** ~~which Delaware venue — and was 26 Jul in Norfolk played?~~ Answered 23–24 Dec 2026: Norfolk never played; **Kahunaville played 26 Jul 2005, East End Cafe, Newark, DE played 27 Jul 2005; The Taphouse, Ghent (billed) cancelled; Painters (24 Jul) cancelled, day off** (**verified by Josh Kehoe, 24 Dec 2026**; Verification Q75 answered). Plan 17's East End Cafe set is on video (Hi8 Tape 12 pt 1).
 - **"Chorus Song":** ~~Dylan, Don't Walk Away, or both at different times?~~ Answered 23 Dec 2026: early working name for "Don't Walk Away" (verified by Josh Kehoe; see Conflicts).
 - **Clark, 6 Nov 2004:** Kim McCabe was a member until Feb 2005 but isn't in the lineup Josh gave for this show — was she there? Who else was on the Hungerpalooza bill?
-- **31 Jul 2005, Harpers Ferry:** Plan 17's own set isn't on these tapes — is it on another tape?
+- **17 Jul 2004, Madison Arts Barn:** who else was on the bill? (Josh doesn't know.)
+- **2 Oct and 6 Nov 2004:** Kim McCabe isn't in the lineups Josh gave for these shows — was she away for them?
+- **"Ah Dude" (early 2004):** what became of the song — did it get another name? (Josh doesn't know.)
+- **17 Mar 2004, The Drop Zone:** which band played before Plan 17 (Steelshed, Priority One, Suggestion Box or Nuffinheads)? (Josh doesn't know.)
+- **27 Sep 2003, Hawks Nest:** who else was on the bill?
+- **30 Dec 2003:** which "new song" the band praises at the van meeting ("we all put into it").
+- **31 Jul 2005, Harpers Ferry:** ~~Plan 17's own set isn't on these tapes~~ Answered 24 Dec 2026: it's on Hi8 Tape 12 pt 2. Still open: was Gully a guest that night or still a member?
+- **Ricky Rocksteady (31 Jul 2005):** who is he — a solo act, or with a band?
+- **27 Jul 2005:** did Eddie Flanagan sit in with Reserve ("Thanks, Ed", Hi8 Tape 12 pt 1, 1:06:25)?
 
 ---
 
