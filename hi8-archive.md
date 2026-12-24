@@ -597,119 +597,119 @@ For folding into the other pages. Each item: the claim, its evidence, the page o
 22. Add the **17 Jul 2004 Madison Arts Barn** show on video, with its lineup (Josh Kehoe (guitar), Chris Johnson (bass), Steve "Moose" Moore (vocals), Dan Marotta (drums), Michael "Gully" Gully-Santiago (tenor sax), Kim McCabe (tenor sax), Ben Howe (trombone) — no trumpet) and set list: Just the Way; Kim's Song; Lessons; Revolution Rock; My2Cents; Chester Copperpot; Devil in Boston; Date Rape; No Cause for Concern; Junky; 10 Beers; encore Hedgecore.  
    *Evidence:* Hi8 Tape 7 pt 1, 3:16–52:36 (date stamp; songs announced or verified by Josh Kehoe, 23 Dec 2026).  
    *Touches:* Shows — 2004 (17 Jul Madison row); Members — lineup eras  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 24 Dec 2026)
 23. **"Live at Madison Arts Barn" (9 tracks) is the 2 Oct 2004 Madison Arts Barn show.** Lineup: Josh, Dan Marotta, Moose, Chris Johnson, Gully, Thew, Ben Howe.  
    *Evidence:* Audio match to Hi8 Tape 7 pt 3, track for track (inferred); date verified by Josh Kehoe, 23 Dec 2026.  
    *Touches:* Discography — archive holdings; Shows — 2 Oct 2004 row and recording-documented; Members — drummer handover (Dan Marotta drummed 2 Oct 2004, partly answering Verification Q57)  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 24 Dec 2026)
 24. **Date Rape (Sublime) was first played live on 17 Jul 2004** at the Madison Arts Barn ("we haven't played it yet").  
    *Evidence:* Hi8 Tape 7 pt 1, 32:45; verified by Josh Kehoe, 23 Dec 2026.  
    *Touches:* Songs — Date Rape  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 24 Dec 2026)
 25. Live in 2004 on video: My2Cents (17 Jul), No Cause for Concern (17 Jul), Hedgecore (17 Jul encore and 2 Oct closer), Revolution Rock and Lessons (both dates), 5446 (2 Oct). Posting-rights caution for the covers.  
    *Evidence:* Hi8 Tape 7 pt 1 and pt 3 set lists.  
    *Touches:* Songs — Laying Awake / Additional songs / Cover songs  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 24 Dec 2026)
 26. Horn lineups in 2004 varied by show: 17 Jul — Gully and Kim McCabe on sax, Ben Howe on trombone, no trumpet; 2 Oct and 6 Nov — Gully, Thew and Ben, without Kim (although she was a member until Feb 2005). Ben Howe was already the trombonist by 17 Jul 2004 (the May 2004 lineup lists Jay Wolan on trombone).  
    *Evidence:* verified by Josh Kehoe, 23 Dec 2026 (lineups for each show).  
    *Touches:* Members — lineup eras; Verification Q1  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 24 Dec 2026)
 27. Merch prices 17 Jul 2004: new t-shirts $12, the EP $6; 2 Oct 2004: CD "six bucks".  
    *Evidence:* Hi8 Tape 7 pt 1, 16:54 and 37:12; Hi8 Tape 7 pt 3, 8:53.  
    *Touches:* Band — Merch  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 24 Dec 2026)
 28. **The Feb 2004 recording session is on video: at the Art Institute of Boston (verified by Josh Kehoe, 23 Dec 2026), engineered by Ryan Donnelly (name as heard on tape), night of 10–11 Feb 2004, ending about 4 a.m.,** tracking Junky, One Shot and 10 Beers (the "3 new tracks" of the site news). A second night followed on 24 Feb 2004. The band says on tape the studio time was free.  
    *Evidence:* Hi8 Tape 8 pts 3–4 (date stamp 11 Feb 2004; "almost four o'clock in the morning, and we're wrapping it up", pt 4, 16:30); songs by sound and verified by Josh Kehoe, 23 Dec 2026; engineer named at the boards, pt 3, 11:53; Hi8 Tape 8 pt 6 (24 Feb 2004).  
    *Touches:* Discography — early sessions (Feb 2004); Band — timeline  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 24 Dec 2026)
 29. The **"AI studio, Boston"** where "Kim's Song" and "Just the Way" were recorded in July 2004 is presumably the same Art Institute of Boston studio (inference).  
    *Evidence:* Feb 2004 session at the Art Institute of Boston (verified by Josh Kehoe, 23 Dec 2026); site news, Jul 2004, "AI studio".  
    *Touches:* Discography — early sessions  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 24 Dec 2026)
 30. **The library folder "plan 17 - 3 songs - rough mix" (Junky, One Shot, 10 Beers) is from the Feb 2004 Art Institute of Boston session.**  
    *Evidence:* verified by Josh Kehoe, 23 Dec 2026; the studio takes on Hi8 Tape 8 pts 3–4 also match those rough mixes by sound, better than any other version.  
    *Touches:* Discography — archive holdings  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 24 Dec 2026)
 31. **Feb 2004 lineup (eight-piece), named on tape:** Steve "Moose" Moore (vocals), Josh Kehoe (guitar), Chris Johnson (bass), Dan Marotta (drums), Kim McCabe (tenor sax), Michael "Gully" Gully-Santiago (tenor sax), Jay Wolan (trombone), Matt — Matthew "Thew" Champney (trumpet; verified by Josh Kehoe, 23 Dec 2026). Confirms Jay Wolan still on trombone and Thew on trumpet in Feb 2004.  
    *Evidence:* Roll call, Hi8 Tape 8 pt 3, 2:03–2:33 (on tape).  
    *Touches:* Members — lineup eras (May 2004 lineup)  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 24 Dec 2026)
 32. Played at an early-2004 practice (Hi8 Tape 8 pts 1–2, songs verified by Josh Kehoe, 23 Dec 2026): System, My2Cents, No Cause for Concern, Mr. Bobby (Manu Chao cover), Shaws, Devil in Boston and 10 Beers; Junky, Lessons and One Shot by sound (inferred). Posting-rights caution for the cover.  
    *Evidence:* Hi8 Tape 8 pt 1, 19:25–26:41; pt 2, 0:00–39:34.  
    *Touches:* Songs — Shaws, Mr. Bobby (cover), Laying Awake songs  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 24 Dec 2026)
 33. **"Ah Dude"** was the name of the band's newest song in early 2004 (presumably a working title).  
    *Evidence:* Hi8 Tape 8 pt 2, 24:05 (on tape).  
    *Touches:* Songs — working titles  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 24 Dec 2026)
 34. Priority Music practice room, early 2004: the band had earlier used room 208 ("last winter") and was "the only ska band" practicing there.  
    *Evidence:* Hi8 Tape 8 pt 1, 5:12 and 5:40 (on tape).  
    *Touches:* Band — practice base  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 24 Dec 2026)
 35. **Add a show: Sat 27 Sep 2003, Hawks Nest, University of Hartford, Hartford, CT.** Lineup: Steve "Moose" Moore (vocals), Josh Kehoe (guitar), Chris Johnson (bass), Dan Marotta (drums), Michael "Gully" Gully-Santiago (tenor sax), Kim McCabe (tenor sax), Jay Wolan (trombone) — no trumpet; Thew joined soon after.  
    *Evidence:* Hi8 Tape 11 pt 1: date said on tape at the end of the van ride (9:43); lineup introduced on tape by Jay Wolan (1:57–4:56); venue, date and lineup verified by Josh Kehoe, 24 Dec 2026.  
    *Touches:* Shows — 2003; Members — lineup eras  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 24 Dec 2026)
 36. **Check the trumpet timeline:** the wiki has a Matt joining on trumpet in summer 2003, but there's no trumpet in the 27 Sep 2003 lineup, and Josh says it was likely just before Thew joined. Thew is in the Feb 2004 studio roll call (Hi8 Tape 8 pt 3) but not in the 17 Mar 2004 Drop Zone lineup Josh gave.  
    *Evidence:* Hi8 Tape 11 pt 1, 1:57–4:56; Hi8 Tape 9 pt 4 lineup verified by Josh Kehoe, 24 Dec 2026; Hi8 Tape 8 pt 3, 2:03.  
    *Touches:* Members — Matthew "Thew" Champney; Verification  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 24 Dec 2026)
 37. **26 Feb 2004, Hawks Nest (with Badfish) is on video,** with an eight-song set: Junky, System, Lessons, One Shot, No Cause for Concern, Shaws, Laying Awake, 10 Beers. Jay Wolan on trombone.  
    *Evidence:* Hi8 Tape 9 pt 1 (date stamp 26 Feb 2004; songs named from the stage or verified by Josh Kehoe, 24 Dec 2026).  
    *Touches:* Shows — 2004  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 24 Dec 2026)
 38. **17 Mar 2004, The Drop Zone, Cumberland, RI is on video:** set 8:50–9:50 PM; nine songs — Devil in Boston, Revolution Rock (Clash cover), Junky, Shaws, One Shot, Just the Way ("a new one"), No Cause for Concern, Journey, Pub (Darkbuster cover). Lineup: Josh Kehoe (guitar), Chris Johnson (bass), Steve "Moose" Moore (vocals), Dan Marotta (drums), Jay Wolan (trombone), Kim McCabe (tenor sax), Michael "Gully" Gully-Santiago (tenor sax). Posting-rights caution for the covers.  
    *Evidence:* Hi8 Tape 9 pt 4 (date stamp 17 Mar 2004; set times 1:02; lineup and songs verified by Josh Kehoe, 24 Dec 2026 or named from the stage).  
    *Touches:* Shows — 2004  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 24 Dec 2026)
 39. **Add a song entry: "Journey" — a Plan 17 original that was never recorded** (not a Journey cover). Played live 17 Mar 2004 at The Drop Zone, introduced from the stage as "a song called Journey… about being with your friends". Answers Q66; the posting-rights caution can be dropped.  
    *Evidence:* Hi8 Tape 9 pt 4, 31:53 (on tape); original and never recorded verified by Josh Kehoe, 24 Dec 2026.  
    *Touches:* Songs — Journey (new entry); Verification Q66  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 24 Dec 2026)
 40. **"Shaws" was written by Jay Wolan.**  
    *Evidence:* verified by Josh Kehoe, 24 Dec 2026; played live 26 Feb and 17 Mar 2004 (Hi8 Tape 9 pts 1 and 4).  
    *Touches:* Songs — Shaws  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 24 Dec 2026)
 41. Thew was a pilot: on 7 Mar 2004 he flew Moose, Dan and a friend in a small plane (a Skyhawk).  
    *Evidence:* Hi8 Tape 9 pt 3, 4:40–18:30; pilot and passengers verified by Josh Kehoe, 24 Dec 2026.  
    *Touches:* Members — Matthew "Thew" Champney  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 24 Dec 2026)
 42. **The Don't Walk Away session is on video, 17–18 Feb 2006, at Priority:** Junky takes, playback and overdubs. Luke Vail and Thew were engineering on the video (Steve Foote isn't in it). The library folder "Feb 18 06" (Junky, Kim's Song) is presumably from this session (inferred: folder date and a sound match to the Junky takes).  
    *Evidence:* Hi8 Tape 10 pts 2–4 (date stamps 17–18 Feb 2006); session and engineers verified by Josh Kehoe, 24 Dec 2026; Junky takes match "Feb 18 06" by sound (0.56–0.72).  
    *Touches:* Discography — Don't Walk Away; archive holdings  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 24 Dec 2026)
 43. Joe Coombs, a friend of the band, recorded a rap track, "Gangsta Party", at Priority during the Feb 2006 session.  
    *Evidence:* Hi8 Tape 10 pts 3–4 (on tape; name verified by Josh Kehoe, 24 Dec 2026).  
    *Touches:* Scene — friends and collaborators  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 24 Dec 2026)
 44. **30 Dec 2003 "van meeting":** the band planned Plan 17 / Mopo Mafia shirts and press kits (about 20–23 made), aimed to play every weekend and make an East Coast tour work, and was locked out of its practice room over unpaid rent.  
    *Evidence:* Hi8 Tape 11 pt 1, 13:30–25:00 (on tape; OK for the wiki verified by Josh Kehoe, 24 Dec 2026).  
    *Touches:* Band — timeline (late 2003); Merch  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 24 Dec 2026)
 45. "Just the Way" was introduced live as "a new one" on 17 Mar 2004 (before its July 2004 studio recording).  
    *Evidence:* Hi8 Tape 9 pt 4, 27:15 (on tape).  
    *Touches:* Songs — Just the Way  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 24 Dec 2026)
 46. **27 Jul 2005, East End Cafe, Newark, DE is on video** — Plan 17's full set (Dylan, Kim's Song, One Shot, Just the Way, Chester Copperpot, Pub, Times, Junky, Revolution Rock, 5446), with **Substatic** and Reserve on the bill. Confirms the 27 Jul row (East End Cafe played).  
    *Evidence:* Hi8 Tape 12 pt 1 (date stamp 27 Jul 2005; "Newark, Delaware", 4:11; "Wednesday… day six of the tour", 31:05); venue, bill and songs verified by Josh Kehoe, 24 Dec 2026.  
    *Touches:* Shows — 2005 table (27 Jul row); Scene — shared bills (Substatic); Verification Q75  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 24 Dec 2026)
 47. **31 Jul 2005, Harpers Ferry: Plan 17's own set is on video** (Hi8 Tape 12 pt 2): Kim's Song, Date Rape (Sublime cover), One Shot, Revolution Rock (Clash cover), Times, Another Day, Junky, Chester Copperpot, 5446, 10 Beers. Also on the bill: **Ricky Rocksteady**. Gully appears to be on sax that night.  
    *Evidence:* Hi8 Tape 12 pt 2 (date stamp 31 Jul 2005; "we just got back from tour", 0:11); venue, Date Rape, bill and Gully verified by Josh Kehoe, 24 Dec 2026; other songs named from the stage or by sound.  
    *Touches:* Shows — 2005 table (31 Jul row); Scene — shared bills  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 24 Dec 2026)
 48. **Gully still played at least one show after Nov 2004:** he appears on sax at the 31 Jul 2005 Harpers Ferry tour finale (not on the tour itself). His departure window should allow for this (guest or still a member — unknown).  
    *Evidence:* Hi8 Tape 12 pt 2 (verified by Josh Kehoe, 24 Dec 2026: "it looks like Gully is on sax at Harpers Ferry").  
    *Touches:* Members — roster (Gully); Verification Q1  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 24 Dec 2026)
 49. **"Times" was played live on the 2005 tour** and introduced as "a brand new song" (27 Jul 2005) and as a song "about what we did this past week" (31 Jul 2005) — before its release on *Don't Walk Away* (2006).  
    *Evidence:* Hi8 Tape 12 pt 1, 21:09; pt 2, 15:33 (on tape; title verified by Josh Kehoe, 24 Dec 2026).  
    *Touches:* Songs — Times; Discography — Don't Walk Away  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 24 Dec 2026)
 50. "Riding with the Animals" was also used as a joke title for 5446 (27 Jul 2005) and Another Day (31 Jul 2005), adding to the guard note.  
    *Evidence:* Hi8 Tape 12 pt 1, 31:37; pt 2, 19:25 (on tape).  
    *Touches:* Songs — guard note  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 24 Dec 2026)
 
 ## Conflicts with the current wiki
 
