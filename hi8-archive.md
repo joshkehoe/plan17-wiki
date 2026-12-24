@@ -169,7 +169,7 @@ Plan 17 set lists are in the order played, as far as the recording goes; a camer
 
 - **Recordings:** Hi8 Tape 2
 - **Date and place:** Camera date stamp 9 Jun 2006 (on tape). Plan 17's set about 9:03–9:33 PM by the camera clock, behind a chain-link fence.
-- **Bill:** Saskatones (members introduce themselves on camera, on tape, Hi8 Tape 2, 9:35). A horn band "all the way from St. Petersburg" closed the night, about 11:25 PM; name unclear on tape (heard as "Cam Jordan") (on tape, Hi8 Tape 2, 48:44).
+- **Bill:** Saskatones (members introduce themselves on camera, on tape, Hi8 Tape 2, 9:35). A horn band "all the way from St. Petersburg" closed the night, about 11:25 PM; name unclear on tape (heard as "Cam Jordan") (on tape, Hi8 Tape 2, 48:44). Full bill documented 24 Dec 2026 in [Can't Do It's past-shows archive](https://cantdoit.joshcomics.com/): The Saskatones, The Mark 8's, Go Play in Traffic, Plan 17, Buzzcut, and Can't Do It; the closing St. Petersburg band was likely Can't Do It (inferred).
 - **Plan 17 lineup:** Josh Kehoe (guitar), Scott Cappellini (drums), Chris Johnson (bass), Steve "Moose" Moore (vocals), Matthew "Thew" Champney (trumpet), Rick "Stache" Moore (tenor sax), Ben Howe (trombone) (verified by Josh Kehoe, 22 Dec 2026).
 - **Set list:**
 
@@ -291,10 +291,10 @@ For folding into the other pages. Each item: the claim, its evidence, the page o
    *Evidence:* Hi8 Tape 4 pt 3; verified by Josh Kehoe, 23 Dec 2026.  
    *Touches:* Discography — archive holdings; Shows — recording-documented; Verification Q38  
    *Status:* applied (folded into the wiki 23 Dec 2026; confirmed by Josh Kehoe)
-13. **27 Jul 2005: the Norfolk, VA gig was cancelled and the band played Delaware instead — the venue was Kahunaville** (verified by Josh Kehoe, 23 Dec 2026; Plan 17 never ended up playing in Norfolk, so the 26 Jul Taphouse date was also not played). Which night (26 or 27 Jul) Kahunaville fell on, and whether East End Cafe, Newark, DE (past-shows page, 27 Jul) was also played, remain open (Verification Q75).  
+13. **27 Jul 2005: the Norfolk, VA gig was cancelled and the band played Delaware instead** (verified by Josh Kehoe, 23 Dec 2026; Plan 17 never ended up playing in Norfolk). **Update 24 Dec 2026:** Kahunaville was played **26 Jul 2005** and **East End Cafe, Newark, DE was played 27 Jul 2005**; The Taphouse, Ghent, Norfolk (26 Jul, billed) was cancelled, and Painters, Long Island (24 Jul) was cancelled with the band taking that day off (all **verified by Josh Kehoe, 24 Dec 2026**; Verification Q75 answered).  
    *Evidence:* verified by Josh Kehoe, 23 Dec 2026; "last night in Delaware" said on 28 Jul (Hi8 Tape 5 pt 1, 26:23).  
    *Touches:* Shows — 2005 table (27 Jul row) and routing note; Verification Q16  
-   *Status:* applied (folded into the wiki 23 Dec 2026; Kahunaville / Norfolk never played verified by Josh Kehoe)
+   *Status:* applied (folded into the wiki 23 Dec 2026; Kahunaville / Norfolk never played verified by Josh Kehoe; night assignment, East End Cafe, and Painters/Taphouse cancellations verified by Josh Kehoe, 24 Dec 2026, and folded in)
 14. The past-shows page's middle leg (25 Jul World Live Cafe, Philadelphia; Delaware dates) may be what was actually played: Reserve thank Philadelphia, "the World [Live] Cafe" and Delaware from the stage on 31 Jul 2005 (inferred).  
    *Evidence:* Hi8 Tape 5 pt 2, about 27:00.  
    *Touches:* Band — history timeline note; Shows — 2005 routing note  
@@ -333,7 +333,7 @@ For folding into the other pages. Each item: the claim, its evidence, the page o
 | Topic | Wiki now says | The tapes show | Note |
 |---|---|---|---|
 | "Chorus Song" | Early working name for "Dylan" (verified by Josh Kehoe, 22 Dec 2026; Q39). | On 9 Jun 2006 Moose starts to call "Chorus Song" and the band plays Don't Walk Away (Hi8 Tape 2, 31:25). Dylan was played earlier the same night (10:20). | **Resolved 23 Dec 2026:** "Chorus Song" was an early working name for "Don't Walk Away" — Josh Kehoe corrected his 22 Dec 2026 answer. Wiki fixed throughout ([Songs](songs.md); Verification Q39/Q76 answered). |
-| 27 Jul 2005 — Norfolk, VA | 27 Jul 2005, The Blueplate, Norfolk, VA: "Played per flyer routing" (verified by Josh Kehoe, 22 Dec 2026). | The Norfolk gig was cancelled and the band played Delaware instead; "last night in Delaware" said on 28 Jul (Hi8 Tape 5 pt 1, 26:23). | **Resolved 23 Dec 2026:** tape version correct — Plan 17 never ended up playing in Norfolk (26 Jul Taphouse also not played); the Delaware venue was **Kahunaville** (verified by Josh Kehoe). Exact night assignment / East End Cafe remain open (Verification Q75). Item 13 applied. |
+| 27 Jul 2005 — Norfolk, VA | 27 Jul 2005, The Blueplate, Norfolk, VA: "Played per flyer routing" (verified by Josh Kehoe, 22 Dec 2026). | The Norfolk gig was cancelled and the band played Delaware instead; "last night in Delaware" said on 28 Jul (Hi8 Tape 5 pt 1, 26:23). | **Resolved 23 Dec 2026, completed 24 Dec 2026:** tape version correct — Plan 17 never ended up playing in Norfolk; **Kahunaville played 26 Jul 2005, East End Cafe, Newark, DE played 27 Jul 2005, The Taphouse, Ghent (26 Jul, billed) cancelled, Painters (24 Jul) cancelled/day off** (**verified by Josh Kehoe, 24 Dec 2026**). Verification Q75 answered. Item 13 applied. |
 | 2005 tour routing (flyer vs past-shows page) | Flyer routing confirmed as the tour dates; the past-shows page's middle leg (World Live Cafe, Kahunaville, East End Cafe) flagged as a discrepancy. | The Delaware night (above) and Reserve thanking Philadelphia and "the World [Live] Cafe" on 31 Jul (Hi8 Tape 5 pt 2, about 27:00) support the past-shows middle leg (inferred). | **Resolved 23 Dec 2026:** Josh Kehoe agreed — past-shows middle leg likely played, flyer = planned routing (likely/inferred labels kept). Item 14 applied. |
 | "Live at Madison Arts Barn 2" date | Listed with 29 Aug 2005 (library file date); which Madison date it is was open (Q38). | It is the 23 Jul 2005 show (matches the Hi8 Tape 4 pt 3 set song for song). | **Resolved 23 Dec 2026:** confirmed by Josh Kehoe. Item 12 applied ([Discography](discography.md), [Shows](shows.md); Verification Q38). |
 | Dan Marotta's late-2004 shows | Already updated 23 Dec 2026: Dan drummed 13 Nov 2004 (CT Ska Fest); last show unknown (Q57). | Consistent: Dan also drummed 6 Nov 2004 at Clark (verified by Josh Kehoe, 23 Dec 2026). | **Closed 23 Dec 2026:** not a conflict — adds a second date; Josh Kehoe confirmed ok. |
@@ -343,9 +343,9 @@ For folding into the other pages. Each item: the claim, its evidence, the page o
 Copied into [Verification](verification.md) as Q72–Q78 (23 Dec 2026).
 
 - **Sarasota, 11 Jun 2006:** venue name (Josh doesn't remember), and the last band's real name (heard as "Shoulda Been Swallowed").
-- **The Pit, 9 Jun 2006:** name of the closing horn band from St. Petersburg, FL (heard as "Cam Jordan").
+- **The Pit, 9 Jun 2006:** ~~name of the closing horn band from St. Petersburg, FL (heard as "Cam Jordan")~~ — largely answered 24 Dec 2026: full bill in [Can't Do It's past-shows archive](https://cantdoit.joshcomics.com/); closing band likely Can't Do It (inferred).
 - **DeLand, 10 Jun 2006:** name of the punk band on the porch stage before Plan 17.
-- **27 Jul 2005:** ~~which Delaware venue — and was 26 Jul in Norfolk played?~~ Answered 23 Dec 2026: venue was Kahunaville; Norfolk never played. Still open: which night Kahunaville fell on and whether East End Cafe was also played (Verification Q75).
+- **27 Jul 2005:** ~~which Delaware venue — and was 26 Jul in Norfolk played?~~ Answered 23–24 Dec 2026: Norfolk never played; **Kahunaville played 26 Jul 2005, East End Cafe, Newark, DE played 27 Jul 2005; The Taphouse, Ghent (billed) cancelled; Painters (24 Jul) cancelled, day off** (**verified by Josh Kehoe, 24 Dec 2026**; Verification Q75 answered).
 - **"Chorus Song":** ~~Dylan, Don't Walk Away, or both at different times?~~ Answered 23 Dec 2026: early working name for "Don't Walk Away" (verified by Josh Kehoe; see Conflicts).
 - **Clark, 6 Nov 2004:** Kim McCabe was a member until Feb 2005 but isn't in the lineup Josh gave for this show — was she there? Who else was on the Hungerpalooza bill?
 - **31 Jul 2005, Harpers Ferry:** Plan 17's own set isn't on these tapes — is it on another tape?
