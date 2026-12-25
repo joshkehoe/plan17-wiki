@@ -66,7 +66,7 @@ Josh Kehoe's Hi8 camcorder tapes of Plan 17 (about 10–20 tapes, roughly 2003�
 | Hi8 Tape 13 pt 2 | 13 Jan 2007 | Jaya the Cat headlining Bill's Bar, 13 Jan 2007, the night Plan 17 played (other band; Plan 17 thanked from the stage) | 60:40 |
 | Hi8 Tape 14 pt 1 | 22 Apr 2006 | Camping, Apr 2006 (private; no band content) | 10:04 |
 | Hi8 Tape 14 pt 2 | 23 Apr 2006–28 Apr 2006 | Camping, Apr 2006 (private; no band content) | 4:14 |
-| Hi8 Tape 14 pt 3 | 12 Aug 2006 | Camping, Aug 2006 (private), then the Midnight Shakedown CD release show, 2006: the crowd and The Midnight Shakedown's set (Plan 17's set is not on the tape) | 21:22 |
+| Hi8 Tape 14 pt 3 | 12 Aug 2006 | Camping, Aug 2006 (private), then the Midnight Shakedown CD release show, 2006 (a Plan 17 gig): the crowd and The Midnight Shakedown's set (Plan 17's set is not on the tape) | 21:22 |
 | Hi8 Tape 14 pt 4 | 6 Oct 2006 | A 43-second clip, Oct 2006 (private) | 0:43 |
 | Hi8 Tape 14 pt 5 | 21 Oct 2006 | Camping, Oct 2006 (private; band members and friends) | 47:23 |
 | Hi8 Tape 14 pt 6 | 13 Jan 2007 | Bill's Bar, 13 Jan 2007: The Have Nots, then Plan 17 (Dylan, The Fear, One Shot cut off) | 34:40 |
@@ -514,7 +514,7 @@ Plan 17 set lists are in the order played, as far as the recording goes; a camer
   - Before the closer, Moose announces it's Matthew "Thew" Champney's "very last show as an official band member of Plan 17" ("might not be his very last show"); Chester Copperpot is dedicated to him (on tape, Hi8 Tape 3, 45:28).
   - Rick "Stache" Moore dances in the pit during the last band's set (on tape, Hi8 Tape 3, 56:12), gets a "Rick the Tank!" chant (71:52), sits in on sax ("we're gonna need a horn section", 81:05) and thanks Scott on camera "for letting me be in Plan 17" (92:43) (verified by Josh Kehoe, 23 Dec 2026).
 
-### 2006 (10 Sep 2006 per the show list) — Midnight Shakedown CD release show, Massachusetts (venue not named on tape)
+### 2006 (10 Sep 2006 per the show list) — Midnight Shakedown CD release show (Plan 17 gig), Massachusetts (venue not named on tape)
 
 - **Recordings:** Hi8 Tape 14 pt 3
 - **Date and place:** No camera date on this footage; it follows camping dated 12 Aug 2006 on the same tape. Identified as the Midnight Shakedown release show (verified by Josh Kehoe, 25 Dec 2026); "this is prom, 2006" (on tape, Hi8 Tape 14 pt 3, 4:02). The wiki's show list dates the release party to 10 Sep 2006, where Plan 17 opened.
