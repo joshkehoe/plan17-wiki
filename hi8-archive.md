@@ -2,11 +2,11 @@
 
 See also: [Shows](shows.md) · [Songs](songs.md) · [Members](members.md) · [Verification](verification.md)
 
-**Last updated:** 24 Dec 2026 — 12 tapes digitized so far (42 recordings), 15 Plan 17 sets with set lists. Generated from the tape index; Proposed wiki changes below are for folding into the other pages.
+**Last updated:** 24 Dec 2026 — 14 tapes digitized so far (50 recordings), 16 Plan 17 sets with set lists. Generated from the tape index; Proposed wiki changes below are for folding into the other pages.
 
 ## About the Hi8 archive
 
-Josh Kehoe's Hi8 camcorder tapes of Plan 17 (about 10–20 tapes, roughly 2003–2006), digitized in Dec 2026. Each tape was played on the original camera and captured with sound; the capture splits a tape at blank stretches, so one tape can become several recordings ("parts"). Each recording was indexed into scenes and song chapters, with the camera's own date/time stamp read from the picture where it was switched on. The video itself is not published here.
+Josh Kehoe's Hi8 camcorder tapes of Plan 17 (about 10–20 tapes, roughly 2003–2007), digitized in Dec 2026. Each tape was played on the original camera and captured with sound; the capture splits a tape at blank stretches, so one tape can become several recordings ("parts"). Each recording was indexed into scenes and song chapters, with the camera's own date/time stamp read from the picture where it was switched on. The video itself is not published here.
 
 **How to cite:** "Hi8 Tape N pt M, mm:ss" — the time is from the start of that recording (tapes with a single recording are cited as "Hi8 Tape N, mm:ss").
 
@@ -42,7 +42,7 @@ Josh Kehoe's Hi8 camcorder tapes of Plan 17 (about 10–20 tapes, roughly 2003�
 | Hi8 Tape 8 pt 3 | 11 Feb 2004 | Studio session at the Art Institute of Boston, night of 10–11 Feb 2004: setup, roll call, tracking Junky and One Shot | 28:15 |
 | Hi8 Tape 8 pt 4 | 11 Feb 2004 | Studio session, 3–4 a.m. on 11 Feb 2004: horn overdubs, wrapping up | 17:04 |
 | Hi8 Tape 8 pt 5 | 24 Feb 2004 | Under a minute in the van, 24 Feb 2004 | 0:43 |
-| Hi8 Tape 8 pt 6 | 24 Feb 2004 | A second studio night, 24 Feb 2004 (under 3 minutes) | 2:47 |
+| Hi8 Tape 8 pt 6 | 24 Feb 2004 | A second studio night, 24 Feb 2004 (under 3 minutes; about a minute more is on Tape 13 pt 1) | 2:47 |
 | Hi8 Tape 9 pt 1 | 26 Feb 2004 | Plan 17's set at the Hawks Nest, University of Hartford, CT, 26 Feb 2004, then part of Badfish's set | 42:35 |
 | Hi8 Tape 9 pt 2 | 28 Feb 2004 | A night with friends; no performance | 10:09 |
 | Hi8 Tape 9 pt 3 | 7 Mar 2004 | Thew flies Moose, Dan and a friend in a small plane; then friends' freestyle rap (not band) | 29:58 |
@@ -62,6 +62,14 @@ Josh Kehoe's Hi8 camcorder tapes of Plan 17 (about 10–20 tapes, roughly 2003�
 | Hi8 Tape 12 pt 1 | 27 Jul 2005 | 2005 tour: Plan 17's set at East End Cafe, Newark, DE, then Reserve's set | 74:38 |
 | Hi8 Tape 12 pt 2 | 31 Jul 2005 | 2005 tour finale: Plan 17's set at Harpers Ferry, Allston (the set missing from Tape 5) | 37:31 |
 | Hi8 Tape 12 pt 3 | 8 Oct 2005 | Two minutes with friends at a party; no band content | 2:13 |
+| Hi8 Tape 13 pt 1 | 24 Feb 2004 | About a minute more from the second Art Institute of Boston studio night, 24 Feb 2004 (continues Tape 8 pt 6) | 1:16 |
+| Hi8 Tape 13 pt 2 | 13 Jan 2007 | Jaya the Cat headlining Bill's Bar, 13 Jan 2007, the night Plan 17 played (other band; Plan 17 thanked from the stage) | 60:40 |
+| Hi8 Tape 14 pt 1 | 22 Apr 2006 | Camping, Apr 2006 (private; no band content) | 10:04 |
+| Hi8 Tape 14 pt 2 | 23 Apr 2006–28 Apr 2006 | Camping, Apr 2006 (private; no band content) | 4:14 |
+| Hi8 Tape 14 pt 3 | 12 Aug 2006 | Camping, Aug 2006 (private), then the Midnight Shakedown CD release show, 2006 (a Plan 17 gig): the crowd and The Midnight Shakedown's set (Plan 17's set is not on the tape) | 21:22 |
+| Hi8 Tape 14 pt 4 | 6 Oct 2006 | A 43-second clip, Oct 2006 (private) | 0:43 |
+| Hi8 Tape 14 pt 5 | 21 Oct 2006 | Camping, Oct 2006 (private; band members and friends) | 47:23 |
+| Hi8 Tape 14 pt 6 | 13 Jan 2007 | Bill's Bar, 13 Jan 2007: The Have Nots, then Plan 17 (Dylan, The Fear, One Shot cut off) | 34:40 |
 
 ## Shows and days on tape
 
@@ -121,8 +129,8 @@ Plan 17 set lists are in the order played, as far as the recording goes; a camer
 
 ### Tue–Wed 10–11 Feb 2004 — Studio session, Art Institute of Boston, Boston, MA
 
-- **Recordings:** Hi8 Tape 8 pt 3, Hi8 Tape 8 pt 4, Hi8 Tape 8 pt 6
-- **Date and place:** Studio: the Art Institute of Boston (verified by Josh Kehoe, 23 Dec 2026); engineer named on tape as Ryan Donnelly (on tape, Hi8 Tape 8 pt 3, 11:53). Camera date stamp 11 Feb 2004 (on tape, Hi8 Tape 8 pt 4); "we open live here at 3:09 in the morning… February 11th" (4:53); "it's Wednesday now" (Hi8 Tape 8 pt 3, 25:08). A second night at the same studio is stamped 24 Feb 2004 (Hi8 Tape 8 pt 6).
+- **Recordings:** Hi8 Tape 8 pt 3, Hi8 Tape 8 pt 4, Hi8 Tape 8 pt 6, Hi8 Tape 13 pt 1
+- **Date and place:** Studio: the Art Institute of Boston (verified by Josh Kehoe, 23 Dec 2026); engineer named on tape as Ryan Donnelly (on tape, Hi8 Tape 8 pt 3, 11:53). Camera date stamp 11 Feb 2004 (on tape, Hi8 Tape 8 pt 4); "we open live here at 3:09 in the morning… February 11th" (4:53); "it's Wednesday now" (Hi8 Tape 8 pt 3, 25:08). A second night at the same studio is stamped 24 Feb 2004 (Hi8 Tape 8 pt 6). About a minute more from that second night is at the start of Hi8 Tape 13 (pt 1), the rest of which was recorded over (verified by Josh Kehoe, 25 Dec 2026).
 - **Plan 17 lineup:** Steve "Moose" Moore (vocals), Josh Kehoe (guitar), Chris Johnson (bass), Dan Marotta (drums), Kim McCabe (tenor sax), Michael "Gully" Gully-Santiago (tenor sax), Jay Wolan (trombone), Matt — Matthew "Thew" Champney (trumpet; verified by Josh Kehoe, 23 Dec 2026), named in a roll call (on tape, Hi8 Tape 8 pt 3, 2:03–2:33).
 - **Set list:**
 
@@ -506,6 +514,32 @@ Plan 17 set lists are in the order played, as far as the recording goes; a camer
   - Before the closer, Moose announces it's Matthew "Thew" Champney's "very last show as an official band member of Plan 17" ("might not be his very last show"); Chester Copperpot is dedicated to him (on tape, Hi8 Tape 3, 45:28).
   - Rick "Stache" Moore dances in the pit during the last band's set (on tape, Hi8 Tape 3, 56:12), gets a "Rick the Tank!" chant (71:52), sits in on sax ("we're gonna need a horn section", 81:05) and thanks Scott on camera "for letting me be in Plan 17" (92:43) (verified by Josh Kehoe, 23 Dec 2026).
 
+### 2006 (10 Sep 2006 per the show list) — Midnight Shakedown CD release show (Plan 17 gig), Massachusetts (venue not named on tape)
+
+- **Recordings:** Hi8 Tape 14 pt 3
+- **Date and place:** No camera date on this footage; it follows camping dated 12 Aug 2006 on the same tape. Identified as the Midnight Shakedown release show (verified by Josh Kehoe, 25 Dec 2026); "this is prom, 2006" (on tape, Hi8 Tape 14 pt 3, 4:02). The wiki's show list dates the release party to 10 Sep 2006, where Plan 17 opened.
+- **Bill:** The Midnight Shakedown on stage (inferred from "release show"); Plan 17 opened per the show list, but Plan 17's set is not on the tape.
+- **Notable moments:**
+  - The Midnight Shakedown's set in a chandeliered function hall (on tape, Hi8 Tape 14 pt 3, 7:41 to the end), including a Led Zeppelin cover, "Whole Lotta Love" (12:45).
+
+### Sat 13 Jan 2007 — Bill's Bar, with Jaya the Cat, Boston, MA
+
+- **Recordings:** Hi8 Tape 14 pt 6, Hi8 Tape 13 pt 2
+- **Date and place:** Camera date stamp 13 Jan 2007 (Hi8 Tape 14 pt 6); Jaya the Cat's set, after midnight, reads 14 Jan 2007 (Hi8 Tape 13 pt 2). Bill's Bar backdrop on both tapes. Show verified by Josh Kehoe, 25 Dec 2026.
+- **Bill:** Jaya the Cat (headliner), Plan 17, The Have Nots (openers; verified by Josh Kehoe, 25 Dec 2026) and a rocksteady act: Jaya thanks "all the other bands who played with us tonight: Plan 17, who are good friends of ours, and The Have Nots… and this rocksteady guy" (on tape, Hi8 Tape 13 pt 2, 53:04). The rocksteady act is likely Ricky Rocksteady (inferred).
+- **Plan 17 lineup:** Josh Kehoe (guitar), Moose (vocals), Chris Johnson (bass), Scott Cappellini (drums), Ben Howe (trombone) (verified by Josh Kehoe, 25 Dec 2026).
+- **Set list:**
+
+   1. **Dylan** — Hi8 Tape 14 pt 6, 24:00 (verified by Josh Kehoe, 25 Dec 2026)
+   2. **The Fear** — Hi8 Tape 14 pt 6, 27:51 (verified by Josh Kehoe, 25 Dec 2026)
+   3. **One Shot** — Hi8 Tape 14 pt 6, 31:00 (verified by Josh Kehoe, 25 Dec 2026)
+
+- **Notable moments:**
+  - "It's called Dylan, our CDs are over there" (on tape, Hi8 Tape 14 pt 6, 23:54).
+  - A new song: "I think this is a new song!" (on tape, Hi8 Tape 14 pt 6, 27:29) — The Fear, an original never recorded (verified by Josh Kehoe, 25 Dec 2026).
+  - The tape runs out partway through One Shot (Hi8 Tape 14 pt 6, 34:40).
+  - Josh Kehoe lends Jaya the Cat his guitar strap mid-set (on tape, Hi8 Tape 13 pt 2, 15:56; verified by Josh Kehoe, 25 Dec 2026). No one from Plan 17 sat in.
+
 ## Proposed wiki changes
 
 For folding into the other pages. Each item: the claim, its evidence, the page or open question it touches, and a status (**to do** / **applied** / **rejected**).
@@ -710,6 +744,26 @@ For folding into the other pages. Each item: the claim, its evidence, the page o
    *Evidence:* Hi8 Tape 12 pt 1, 31:37; pt 2, 19:25 (on tape).  
    *Touches:* Songs — guard note  
    *Status:* applied (folded into the wiki 24 Dec 2026)
+51. **13 Jan 2007, Bill's Bar: the bill is Jaya the Cat (headliner), Plan 17, The Have Nots (openers) and a rocksteady act (likely Ricky Rocksteady, inferred).** Plan 17's lineup that night: Josh Kehoe, Moose, Chris Johnson, Scott Cappellini, Ben Howe. Part of Plan 17's set is on video: Dylan, The Fear and One Shot (cut off when the tape ran out).  
+   *Evidence:* Hi8 Tape 14 pt 6 (date stamp 13 Jan 2007) and Hi8 Tape 13 pt 2 (Jaya's set; "Plan 17, who are good friends of ours, and The Have Nots", 53:04); bill, openers and lineup verified by Josh Kehoe, 25 Dec 2026.  
+   *Touches:* Shows — 2007 table (13 Jan row); Scene — shared bills (Jaya the Cat, The Have Nots); Verification Q71  
+   *Status:* to do
+52. **New song: "The Fear"** — a Plan 17 original that was never recorded, played live as "a new song" at Bill's Bar on 13 Jan 2007; it is also in the Jan 2008 Paradise Lounge video's song list.  
+   *Evidence:* Hi8 Tape 14 pt 6, 27:29 ("I think this is a new song!") and 27:51; title and never recorded verified by Josh Kehoe, 25 Dec 2026.  
+   *Touches:* Songs — The Fear  
+   *Status:* to do
+53. **Midnight Shakedown CD release show, 2006: footage of the crowd and The Midnight Shakedown's set** (Plan 17 opened; its own set is not on the tape).  
+   *Evidence:* Hi8 Tape 14 pt 3, 4:01 to the end (no date stamp; identified verified by Josh Kehoe, 25 Dec 2026); release party dated 10 Sep 2006 in the show list.  
+   *Touches:* Shows — 2006 table (10 Sep row)  
+   *Status:* to do
+54. About a minute more of the **second Art Institute of Boston studio night (24 Feb 2004)** survives at the start of Hi8 Tape 13.  
+   *Evidence:* Hi8 Tape 13 pt 1 (date stamp 24 Feb 2004; identified verified by Josh Kehoe, 25 Dec 2026).  
+   *Touches:* Discography — early sessions  
+   *Status:* to do
+55. **Josh Kehoe lent Jaya the Cat his guitar strap** during their 13 Jan 2007 Bill's Bar set — a small sign of the bands' friendship ("Plan 17, who are good friends of ours").  
+   *Evidence:* Hi8 Tape 13 pt 2, 15:56 and 53:04 (on tape); verified by Josh Kehoe, 25 Dec 2026.  
+   *Touches:* Scene — Jaya the Cat  
+   *Status:* to do
 
 ## Conflicts with the current wiki
 
@@ -740,6 +794,8 @@ Copied into [Verification](verification.md) as Q72–Q78 (23 Dec 2026).
 - **31 Jul 2005, Harpers Ferry:** ~~Plan 17's own set isn't on these tapes~~ Answered 24 Dec 2026: it's on Hi8 Tape 12 pt 2. Still open: was Gully a guest that night or still a member?
 - **Ricky Rocksteady (31 Jul 2005):** who is he — a solo act, or with a band?
 - **27 Jul 2005:** did Eddie Flanagan sit in with Reserve ("Thanks, Ed", Hi8 Tape 12 pt 1, 1:06:25)?
+- **13 Jan 2007, Bill's Bar:** was the rocksteady act thanked by Jaya the Cat Ricky Rocksteady? The rest of Plan 17's set (after One Shot) is not on tape.
+- **Midnight Shakedown release show (2006):** confirm the venue and the 10 Sep 2006 date; is Plan 17's opening set on any other tape?
 
 ---
 
