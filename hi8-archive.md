@@ -747,23 +747,23 @@ For folding into the other pages. Each item: the claim, its evidence, the page o
 51. **13 Jan 2007, Bill's Bar: the bill is Jaya the Cat (headliner), Plan 17, The Have Nots (openers) and a rocksteady act (likely Ricky Rocksteady, inferred).** Plan 17's lineup that night: Josh Kehoe, Moose, Chris Johnson, Scott Cappellini, Ben Howe. Part of Plan 17's set is on video: Dylan, The Fear and One Shot (cut off when the tape ran out).  
    *Evidence:* Hi8 Tape 14 pt 6 (date stamp 13 Jan 2007) and Hi8 Tape 13 pt 2 (Jaya's set; "Plan 17, who are good friends of ours, and The Have Nots", 53:04); bill, openers and lineup verified by Josh Kehoe, 25 Dec 2026.  
    *Touches:* Shows — 2007 table (13 Jan row); Scene — shared bills (Jaya the Cat, The Have Nots); Verification Q71  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 24 Dec 2026)
 52. **New song: "The Fear"** — a Plan 17 original that was never recorded, played live as "a new song" at Bill's Bar on 13 Jan 2007; it is also in the Jan 2008 Paradise Lounge video's song list.  
    *Evidence:* Hi8 Tape 14 pt 6, 27:29 ("I think this is a new song!") and 27:51; title and never recorded verified by Josh Kehoe, 25 Dec 2026.  
    *Touches:* Songs — The Fear  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 24 Dec 2026)
 53. **Midnight Shakedown CD release show, 2006: footage of the crowd and The Midnight Shakedown's set** (Plan 17 opened; its own set is not on the tape).  
-   *Evidence:* Hi8 Tape 14 pt 3, 4:01 to the end (no date stamp; identified verified by Josh Kehoe, 25 Dec 2026); release party dated 10 Sep 2006 in the show list.  
+   *Evidence:* Hi8 Tape 14 pt 3, 4:01 to the end (no date stamp; identified verified by Josh Kehoe, 25 Dec 2026); release party dated 10 Sep 2006 in the show list. **Note (24 Dec 2026):** wiki date remains **8 Sep 2006** (verified by Josh Kehoe, 22 Dec 2026; Q68) — discrepancy flagged there, date not changed.  
    *Touches:* Shows — 2006 table (10 Sep row)  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 24 Dec 2026)
 54. About a minute more of the **second Art Institute of Boston studio night (24 Feb 2004)** survives at the start of Hi8 Tape 13.  
    *Evidence:* Hi8 Tape 13 pt 1 (date stamp 24 Feb 2004; identified verified by Josh Kehoe, 25 Dec 2026).  
    *Touches:* Discography — early sessions  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 24 Dec 2026)
 55. **Josh Kehoe lent Jaya the Cat his guitar strap** during their 13 Jan 2007 Bill's Bar set — a small sign of the bands' friendship ("Plan 17, who are good friends of ours").  
    *Evidence:* Hi8 Tape 13 pt 2, 15:56 and 53:04 (on tape); verified by Josh Kehoe, 25 Dec 2026.  
    *Touches:* Scene — Jaya the Cat  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 24 Dec 2026)
 
 ## Conflicts with the current wiki
 
@@ -777,7 +777,7 @@ For folding into the other pages. Each item: the claim, its evidence, the page o
 
 ## Open questions from the tapes
 
-Copied into [Verification](verification.md) as Q72–Q78 (23 Dec 2026).
+Copied into [Verification](verification.md) as Q72–Q78 (23 Dec 2026), Q79–Q88 (24 Dec 2026, Tapes 7–12), and Q89–Q90 (24 Dec 2026, Tapes 13–14).
 
 - **Sarasota, 11 Jun 2006:** venue name (Josh doesn't remember), and the last band's real name (heard as "Shoulda Been Swallowed").
 - **The Pit, 9 Jun 2006:** ~~name of the closing horn band from St. Petersburg, FL (heard as "Cam Jordan")~~ — largely answered 24 Dec 2026: full bill in [Can't Do It's past-shows archive](https://cantdoit.joshcomics.com/); closing band likely Can't Do It (inferred).
