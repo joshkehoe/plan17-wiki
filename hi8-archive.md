@@ -860,7 +860,7 @@ For folding into the other pages. Each item: the claim, its evidence, the page o
 60. **Update the 26 Feb 2004 Hawks Nest (with Badfish) lineup:** Chris Johnson (bass), Josh Kehoe (guitar), Steve "Moose" Moore (vocals), Dan Marotta (drums), Kim McCabe (tenor sax), Michael "Gully" Gully-Santiago (tenor sax), Jay Wolan (trombone), Matthew "Thew" Champney (trumpet). Replaces "Jay Wolan on trombone" (the full lineup wasn't known before). Thew is in this lineup, so he had joined by Feb 2004.  
    *Evidence:* Lineup verified by Josh Kehoe, 28 Dec 2026; Jay Wolan heard on tape (Hi8 Tape 9 pt 1, 23:18).  
    *Touches:* Shows — 2004 (26 Feb 2004 row); Members — Matthew "Thew" Champney (timeline)  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 28 Dec 2026)
 
 ## Conflicts with the current wiki
 
