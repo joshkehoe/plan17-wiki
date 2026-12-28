@@ -2,11 +2,11 @@
 
 See also: [Shows](shows.md) · [Songs](songs.md) · [Members](members.md) · [Verification](verification.md)
 
-**Last updated:** 24 Dec 2026 — 14 tapes digitized so far (50 recordings), 16 Plan 17 sets with set lists. Generated from the tape index; Proposed wiki changes below are for folding into the other pages.
+**Last updated:** 28 Dec 2026 — 14 tapes digitized so far (50 recordings), 16 Plan 17 sets with set lists. Generated from the tape index; Proposed wiki changes below are for folding into the other pages.
 
 ## About the Hi8 archive
 
-Josh Kehoe's Hi8 camcorder tapes of Plan 17 (about 10–20 tapes, roughly 2003–2007), digitized in Dec 2026. Each tape was played on the original camera and captured with sound; the capture splits a tape at blank stretches, so one tape can become several recordings ("parts"). Each recording was indexed into scenes and song chapters, with the camera's own date/time stamp read from the picture where it was switched on. The video itself is not published here.
+Josh Kehoe's Hi8 camcorder tapes of Plan 17 (about 10–20 tapes, roughly 2003–2007), digitized in Dec 2026. Each tape was played on the original camera and captured with sound; the capture splits a tape at blank stretches, so one tape can become several recordings ("parts"). Each recording was indexed into scenes and song chapters, with the camera's own date/time stamp read from the picture where it was switched on. Edited videos from the tapes are on YouTube (see [Watch on YouTube](#watch-on-youtube)); the raw tapes are not published.
 
 **How to cite:** "Hi8 Tape N pt M, mm:ss" — the time is from the start of that recording (tapes with a single recording are cited as "Hi8 Tape N, mm:ss").
 
@@ -15,6 +15,83 @@ Josh Kehoe's Hi8 camcorder tapes of Plan 17 (about 10–20 tapes, roughly 2003�
 - **on tape** — seen or heard on the recording, with a timestamp. A date "on tape" is the camera's date stamp, which is only as right as the camera's clock was (it has matched every confirmed show so far).
 - **verified by Josh Kehoe, date** — Josh's answer after watching the footage.
 - **inferred** — reasoning from the footage or other sources (e.g. a sound match to the same song on another tape). Never treat as fact until confirmed.
+
+## Watch on YouTube
+
+The Hi8 footage is public on the band's YouTube channel, **[Plan 17](https://www.youtube.com/@Plan17ska)** (https://www.youtube.com/@Plan17ska), since 28 Dec 2026: 56 videos, edited from the tapes listed on this page. Titles are as on YouTube (members by first name or nickname).
+
+**Playlists:** [Full Sets](https://www.youtube.com/playlist?list=PLb-0-l7i9BZU) (16) · [Live Songs](https://www.youtube.com/playlist?list=PLMxpdYs6BM_c) (28) · [Highlight Reels](https://www.youtube.com/playlist?list=PLVAqfIbT7lzU) (9) · [Clips](https://www.youtube.com/playlist?list=PLVwpy3eskasA) (3)
+
+### Full sets
+
+| Date | Venue | Video |
+|---|---|---|
+| 27 Sep 2003 | Hawks Nest, University of Hartford, Hartford, CT | [Plan 17 – Live at Hawks Nest, University of Hartford, Hartford, CT (27 Sep 2003) – Full Set](https://youtu.be/TVneSZgaQFU) |
+| 26 Feb 2004 | Hawks Nest, University of Hartford, Hartford, CT | [Plan 17 – Live at Hawks Nest, University of Hartford, Hartford, CT (26 Feb 2004) – Full Set](https://youtu.be/eI7_Vcf1XXU) |
+| 17 Mar 2004 | The Drop Zone, Cumberland, RI | [Plan 17 – Live at The Drop Zone, Cumberland, RI (17 Mar 2004) – Full Set](https://youtu.be/0O2XVcEPoXI) |
+| 17 Jul 2004 | Madison Arts Barn, Madison, CT | [Plan 17 – Live at Madison Arts Barn, Madison, CT (17 Jul 2004) – Full Set](https://youtu.be/MbHjBxQjvGY) |
+| 2 Oct 2004 | Madison Arts Barn, Madison, CT | [Plan 17 – Live at Madison Arts Barn, Madison, CT (2 Oct 2004) – Full Set](https://youtu.be/ekQej38mYMk) |
+| 6 Nov 2004 | Clark University, Worcester, MA | [Plan 17 – Live at Clark University, Worcester, MA (6 Nov 2004) – Full Set](https://youtu.be/F4pHzvEGvKY) |
+| 22 Jul 2005 | Kingston K of C, Kingston, MA | [Plan 17 – Live at Kingston K of C, Kingston, MA (22 Jul 2005) – Full Set](https://youtu.be/icSYtIy271c) |
+| 23 Jul 2005 | Madison Arts Barn, Madison, CT | [Plan 17 – Live at Madison Arts Barn, Madison, CT (23 Jul 2005) – Full Set](https://youtu.be/HZIzVd8B_aM) |
+| 27 Jul 2005 | East End Cafe, Newark, DE | [Plan 17 – Live at East End Cafe, Newark, DE (27 Jul 2005) – Full Set](https://youtu.be/PssRFd-33TA) |
+| 28 Jul 2005 | Townley Hall, Circleville, NY | [Plan 17 – Live at Townley Hall, Circleville, NY (28 Jul 2005) – Full Set](https://youtu.be/s3TQo4OA4sI) |
+| 29 Jul 2005 | Club Drifters, Nashua, NH | [Plan 17 – Live at Club Drifters, Nashua, NH (29 Jul 2005) – Full Set](https://youtu.be/HG-zfLQRcDk) |
+| 31 Jul 2005 | Harpers Ferry, Allston, MA | [Plan 17 – Live at Harpers Ferry, Allston, MA (31 Jul 2005) – Full Set](https://youtu.be/D7HGKeEnqwg) |
+| 9 Jun 2006 | The Pit, Jacksonville, FL | [Plan 17 – Live at The Pit, Jacksonville, FL (9 Jun 2006) – Full Set](https://youtu.be/EpOp0dBxk4Q) |
+| 10 Jun 2006 | Cafe Da Vinci, DeLand, FL | [Plan 17 – Live at Cafe Da Vinci, DeLand, FL (10 Jun 2006) – Full Set](https://youtu.be/0m_Uf27-iHE) |
+| 11 Jun 2006 | Sarasota, FL | [Plan 17 – Live in Sarasota, FL (11 Jun 2006) – Full Set](https://youtu.be/5oGQHSsxUAk) |
+| 13 Jan 2007 | Bill's Bar, Boston, MA | [Plan 17 – Live at Bill's Bar, Boston, MA (13 Jan 2007) – Full Set](https://youtu.be/NT6Qn224Tdw) |
+
+### Live songs
+
+| Song | Show | Video |
+|---|---|---|
+| 10 Beers | Harpers Ferry, Allston, MA, 31 Jul 2005 | [Plan 17 – 10 Beers (Live at Harpers Ferry, Allston, MA, 31 Jul 2005)](https://youtu.be/Y53EI7FtUnA) |
+| 18 Wheels of Justice | Cafe Da Vinci, DeLand, FL, 10 Jun 2006 | [Plan 17 – 18 Wheels of Justice (Live at Cafe Da Vinci, DeLand, FL, 10 Jun 2006)](https://youtu.be/vt53oHhflA0) |
+| 5446 | Townley Hall, Circleville, NY, 28 Jul 2005 | [Plan 17 – 5446 (Live at Townley Hall, Circleville, NY, 28 Jul 2005)](https://youtu.be/KAFZTov00C0) |
+| Another Day | Cafe Da Vinci, DeLand, FL, 10 Jun 2006 | [Plan 17 – Another Day (Live at Cafe Da Vinci, DeLand, FL, 10 Jun 2006)](https://youtu.be/vjVmiGXVov4) |
+| Badfish | The Pit, Jacksonville, FL, 9 Jun 2006 | [Plan 17 – Badfish (Live at The Pit, Jacksonville, FL, 9 Jun 2006)](https://youtu.be/tdeaobX2o4E) |
+| Chester Copperpot | Cafe Da Vinci, DeLand, FL, 10 Jun 2006 | [Plan 17 – Chester Copperpot (Live at Cafe Da Vinci, DeLand, FL, 10 Jun 2006)](https://youtu.be/9DhjW_dIDoY) |
+| Date Rape | Townley Hall, Circleville, NY, 28 Jul 2005 | [Plan 17 – Date Rape (Live at Townley Hall, Circleville, NY, 28 Jul 2005)](https://youtu.be/lbFdR5w8fPk) |
+| Devil in Boston | Kingston K of C, Kingston, MA, 22 Jul 2005 | [Plan 17 – Devil in Boston (Live at Kingston K of C, Kingston, MA, 22 Jul 2005)](https://youtu.be/etRVM7XRLJY) |
+| Don't Walk Away | Cafe Da Vinci, DeLand, FL, 10 Jun 2006 | [Plan 17 – Don't Walk Away (Live at Cafe Da Vinci, DeLand, FL, 10 Jun 2006)](https://youtu.be/x5XI6kpWbFk) |
+| Dylan | Sarasota, FL, 11 Jun 2006 | [Plan 17 – Dylan (Live in Sarasota, FL, 11 Jun 2006)](https://youtu.be/MDWNf-nzklc) |
+| Hedgecore / Bombshell | Madison Arts Barn, Madison, CT, 17 Jul 2004 | [Plan 17 – Hedgecore / Bombshell (Live at Madison Arts Barn, Madison, CT, 17 Jul 2004)](https://youtu.be/A3JrHmUatRs) |
+| I Hate The Unseen | Sarasota, FL, 11 Jun 2006 | [Plan 17 – I Hate The Unseen (Live in Sarasota, FL, 11 Jun 2006)](https://youtu.be/cTs7Ss7zvVA) |
+| Journey | The Drop Zone, Cumberland, RI, 17 Mar 2004 | [Plan 17 – Journey (Live at The Drop Zone, Cumberland, RI, 17 Mar 2004)](https://youtu.be/pr3r72zVNXg) |
+| Junky | Cafe Da Vinci, DeLand, FL, 10 Jun 2006 | [Plan 17 – Junky (Live at Cafe Da Vinci, DeLand, FL, 10 Jun 2006)](https://youtu.be/p_2xUTTsmi8) |
+| Just the Way | Clark University, Worcester, MA, 6 Nov 2004 | [Plan 17 – Just the Way (Live at Clark University, Worcester, MA, 6 Nov 2004)](https://youtu.be/kliu6aJJ6LA) |
+| Kim's Song | Madison Arts Barn, Madison, CT, 17 Jul 2004 | [Plan 17 – Kim's Song (Live at Madison Arts Barn, Madison, CT, 17 Jul 2004)](https://youtu.be/blL5kaHZyhI) |
+| Laying Awake | Hawks Nest, University of Hartford, Hartford, CT, 26 Feb 2004 | [Plan 17 – Laying Awake (Live at Hawks Nest, University of Hartford, Hartford, CT, 26 Feb 2004)](https://youtu.be/5g6m71u2Km0) |
+| Lessons | Madison Arts Barn, Madison, CT, 2 Oct 2004 | [Plan 17 – Lessons (Live at Madison Arts Barn, Madison, CT, 2 Oct 2004)](https://youtu.be/0NOG8eT87rs) |
+| Mopo Mafia | Kingston K of C, Kingston, MA, 22 Jul 2005 | [Plan 17 – Mopo Mafia (Live at Kingston K of C, Kingston, MA, 22 Jul 2005)](https://youtu.be/FJUBduAUx58) |
+| My2Cents | Madison Arts Barn, Madison, CT, 17 Jul 2004 | [Plan 17 – My2Cents (Live at Madison Arts Barn, Madison, CT, 17 Jul 2004)](https://youtu.be/C3EqeGnIOs0) |
+| No Cause for Concern | Madison Arts Barn, Madison, CT, 17 Jul 2004 | [Plan 17 – No Cause for Concern (Live at Madison Arts Barn, Madison, CT, 17 Jul 2004)](https://youtu.be/M47QC9_hrss) |
+| One Shot | Cafe Da Vinci, DeLand, FL, 10 Jun 2006 | [Plan 17 – One Shot (Live at Cafe Da Vinci, DeLand, FL, 10 Jun 2006)](https://youtu.be/CHdQ-pVIJbs) |
+| Pub | Cafe Da Vinci, DeLand, FL, 10 Jun 2006 | [Plan 17 – Pub (Live at Cafe Da Vinci, DeLand, FL, 10 Jun 2006)](https://youtu.be/fAud0jo32Xw) |
+| Revolution Rock | East End Cafe, Newark, DE, 27 Jul 2005 | [Plan 17 – Revolution Rock (Live at East End Cafe, Newark, DE, 27 Jul 2005)](https://youtu.be/J1o-U86e05I) |
+| Shaws | Hawks Nest, University of Hartford, Hartford, CT, 26 Feb 2004 | [Plan 17 – Shaws (Live at Hawks Nest, University of Hartford, Hartford, CT, 26 Feb 2004)](https://youtu.be/HOwMxPaTfpU) |
+| System | Hawks Nest, University of Hartford, Hartford, CT, 26 Feb 2004 | [Plan 17 – System (Live at Hawks Nest, University of Hartford, Hartford, CT, 26 Feb 2004)](https://youtu.be/VVCgtEsZwW0) |
+| The Fear | Bill's Bar, Boston, MA, 13 Jan 2007 | [Plan 17 – The Fear (Live at Bill's Bar, Boston, MA, 13 Jan 2007)](https://youtu.be/ZjzxA8jK8jA) |
+| Times | Club Drifters, Nashua, NH, 29 Jul 2005 | [Plan 17 – Times (Live at Club Drifters, Nashua, NH, 29 Jul 2005)](https://youtu.be/1RReTZYKHy4) |
+
+### Highlight reels and clips
+
+| Video | Type |
+|---|---|
+| [Plan 17 – Band in the Van (2003–2006 tour footage)](https://youtu.be/VHUa8Tc9SQs) | Highlight reel |
+| [Plan 17 – Crowd Work & Banter (live, 2004–2006)](https://youtu.be/MPr7X-d5TjE) | Highlight reel |
+| [Plan 17 – Introducing Plan 17 (2003–2007)](https://youtu.be/XVdAe4YDGDs) | Highlight reel |
+| [Plan 17 – The Don't Walk Away Sessions (Feb 2006)](https://youtu.be/_OGyR2QE1zc) | Highlight reel |
+| [Plan 17 – The Art Institute Sessions (Feb 2004)](https://youtu.be/5aNAXTYEHOs) | Highlight reel |
+| [Plan 17 – Practice at Priority Music (2003–2004)](https://youtu.be/6WQXFt4y7rM) | Highlight reel |
+| [Plan 17 – Before & After the Show (2004–2006)](https://youtu.be/ZEKweL9oEFw) | Highlight reel |
+| [Plan 17 – One Shot, 2003–2007 (one song, 14 performances)](https://youtu.be/GOiV8adHENE) | Highlight reel |
+| [Plan 17 – Summer 2006 (Florida tour, Thew's last show)](https://youtu.be/5w4Hfv_I3Is) | Highlight reel |
+| [Banner on Plan 17 (6 Nov 2004)](https://youtu.be/eeX76XRtLbM) | Clip |
+| [Plan 17 – 'We have a goldmine' (van meeting, 30 Dec 2003)](https://youtu.be/KMjGnsOU5_I) | Clip |
+| [Plan 17 – Tour of Priority Music with Moose and Jay (2004)](https://youtu.be/_lA6KaaauB8) | Clip |
 
 ## Tape catalog
 
@@ -764,6 +841,22 @@ For folding into the other pages. Each item: the claim, its evidence, the page o
    *Evidence:* Hi8 Tape 13 pt 2, 15:56 and 53:04 (on tape); verified by Josh Kehoe, 25 Dec 2026.  
    *Touches:* Scene — Jaya the Cat  
    *Status:* applied (folded into the wiki 24 Dec 2026)
+56. **Add the Plan 17 YouTube channel to the wiki home/overview:** https://www.youtube.com/@Plan17ska (56 videos from the Hi8 tapes: 16 full sets, 28 live songs, 9 highlight reels, 3 clips; public since 28 Dec 2026), with the four playlist links.  
+   *Evidence:* the [Watch on YouTube](#watch-on-youtube) section of this page — channel and playlist links.  
+   *Touches:* README (home) / Band overview; Online presence  
+   *Status:* to do
+57. **On each show's entry, link its full-set video.**  
+   *Evidence:* the [Watch on YouTube](#watch-on-youtube) section of this page — "Full sets" table (date, venue, link).  
+   *Touches:* Shows — the matching row in each year's table  
+   *Status:* to do
+58. **On each song's entry, link its best live video.**  
+   *Evidence:* the [Watch on YouTube](#watch-on-youtube) section of this page — "Live songs" table (song, show, link).  
+   *Touches:* Songs — each song's entry  
+   *Status:* to do
+59. **Link the reels and clips where those events are described:** The Don't Walk Away Sessions (Feb 2006 recording), The Art Institute Sessions (Feb 2004 studio nights), Practice at Priority Music, the 30 Dec 2003 van meeting ('We have a goldmine'), the Priority Music tour, and Banner on Plan 17 (6 Nov 2004).  
+   *Evidence:* the [Watch on YouTube](#watch-on-youtube) section of this page — "Highlight reels and clips" table.  
+   *Touches:* Discography — early sessions and Don't Walk Away; Band history; Scene  
+   *Status:* to do
 
 ## Conflicts with the current wiki
 
