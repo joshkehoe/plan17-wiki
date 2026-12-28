@@ -91,7 +91,7 @@ The Hi8 footage is public on the band's YouTube channel, **[Plan 17](https://www
 | [Plan 17 – Summer 2006 (Florida tour, Thew's last show)](https://youtu.be/5w4Hfv_I3Is) | Highlight reel |
 | [Banner on Plan 17 (6 Nov 2004)](https://youtu.be/eeX76XRtLbM) | Clip |
 | [Plan 17 – 'We have a goldmine' (van meeting, 30 Dec 2003)](https://youtu.be/KMjGnsOU5_I) | Clip |
-| [Plan 17 – Tour of Priority Music with Moose and Jay (2004)](https://youtu.be/_lA6KaaauB8) | Clip |
+| [Plan 17 – Tour of Priority Music with Moose and J (2004)](https://youtu.be/_lA6KaaauB8) | Clip |
 
 ## Tape catalog
 
@@ -157,23 +157,23 @@ Plan 17 set lists are in the order played, as far as the recording goes; a camer
 - **Recordings:** Hi8 Tape 11 pt 1
 - **Date and place:** "This ends the van ride to Connecticut; today's date is the 27th of September in the year 2003" (on tape, Hi8 Tape 11 pt 1, 9:43). Venue and date verified by Josh Kehoe, 24 Dec 2026. The van and show clips have no date stamp; on the tape they sit between clips stamped 29 and 30 Dec 2003 (older footage left between later recordings, inferred).
 - **Bill:** Not recorded on tape.
-- **Plan 17 lineup:** Steve "Moose" Moore (vocals), Josh Kehoe (guitar), Chris Johnson (bass), Dan Marotta (drums), Michael "Gully" Gully-Santiago (tenor sax), Kim McCabe (tenor sax), Jay Wolan (trombone) — introduced one by one in the van by Jay Wolan (on tape, Hi8 Tape 11 pt 1, 1:57–4:56; verified by Josh Kehoe, 24 Dec 2026). Thew joined soon after (per Josh).
+- **Plan 17 lineup:** Steve "Moose" Moore (vocals), Josh Kehoe (guitar), Chris Johnson (bass), Dan Marotta (drums), Michael "Gully" Gully-Santiago (tenor sax), Kim McCabe (tenor sax), J (trombone) — introduced one by one in the van by J (on tape, Hi8 Tape 11 pt 1, 1:57–4:56; verified by Josh Kehoe, 24 Dec 2026). Thew joined soon after (per Josh).
 - **Set list:**
 
    1. **One Shot** — Hi8 Tape 11 pt 1, 10:58 (inferred — likely)
 
 - **Notable moments:**
-  - Jay Wolan "hosts" the van ride and introduces the band: "on vocals and van driving, Moose", Josh on guitar, Gully on tenor sax ("no longer the new kid"), Dan on drums with a new mohawk, Chris Johnson on bass, Kim McCabe on tenor sax, and "your host, Jay Wolan, trombone player at large" (on tape, Hi8 Tape 11 pt 1, 1:57–4:56).
+  - J "hosts" the van ride and introduces the band: "on vocals and van driving, Moose", Josh on guitar, Gully on tenor sax ("no longer the new kid"), Dan on drums with a new mohawk, Chris Johnson on bass, Kim McCabe on tenor sax, and "your host, J, trombone player at large" (on tape, Hi8 Tape 11 pt 1, 1:57–4:56).
   - Only a short, dark clip of the show survives (on tape, Hi8 Tape 11 pt 1, 10:30–13:30).
 
 ### Tue 30 Dec 2003 — Band "van meeting" at Priority, Hanson, MA
 
 - **Recordings:** Hi8 Tape 11 pt 1
 - **Date and place:** Camera date stamp 30 Dec 2003 (on tape). Outside Priority Music.
-- **Plan 17 lineup:** Moose, Josh, Chris and Jay Wolan are heard; others present (on tape).
+- **Plan 17 lineup:** Moose, Josh, Chris and J are heard; others present (on tape).
 - **Notable moments:**
   - "This is the van meeting" (on tape, Hi8 Tape 11 pt 1, 16:10): plans for shirts with Plan 17 big and the Mopo Mafia design, to be silk-screened (14:40–15:00); praise for a new song "we all put into" (15:38).
-  - Jay Wolan on the effort it will take "to make this East Coast tour work and escalate it so that we can be playing, hopefully eventually, every weekend" (on tape, Hi8 Tape 11 pt 1, 16:35).
+  - J on the effort it will take "to make this East Coast tour work and escalate it so that we can be playing, hopefully eventually, every weekend" (on tape, Hi8 Tape 11 pt 1, 16:35).
   - Press kits: about 20–23 made so far, with photos for 8×10s (on tape, Hi8 Tape 11 pt 1, 19:57–22:18).
   - The band can't practice — locked out of the practice room over unpaid rent (on tape, Hi8 Tape 11 pt 1, 24:42).
 
@@ -181,7 +181,7 @@ Plan 17 set lists are in the order played, as far as the recording goes; a camer
 
 - **Recordings:** Hi8 Tape 8 pt 1, Hi8 Tape 8 pt 2
 - **Date and place:** No date stamp. Before the 10–11 Feb 2004 studio session later on the same tape, and "that was last winter" of an earlier practice room (on tape, Hi8 Tape 8 pt 1, 5:15) — early 2004 (verified by Josh Kehoe, 23 Dec 2026). Place: "our humble abode called Priority" (0:24).
-- **Plan 17 lineup:** Practice; presumably the same eight-piece lineup as the Feb 2004 studio session (inferred). Jay Wolan is there (on tape).
+- **Plan 17 lineup:** Practice; presumably the same eight-piece lineup as the Feb 2004 studio session (inferred). J is there (on tape).
 - **Set list:**
 
    1. **Junky** — Hi8 Tape 8 pt 1, 19:25 (inferred — likely)
@@ -208,7 +208,7 @@ Plan 17 set lists are in the order played, as far as the recording goes; a camer
 
 - **Recordings:** Hi8 Tape 8 pt 3, Hi8 Tape 8 pt 4, Hi8 Tape 8 pt 6, Hi8 Tape 13 pt 1
 - **Date and place:** Studio: the Art Institute of Boston (verified by Josh Kehoe, 23 Dec 2026); engineer named on tape as Ryan Donnelly (on tape, Hi8 Tape 8 pt 3, 11:53). Camera date stamp 11 Feb 2004 (on tape, Hi8 Tape 8 pt 4); "we open live here at 3:09 in the morning… February 11th" (4:53); "it's Wednesday now" (Hi8 Tape 8 pt 3, 25:08). A second night at the same studio is stamped 24 Feb 2004 (Hi8 Tape 8 pt 6). About a minute more from that second night is at the start of Hi8 Tape 13 (pt 1), the rest of which was recorded over (verified by Josh Kehoe, 25 Dec 2026).
-- **Plan 17 lineup:** Steve "Moose" Moore (vocals), Josh Kehoe (guitar), Chris Johnson (bass), Dan Marotta (drums), Kim McCabe (tenor sax), Michael "Gully" Gully-Santiago (tenor sax), Jay Wolan (trombone), Matt — Matthew "Thew" Champney (trumpet; verified by Josh Kehoe, 23 Dec 2026), named in a roll call (on tape, Hi8 Tape 8 pt 3, 2:03–2:33).
+- **Plan 17 lineup:** Steve "Moose" Moore (vocals), Josh Kehoe (guitar), Chris Johnson (bass), Dan Marotta (drums), Kim McCabe (tenor sax), Michael "Gully" Gully-Santiago (tenor sax), J (trombone), Matt — Matthew "Thew" Champney (trumpet; verified by Josh Kehoe, 23 Dec 2026), named in a roll call (on tape, Hi8 Tape 8 pt 3, 2:03–2:33).
 - **Set list:**
 
    1. **One Shot** — Hi8 Tape 8 pt 3, 19:10 (verified by Josh Kehoe, 23 Dec 2026)
@@ -226,7 +226,7 @@ Plan 17 set lists are in the order played, as far as the recording goes; a camer
 - **Recordings:** Hi8 Tape 9 pt 1
 - **Date and place:** Camera date stamp 26 Feb 2004 (on tape); show verified by Josh Kehoe, 24 Dec 2026. Matches the past-shows page (26 Feb 2004, Hawks Nest, with Badfish).
 - **Bill:** Badfish (Sublime tribute) headlined; part of their set follows on the tape (on tape, Hi8 Tape 9 pt 1, 26:12 to the end).
-- **Plan 17 lineup:** Chris Johnson (bass), Josh Kehoe (guitar), Steve "Moose" Moore (vocals), Dan Marotta (drums), Kim McCabe (tenor sax), Michael "Gully" Gully-Santiago (tenor sax), Jay Wolan (trombone), Matthew "Thew" Champney (trumpet) (lineup verified by Josh Kehoe, 28 Dec 2026; Jay Wolan is heard on tape: "You ready, Jay?" before the 10 Beers count-in, Hi8 Tape 9 pt 1, 23:18).
+- **Plan 17 lineup:** Chris Johnson (bass), Josh Kehoe (guitar), Steve "Moose" Moore (vocals), Dan Marotta (drums), Kim McCabe (tenor sax), Michael "Gully" Gully-Santiago (tenor sax), J (trombone), Matthew "Thew" Champney (trumpet) (lineup verified by Josh Kehoe, 28 Dec 2026; J is heard on tape: "You ready, J?" before the 10 Beers count-in, Hi8 Tape 9 pt 1, 23:18).
 - **Set list:**
 
    1. **Junky** — Hi8 Tape 9 pt 1, 0:25 (on tape)
@@ -256,7 +256,7 @@ Plan 17 set lists are in the order played, as far as the recording goes; a camer
 - **Recordings:** Hi8 Tape 9 pt 4
 - **Date and place:** Camera date stamp 17 Mar 2004 (on tape); "Happy St. Patrick's Day" from the stage (10:43). Venue verified by Josh Kehoe, 24 Dec 2026; matches the flyer ("The Return of Steelshed").
 - **Bill:** Another band plays before Plan 17 (on tape, Hi8 Tape 9 pt 4, 4:40–10:00); its name isn't heard and Josh doesn't know it.
-- **Plan 17 lineup:** Josh Kehoe (guitar), Chris Johnson (bass), Steve "Moose" Moore (vocals), Dan Marotta (drums), Jay Wolan (trombone), Kim McCabe (tenor sax), Michael "Gully" Gully-Santiago (tenor sax) (verified by Josh Kehoe, 24 Dec 2026).
+- **Plan 17 lineup:** Josh Kehoe (guitar), Chris Johnson (bass), Steve "Moose" Moore (vocals), Dan Marotta (drums), J (trombone), Kim McCabe (tenor sax), Michael "Gully" Gully-Santiago (tenor sax) (verified by Josh Kehoe, 24 Dec 2026).
 - **Set list:**
 
    1. **Devil in Boston** — Hi8 Tape 9 pt 4, 10:43 (on tape)
@@ -383,7 +383,7 @@ Plan 17 set lists are in the order played, as far as the recording goes; a camer
 
 - **Notable moments:**
   - Opening joke from the set list: "it says One Shot — can we play Devil in Boston?" The first song is One Shot (on tape, Hi8 Tape 4 pt 1, 40:10; joke verified by Josh Kehoe, 23 Dec 2026).
-  - "Just the Way" introduced as written by Jay Wolan, the former trombone player (on tape, Hi8 Tape 4 pt 1, 47:34; verified by Josh Kehoe, 23 Dec 2026).
+  - "Just the Way" introduced as written by J, the former trombone player (on tape, Hi8 Tape 4 pt 1, 47:34; verified by Josh Kehoe, 23 Dec 2026).
   - The recording stops partway through 5446 (on tape, Hi8 Tape 4 pt 1, 79:13).
 
 ### Sat 23 Jul 2005 — Madison Arts Barn — 2005 tour, Madison, CT
@@ -645,9 +645,9 @@ For folding into the other pages. Each item: the claim, its evidence, the page o
    *Evidence:* Josh Kehoe, 23 Dec 2026 ("may have been briefly"); a friend's mention on Hi8 Tape 6 pt 1 that Chris Johnson was drumming in another band (inferred link).  
    *Touches:* Members — possible personnel leads; Shows — 20 Mar / 15 Apr 2005  
    *Status:* applied (folded into the wiki 23 Dec 2026)
-7. **"Just the Way" was written by Jay Wolan** (trombone).  
+7. **"Just the Way" was written by J** (trombone).  
    *Evidence:* Introduced that way from the stage, Hi8 Tape 4 pt 1, 47:34; verified by Josh Kehoe, 23 Dec 2026.  
-   *Touches:* Songs — Just the Way; Members — Jay Wolan  
+   *Touches:* Songs — Just the Way; Members — J  
    *Status:* applied (folded into the wiki 23 Dec 2026)
 8. Add **"Lessons" played live** (Clark University, 6 Nov 2004) and **"Devil in Boston" played live in 2004** (Clark, 6 Nov 2004 — earlier than the 22 Jul 2005 Kingston clip the wiki cites).  
    *Evidence:* Set list verified by Josh Kehoe, 23 Dec 2026; Hi8 Tape 6 pt 3, 9:50 and 4:25.  
@@ -721,7 +721,7 @@ For folding into the other pages. Each item: the claim, its evidence, the page o
    *Evidence:* Hi8 Tape 7 pt 1 and pt 3 set lists.  
    *Touches:* Songs — Laying Awake / Additional songs / Cover songs  
    *Status:* applied (folded into the wiki 24 Dec 2026)
-26. Horn lineups in 2004 varied by show: 17 Jul — Gully and Kim McCabe on sax, Ben Howe on trombone, no trumpet; 2 Oct and 6 Nov — Gully, Thew and Ben, without Kim (although she was a member until Feb 2005). Ben Howe was already the trombonist by 17 Jul 2004 (the May 2004 lineup lists Jay Wolan on trombone).  
+26. Horn lineups in 2004 varied by show: 17 Jul — Gully and Kim McCabe on sax, Ben Howe on trombone, no trumpet; 2 Oct and 6 Nov — Gully, Thew and Ben, without Kim (although she was a member until Feb 2005). Ben Howe was already the trombonist by 17 Jul 2004 (the May 2004 lineup lists J on trombone).  
    *Evidence:* verified by Josh Kehoe, 23 Dec 2026 (lineups for each show).  
    *Touches:* Members — lineup eras; Verification Q1  
    *Status:* applied (folded into the wiki 24 Dec 2026)
@@ -741,7 +741,7 @@ For folding into the other pages. Each item: the claim, its evidence, the page o
    *Evidence:* verified by Josh Kehoe, 23 Dec 2026; the studio takes on Hi8 Tape 8 pts 3–4 also match those rough mixes by sound, better than any other version.  
    *Touches:* Discography — archive holdings  
    *Status:* applied (folded into the wiki 24 Dec 2026)
-31. **Feb 2004 lineup (eight-piece), named on tape:** Steve "Moose" Moore (vocals), Josh Kehoe (guitar), Chris Johnson (bass), Dan Marotta (drums), Kim McCabe (tenor sax), Michael "Gully" Gully-Santiago (tenor sax), Jay Wolan (trombone), Matt — Matthew "Thew" Champney (trumpet; verified by Josh Kehoe, 23 Dec 2026). Confirms Jay Wolan still on trombone and Thew on trumpet in Feb 2004.  
+31. **Feb 2004 lineup (eight-piece), named on tape:** Steve "Moose" Moore (vocals), Josh Kehoe (guitar), Chris Johnson (bass), Dan Marotta (drums), Kim McCabe (tenor sax), Michael "Gully" Gully-Santiago (tenor sax), J (trombone), Matt — Matthew "Thew" Champney (trumpet; verified by Josh Kehoe, 23 Dec 2026). Confirms J still on trombone and Thew on trumpet in Feb 2004.  
    *Evidence:* Roll call, Hi8 Tape 8 pt 3, 2:03–2:33 (on tape).  
    *Touches:* Members — lineup eras (May 2004 lineup)  
    *Status:* applied (folded into the wiki 24 Dec 2026)
@@ -757,19 +757,19 @@ For folding into the other pages. Each item: the claim, its evidence, the page o
    *Evidence:* Hi8 Tape 8 pt 1, 5:12 and 5:40 (on tape).  
    *Touches:* Band — practice base  
    *Status:* applied (folded into the wiki 24 Dec 2026)
-35. **Add a show: Sat 27 Sep 2003, Hawks Nest, University of Hartford, Hartford, CT.** Lineup: Steve "Moose" Moore (vocals), Josh Kehoe (guitar), Chris Johnson (bass), Dan Marotta (drums), Michael "Gully" Gully-Santiago (tenor sax), Kim McCabe (tenor sax), Jay Wolan (trombone) — no trumpet; Thew joined soon after.  
-   *Evidence:* Hi8 Tape 11 pt 1: date said on tape at the end of the van ride (9:43); lineup introduced on tape by Jay Wolan (1:57–4:56); venue, date and lineup verified by Josh Kehoe, 24 Dec 2026.  
+35. **Add a show: Sat 27 Sep 2003, Hawks Nest, University of Hartford, Hartford, CT.** Lineup: Steve "Moose" Moore (vocals), Josh Kehoe (guitar), Chris Johnson (bass), Dan Marotta (drums), Michael "Gully" Gully-Santiago (tenor sax), Kim McCabe (tenor sax), J (trombone) — no trumpet; Thew joined soon after.  
+   *Evidence:* Hi8 Tape 11 pt 1: date said on tape at the end of the van ride (9:43); lineup introduced on tape by J (1:57–4:56); venue, date and lineup verified by Josh Kehoe, 24 Dec 2026.  
    *Touches:* Shows — 2003; Members — lineup eras  
    *Status:* applied (folded into the wiki 24 Dec 2026)
 36. **Check the trumpet timeline:** the wiki has a Matt joining on trumpet in summer 2003, but there's no trumpet in the 27 Sep 2003 lineup, and Josh says it was likely just before Thew joined. Thew is in the Feb 2004 studio roll call (Hi8 Tape 8 pt 3) but not in the 17 Mar 2004 Drop Zone lineup Josh gave.  
    *Evidence:* Hi8 Tape 11 pt 1, 1:57–4:56; Hi8 Tape 9 pt 4 lineup verified by Josh Kehoe, 24 Dec 2026; Hi8 Tape 8 pt 3, 2:03.  
    *Touches:* Members — Matthew "Thew" Champney; Verification  
    *Status:* applied (folded into the wiki 24 Dec 2026)
-37. **26 Feb 2004, Hawks Nest (with Badfish) is on video,** with an eight-song set: Junky, System, Lessons, One Shot, No Cause for Concern, Shaws, Laying Awake, 10 Beers. Jay Wolan on trombone.  
+37. **26 Feb 2004, Hawks Nest (with Badfish) is on video,** with an eight-song set: Junky, System, Lessons, One Shot, No Cause for Concern, Shaws, Laying Awake, 10 Beers. J on trombone.  
    *Evidence:* Hi8 Tape 9 pt 1 (date stamp 26 Feb 2004; songs named from the stage or verified by Josh Kehoe, 24 Dec 2026).  
    *Touches:* Shows — 2004  
    *Status:* applied (folded into the wiki 24 Dec 2026)
-38. **17 Mar 2004, The Drop Zone, Cumberland, RI is on video:** set 8:50–9:50 PM; nine songs — Devil in Boston, Revolution Rock (Clash cover), Junky, Shaws, One Shot, Just the Way ("a new one"), No Cause for Concern, Journey, Pub (Darkbuster cover). Lineup: Josh Kehoe (guitar), Chris Johnson (bass), Steve "Moose" Moore (vocals), Dan Marotta (drums), Jay Wolan (trombone), Kim McCabe (tenor sax), Michael "Gully" Gully-Santiago (tenor sax). Posting-rights caution for the covers.  
+38. **17 Mar 2004, The Drop Zone, Cumberland, RI is on video:** set 8:50–9:50 PM; nine songs — Devil in Boston, Revolution Rock (Clash cover), Junky, Shaws, One Shot, Just the Way ("a new one"), No Cause for Concern, Journey, Pub (Darkbuster cover). Lineup: Josh Kehoe (guitar), Chris Johnson (bass), Steve "Moose" Moore (vocals), Dan Marotta (drums), J (trombone), Kim McCabe (tenor sax), Michael "Gully" Gully-Santiago (tenor sax). Posting-rights caution for the covers.  
    *Evidence:* Hi8 Tape 9 pt 4 (date stamp 17 Mar 2004; set times 1:02; lineup and songs verified by Josh Kehoe, 24 Dec 2026 or named from the stage).  
    *Touches:* Shows — 2004  
    *Status:* applied (folded into the wiki 24 Dec 2026)
@@ -777,7 +777,7 @@ For folding into the other pages. Each item: the claim, its evidence, the page o
    *Evidence:* Hi8 Tape 9 pt 4, 31:53 (on tape); original and never recorded verified by Josh Kehoe, 24 Dec 2026.  
    *Touches:* Songs — Journey (new entry); Verification Q66  
    *Status:* applied (folded into the wiki 24 Dec 2026)
-40. **"Shaws" was written by Jay Wolan.**  
+40. **"Shaws" was written by J.**  
    *Evidence:* verified by Josh Kehoe, 24 Dec 2026; played live 26 Feb and 17 Mar 2004 (Hi8 Tape 9 pts 1 and 4).  
    *Touches:* Songs — Shaws  
    *Status:* applied (folded into the wiki 24 Dec 2026)
@@ -857,8 +857,8 @@ For folding into the other pages. Each item: the claim, its evidence, the page o
    *Evidence:* the [Watch on YouTube](#watch-on-youtube) section of this page — "Highlight reels and clips" table.  
    *Touches:* Discography — early sessions and Don't Walk Away; Band history; Scene  
    *Status:* applied (folded into the wiki 28 Dec 2026)
-60. **Update the 26 Feb 2004 Hawks Nest (with Badfish) lineup:** Chris Johnson (bass), Josh Kehoe (guitar), Steve "Moose" Moore (vocals), Dan Marotta (drums), Kim McCabe (tenor sax), Michael "Gully" Gully-Santiago (tenor sax), Jay Wolan (trombone), Matthew "Thew" Champney (trumpet). Replaces "Jay Wolan on trombone" (the full lineup wasn't known before). Thew is in this lineup, so he had joined by Feb 2004.  
-   *Evidence:* Lineup verified by Josh Kehoe, 28 Dec 2026; Jay Wolan heard on tape (Hi8 Tape 9 pt 1, 23:18).  
+60. **Update the 26 Feb 2004 Hawks Nest (with Badfish) lineup:** Chris Johnson (bass), Josh Kehoe (guitar), Steve "Moose" Moore (vocals), Dan Marotta (drums), Kim McCabe (tenor sax), Michael "Gully" Gully-Santiago (tenor sax), J (trombone), Matthew "Thew" Champney (trumpet). Replaces "J on trombone" (the full lineup wasn't known before). Thew is in this lineup, so he had joined by Feb 2004.  
+   *Evidence:* Lineup verified by Josh Kehoe, 28 Dec 2026; J heard on tape (Hi8 Tape 9 pt 1, 23:18).  
    *Touches:* Shows — 2004 (26 Feb 2004 row); Members — Matthew "Thew" Champney (timeline)  
    *Status:* applied (folded into the wiki 28 Dec 2026)
 
