@@ -29,7 +29,7 @@ The band's own account of its trajectory — South Shore basement/VFW shows to B
 
 **Rhyging:** Josh and Moose guest on Rhyging's "The Pit (Featuring Plan 17)" (verified by Josh Kehoe, 21 Dec 2026), and the connection ran through the reunion era — a joint **Plan 17 / Rhyging** set at **Raunstock, Jul 2012** (Specials' "Gangsters" and Jaya the Cat's "Convenience Store" on video, KindPowder channel), and Banner Fest 2010 clips sit on the **rhyginglive** channel. See [Shows](shows.md), [Songs](songs.md).
 
-**Banner:** a longtime friend of the band; his tribute recorded the night before the 6 Nov 2004 Clark University show is on YouTube: [Banner on Plan 17 (6 Nov 2004)](https://youtu.be/eeX76XRtLbM) (see [Shows](shows.md), [Hi8 archive](hi8-archive.md#watch-on-youtube)).
+**Banner:** a longtime friend of the band; he recorded a tribute the night before the 6 Nov 2004 Clark University show (on tape, Hi8 Tape 6 pt 1; see [Shows](shows.md), [Hi8 archive](hi8-archive.md)).
 
 **Personnel bridges:** former saxophonist Kim McCabe co-founded Great Skaught! at Connecticut College in winter 2006 after a Big D and the Kids Table poster started the conversation ([Bandmine — Great Skaught!](https://www.bandmine.com/greatskaught)). Drummer Scott Cappellini played in **The Black Cheers and Stray Bullets** after Plan 17 (verified by Josh Kehoe, 21 Dec 2026) — settling the 2013 Boston Groupie News item that tied an unnamed Black Cheers member to a Plan 17 past ([Boston Groupie News](https://www.bostongroupienews.com/News100713.html)). See [Members](members.md).
 
