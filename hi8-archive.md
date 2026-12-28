@@ -844,19 +844,19 @@ For folding into the other pages. Each item: the claim, its evidence, the page o
 56. **Add the Plan 17 YouTube channel to the wiki home/overview:** https://www.youtube.com/@Plan17ska (56 videos from the Hi8 tapes: 16 full sets, 28 live songs, 9 highlight reels, 3 clips; public since 28 Dec 2026), with the four playlist links.  
    *Evidence:* the [Watch on YouTube](#watch-on-youtube) section of this page — channel and playlist links.  
    *Touches:* README (home) / Band overview; Online presence  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 28 Dec 2026)
 57. **On each show's entry, link its full-set video.**  
    *Evidence:* the [Watch on YouTube](#watch-on-youtube) section of this page — "Full sets" table (date, venue, link).  
    *Touches:* Shows — the matching row in each year's table  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 28 Dec 2026)
 58. **On each song's entry, link its best live video.**  
    *Evidence:* the [Watch on YouTube](#watch-on-youtube) section of this page — "Live songs" table (song, show, link).  
    *Touches:* Songs — each song's entry  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 28 Dec 2026)
 59. **Link the reels and clips where those events are described:** The Don't Walk Away Sessions (Feb 2006 recording), The Art Institute Sessions (Feb 2004 studio nights), Practice at Priority Music, the 30 Dec 2003 van meeting ('We have a goldmine'), the Priority Music tour, and Banner on Plan 17 (6 Nov 2004).  
    *Evidence:* the [Watch on YouTube](#watch-on-youtube) section of this page — "Highlight reels and clips" table.  
    *Touches:* Discography — early sessions and Don't Walk Away; Band history; Scene  
-   *Status:* to do
+   *Status:* applied (folded into the wiki 28 Dec 2026)
 
 ## Conflicts with the current wiki
 

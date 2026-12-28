@@ -2,12 +2,13 @@
 
 See also: [Discography](discography.md) · [Ruled out](ruled-out.md) · [Verification](verification.md)
 
-Status as researched 21 Dec 2026, updated 22 Dec 2026 (YouTube playlist/Club 58). "Contaminated" means the page mixes this band with a same-name act — import nothing from it without checking.
+Status as researched 21 Dec 2026, updated 22 Dec 2026 (YouTube playlist/Club 58) and 28 Dec 2026 (band YouTube channel @Plan17ska, Hi8 items 56–59). "Contaminated" means the page mixes this band with a same-name act — import nothing from it without checking.
 
 ## Known URLs and profiles
 
 | URL / profile | Status | What it is / good for |
 |---|---|---|
+| https://www.youtube.com/@Plan17ska | **Alive** — the band's YouTube channel, public since 28 Dec 2026 ([Hi8 archive](hi8-archive.md#watch-on-youtube)) | 56 videos edited from Josh's Hi8 tapes: playlists [Full Sets](https://www.youtube.com/playlist?list=PLb-0-l7i9BZU) (16) · [Live Songs](https://www.youtube.com/playlist?list=PLMxpdYs6BM_c) (28) · [Highlight Reels](https://www.youtube.com/playlist?list=PLVAqfIbT7lzU) (9) · [Clips](https://www.youtube.com/playlist?list=PLVwpy3eskasA) (3). Full-set videos are linked from [Shows](shows.md), live-song videos from [Songs](songs.md), highlight reels/clips from [Band](band.md), [Discography](discography.md), and [Scene](scene.md) |
 | https://www.bandmine.com/plan17 | **Alive** | Richest surviving profile: full band bio (frozen c. 2006), booking contact Josh Kehoe, photo. Primary source for most band-supplied claims. Photo: https://www.bandmine.com/photos/23/51/88/b/p_tka.jpg |
 | http://bostonska.com/links/bands.html | **Alive** (legacy page; some spam-link pollution elsewhere on it) | Scene directory listing: South Shore origin, early sound description, link to plan17.net |
 | `www.plan17.net` (band's domain) | **Was only a redirector** — 10 redirect captures Jun 2003–Apr 2005 (Wayback Machine, read 21 Dec 2026); direct fetch returned HTTP 403 on 21 Dec 2026, current ownership/content unknown, do not assume it is still the band's | Historical official domain, linked from BostonSka; booking email `booking@plan17.net` matches. It pointed to the real site below |
